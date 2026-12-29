@@ -12,7 +12,7 @@
 - 📖 [留学生ガイドを開く](https://hanbinglei.github.io/H5-Kyudaiguide/guide/)
 - 🗺️ [伊都キャンパスの地図を開く](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html)
 - 📦 オフライン単一ファイル（ダブルクリックで起動、WeChat/LINE でそのまま共有可）—
-  [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html)（2.7 MB、ネットワークリクエストゼロ）
+  [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html)（3.1 MB、ネットワークリクエストゼロ）
 
 ---
 
@@ -105,9 +105,7 @@ NaviTime 掲載の昭和バス公式時刻表から 3 路線 226 便を取得（
 
 ### ③ オフライン単一ファイルビルド
 
-Leaflet＋ベクター基図＋全データを 1 つの HTML にインライン化。`loadData()` はデュアルモード
-（インライン優先、なければ fetch）。各置換にアサーションを付け、テンプレートが変わったら
-静かに壊れたファイルを作らず明示的に失敗する。成果物は 2.7 MB、ダブルクリックで起動。
+テンプレートには Leaflet が含まれています。地図で使うローカルの JSON を検証し、地図の初期化前に読み込めるように埋め込みます。生成された HTML はブラウザで直接開けます。
 → `tools/build_offline.py`
 
 **一貫した原則**：データは「欠け」を「捏造」より優先。決定的に導出できるものだけ補完し

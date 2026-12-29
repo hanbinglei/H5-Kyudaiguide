@@ -9,7 +9,7 @@
 
 - 📖 [打开留学生指南](https://hanbinglei.github.io/H5-Kyudaiguide/guide/)
 - 🗺️ [打开伊都校区地图](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html)
-- 📦 离线单文件（双击即用、可微信/LINE 直接发）— [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html)（2.7 MB，零网络请求）
+- 📦 离线单文件（双击即用、可微信/LINE 直接发）— [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html)（3.1 MB，零网络请求）
 
 ---
 
@@ -97,8 +97,7 @@ npx http-server -p 8123 .
 
 ### ③ 离线单文件构建
 
-把 Leaflet + 矢量底图 + 全部数据内嵌进一个 HTML，`loadData()` 双模（内嵌优先、否则 fetch）。
-每步替换带断言，模板变了就明爆而非静默产坏文件。产物 2.7 MB，双击即用。
+模板已内置 Leaflet。构建脚本校验地图引用的本地 JSON 数据，并把数据放在地图初始化脚本之前。双击生成的 HTML 即可打开地图。
 → `tools/build_offline.py`
 
 **贯穿始终的一条原则**：数据宁缺毋滥。能确定性推导的才补（教室楼层从编号推），

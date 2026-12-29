@@ -11,7 +11,7 @@
 
 - 📖 [Open the International Student Guide](https://hanbinglei.github.io/H5-Kyudaiguide/guide/)
 - 🗺️ [Open the Ito Campus Map](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html)
-- 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (2.7 MB, zero network requests)
+- 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (3.1 MB, zero network requests)
 
 ---
 
@@ -146,9 +146,7 @@ time** — zero live requests, works offline — and handles the two traps of **
 
 ### ③ Offline single-file build
 
-Inlines Leaflet + the vector basemap + all data into one HTML; `loadData()` is dual-mode (inline first,
-else fetch). Every substitution is guarded by an assertion, so a changed template fails loudly instead of
-silently producing a broken file. Output is 2.7 MB, double-click to run.
+The template already includes Leaflet. The builder validates the local JSON files and embeds them before the map starts. Open the resulting HTML file directly in a browser.
 → `tools/build_offline.py`
 
 **A principle throughout**: prefer missing over made-up. Only fill what can be derived deterministically

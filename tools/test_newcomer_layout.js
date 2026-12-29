@@ -1,6 +1,6 @@
 'use strict';
 /** 完整新生页窄屏回归，包含初始化后的真实巴士模块。
- * 外网与POST全部阻断；分别检查停运日与历史开行日，不把静态正文夹具当运行期验收。
+ * 外网与POST全部阻断；分别检查季后交通入口与历史开行日，不把静态正文夹具当运行期验收。
  */
 const fs = require('fs'), path = require('path'), http = require('http'), assert = require('assert');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
@@ -33,7 +33,13 @@ async function main() {
       await page.goto(origin + '/guide/#article/guide-newcomer');
       for (const lang of ['zh', 'ja', 'en', 'ko', 'es']) {
         await page.selectOption('#langSwitch', lang);
-        await page.waitForFunction(l => document.documentElement.lang === (l === 'zh' ? 'zh-Hans' : l) && document.querySelector('.bus-live-table') && (l === 'zh' || window.ARTICLES_BODY_I18N?.['guide-newcomer']?.[l]), lang);
+        const ended = Date.parse(date) >= Date.parse('2026-10-02T00:00:00+09:00');
+        const selector = ended ? '.bus-ended-link' : '.bus-live-table';
+        await page.waitForFunction(({lang, selector}) =>
+          document.documentElement.lang === (lang === 'zh' ? 'zh-Hans' : lang) &&
+          document.querySelector('#articleBody ' + selector) &&
+          (lang === 'zh' || window.ARTICLES_BODY_I18N?.['guide-newcomer']?.[lang]), {lang, selector});
+        assert.equal(await page.locator(ended ? '.bus-live-table' : '.bus-ended-link').count(), 0); checks++;
         assert.deepStrictEqual(await page.evaluate(overflow), [], date + '/' + width + '/' + lang); checks++;
         const large = await page.evaluate(() => {
           const nodes = [...document.querySelectorAll('#articleHeader, #articleHeader *, #articleBody, #articleBody *')];

@@ -82,6 +82,7 @@ done
 # Python 类：CI 上是 python3，本地可能是 python
 PY=python3; command -v python3 > /dev/null 2>&1 || PY=python
 if command -v "$PY" > /dev/null 2>&1; then
+  run_hard "离线地图数据与产物" "$PY" -B tools/test_offline.py
   for t in check_readability audit_i18n_full; do
     [ -f "tools/$t.py" ] && run_hard "$t.py" "$PY" "tools/$t.py"
   done
