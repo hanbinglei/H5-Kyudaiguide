@@ -1,0 +1,38 @@
+name: Package v1.1.0
+on:
+  push:
+    branches: ['package/v1.1.0-502706332']
+permissions:
+  contents: write
+jobs:
+  upload:
+    if: github.repository == 'hanbinglei/H5-Kyudaiguide' && github.actor == 'hanbinglei'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 'bbd854cac22915ecf55ff6f64dc74a1cfd833081'
+          persist-credentials: false
+      - name: Build and compare every file with the tested package
+        shell: bash
+        run: |
+          TZ=Asia/Tokyo git archive -o H5-Kyudaiguide-v1.1.0.zip --format=zip --prefix=H5-Kyudaiguide/ bbd854cac22915ecf55ff6f64dc74a1cfd833081 -- index.html README.md README.zh.md README.ja.md LICENSE LICENSES DATA-LICENSE.md guide h5-mvp/app.html h5-mvp/data h5-mvp/js dist/kyudaimap-offline.html
+          python3 - <<'PYTHON'
+          import hashlib,zipfile
+          for name, expected in {'H5-Kyudaiguide-v1.1.0.zip': '7c1769c848e8a72b6e5bda2da8891913da7cd8df4e587f22311862226687d429'}.items():
+              d=hashlib.sha256()
+              with zipfile.ZipFile(name) as z:
+                  for n in sorted(z.namelist()):
+                      if not n.endswith('/'):
+                          with z.open(n) as f: d.update(n.encode()+b'\0'+hashlib.file_digest(f,'sha256').digest())
+              if d.hexdigest()!=expected: raise ValueError(name)
+              print('Verified package contents',name)
+          PYTHON
+      - name: Attach only to draft 502706332
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api repos/hanbinglei/H5-Kyudaiguide/releases/502706332 | jq -e '.draft and .tag_name == "v1.1.0" and .target_commitish == "bbd854cac22915ecf55ff6f64dc74a1cfd833081" and (.assets | length) == 0'
+          gh release upload v1.1.0 --repo hanbinglei/H5-Kyudaiguide H5-Kyudaiguide-v1.1.0.zip
