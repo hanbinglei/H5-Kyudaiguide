@@ -41,7 +41,8 @@ window.GuideMap=(()=>{
     mode.textContent=backup?w[2]:holiday?w[3]:w[1];
     mode.setAttribute('aria-pressed',String(backup));
     external.textContent=w[0]+' ↗';
-    external.href=address().href;
+    // 切回地图或译文加载完成也会刷新工具栏，保留当前路线的分享链接。
+    updateExternal();
     $('mapFailureText').textContent=w[4];
     $('mapRetry').textContent=w[5];
     frame.title=Campus.name()+' · '+guide.t('mapTitle');

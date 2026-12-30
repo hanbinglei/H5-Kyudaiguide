@@ -145,10 +145,16 @@ with sync_playwright() as pw:
     p.click("#tabGuide")
     p.click("#tabMap")
     assert win.evaluate("!!(routeFrom&&routeTo)")
-    p.focus("#mapExternal")
-    link=p.get_attribute("#mapExternal","href")
+    p.wait_for_selector("#mapExternal")
+    with p.expect_popup() as opened:
+        p.click("#mapExternal")
+    full=opened.value
+    full.wait_for_selector(".route-summary")
+    link=full.url
     print("Route retained",link)
     assert all(k in link for k in ["from=", "to=", "via=", "lang=en"])
+    assert full.evaluate("!!(routeFrom&&routeTo)")
+    full.close()
     if not live:
         # 模拟地图服务返回无内容的页面。保留备用入口，并允许原地重试。
         p.route("**/KyudaiCampusMap/?*", lambda r:r.fulfill(content_type="text/html",body="<html></html>"), times=1)

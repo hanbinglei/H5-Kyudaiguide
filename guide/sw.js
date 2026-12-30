@@ -13,7 +13,7 @@
  * 独立地图和 ../h5-mvp/ 备用地图不在作用域内，不会被它缓存 —— 这是有意的：
  * 指南是随身要看的，地图是到了校园才用的，没必要为后者占掉学生的存储和流量。
  */
-const VERSION = '20261230b';
+const VERSION = '20261230c';
 const CACHE_PREFIX = 'kyudai-guide:' + self.registration.scope + ':';
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 const CORE = [
