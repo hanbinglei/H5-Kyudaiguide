@@ -415,7 +415,7 @@ const CUNLI_NAMES = {
   '本学記念日':{en:'University Foundation Day',ko:'개교기념일',es:'Aniversario de la Universidad'},
   '学生定期健康診断':{en:'Annual student health check',ko:'학생 정기 건강검진',es:'Revisión médica anual del estudiante'},
   '新入生オリエンテーション':{en:'New student orientation',ko:'신입생 오리엔테이션',es:'Orientación para nuevos estudiantes'},
-  '九大祭・芸工際':{en:'Kyudai Festival / Geiko Festival',ko:'규슈대 축제·게이코 축제',es:'Festival Kyudai / Festival Geiko'},
+  '九大祭・芸工祭':{en:'Kyudai Festival / Geiko Festival',ko:'규슈대 축제·게이코 축제',es:'Festival Kyudai / Festival Geiko'},
   '大学入学共通テスト':{en:'Common Test for University Admissions',ko:'대학입학 공통테스트',es:'Examen común de acceso a la universidad'},
   '一般選抜（前期日程）':{en:'General entrance exam (first round)',ko:'일반선발(전기 일정)',es:'Examen general de acceso (primera convocatoria)'},
   '一般選抜（後期日程）':{en:'General entrance exam (second round)',ko:'일반선발(후기 일정)',es:'Examen general de acceso (segunda convocatoria)'},

@@ -4,7 +4,7 @@
  * 也就是说，最需要翻开它的时刻，恰恰是学生还没有日本网络的时候。
  * 首屏那一批全部预缓存，装一次之后断网、飞行模式、机场无 wifi 都能读。
  *
- * ⚠️ 正文译文包 articles-body-i18n.js【不在 CORE 里】：它单独占 gzip 约 165KB，
+ * ⚠️ 正文译文包 reader-*.js 按语言加载，不在 CORE 里，
  * 而中文读者根本不会加载它。放进 CORE 等于让每个人在首次访问时都下这一份。
  * 它由下面的 stale-while-revalidate 分支在【真正被请求到】的那一次顺手缓存，
  * 所以非中文读者装过一次之后同样离线可读。
@@ -13,7 +13,7 @@
  * 独立地图和 ../h5-mvp/ 备用地图不在作用域内，不会被它缓存 —— 这是有意的：
  * 指南是随身要看的，地图是到了校园才用的，没必要为后者占掉学生的存储和流量。
  */
-const VERSION = '20261230c';
+const VERSION = '20261230d';
 const CACHE_PREFIX = 'kyudai-guide:' + self.registration.scope + ':';
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 const CORE = [
@@ -31,6 +31,7 @@ const CORE = [
   './js/i18n.js',
   './js/render.js',
   './js/search.js',   // 搜索索引与排序（app.js 依赖它，必须在 CORE）
+  './js/data-public.js', './js/edition.js', './js/community.js', './icons/mini-community.png',
   './js/map-pane.js', './js/app.js', './js/data-campuses.js', './js/data-services.js', './js/facility-hours.js', './js/campus.js',
   './css/campus.css', './js/cunli-export.js',
   './js/pulse.js',

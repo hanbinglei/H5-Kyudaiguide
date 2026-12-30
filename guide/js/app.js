@@ -28,7 +28,7 @@ CUNLI.version=CampusData.calendar.version;
 // 必读（置顶）可以有多篇。pinOrder 小的在前 —— 顺序必须是有人做过的决定，
 // 按 updatedAt 排的话，去改一个错别字就会把首页第一张卡换掉。
 // build_guide_articles.js 会卡住「isPinned 却没写 pinOrder」和「pinOrder 撞车」。
-const PINNED=ARTICLES.filter(a=>a.isPinned).sort((a,b)=>(a.pinOrder||0)-(b.pinOrder||0));
+const PINNED=BASE_ARTICLES.filter(a=>a.isPinned).sort((a,b)=>(a.pinOrder||0)-(b.pinOrder||0));
 
 // ── history（localStorage） ──
 const HKEY='kg_history',HMAX=20;
@@ -62,9 +62,10 @@ function onHashChange(){
   const wasArticle=document.body.classList.contains('modal-open');
   document.body.classList.remove('modal-open');
   if(raw.startsWith('category/')){showCategory(decodeURIComponent(raw.slice(9)));setTab('guide');return}
-  const tab=raw.split('?')[0].split('/')[0]||'guide';
+  const tab=raw==='community'?'guide':raw.split('?')[0].split('/')[0]||'guide';
   setTab(tab);
   if(tab==='guide'){renderGrid();if($('searchInput').value.trim()&&runSearch)runSearch()}
+  if(raw==='community')$('community').scrollIntoView({block:'start'});
   if(tab==='cunli')renderCunli();
   if(tab==='faculty')renderFaculties();
   if(tab==='history')renderHistory();
@@ -246,6 +247,7 @@ function renderGrid(){
   applyI18N();
   renderNewcomerZone();
   Campus.render();
+  Community.render();
   // guideHead 里的 %n% 换成实际格数 —— 写死数字一定会过期（曾经写「12 场景」而实际有 15 个）
   const gh=$('guideHead');
   if(gh) gh.textContent=t('guideHead').replace('%n%',CATS.length);
@@ -313,37 +315,18 @@ function resolveRef(name){
   })||null;
 }
 
-/* ── 正文译文包按需加载 ──────────────────────────────────────
-   articles-body-i18n.js 是全站最大的一个文件（gzip 约 165KB，占首屏六成），
-   而【中文读者一个字节都用不上】—— trMap() 在 lang==='zh' 时直接返回 null。
-   原来它挂在 index.html 里同步加载，等于让占多数的中文读者替另外三种语言
-   付流量和解析时间，还挡在首屏渲染前面。
-
-   现在：中文不加载；非中文在启动时并行拉。拉到之前正文照常显示中文，
-   到了再重排一次。拉失败（离线且还没进过缓存）就一直是中文 ——
-   少了译文不该连正文都看不成。 */
-const BUILD=(function(){
-  try{const m=String(document.currentScript&&document.currentScript.src||'').match(/[?&]v=([^&]+)/);return m?m[1]:''}
-  catch(e){return ''}
-})();
-let trState='idle';                 // idle | loading | ready | failed
-const trWaiters=[];
+// 当前语言的正文包与目录、搜索共同更新。翻译失败时保留原文。
 function ensureBodyI18N(cb){
-  if(I18N.getLang()==='zh'||window.ARTICLES_BODY_I18N||trState==='failed'){cb&&cb();return}
-  if(cb)trWaiters.push(cb);
-  if(trState==='loading')return;
-  trState='loading';
-  const flush=ok=>{
-    trState=ok?'ready':'failed';
-    searchRebuild();                    // 译文到位后搜索索引要重建，否则搜不到译文正文
-    trWaiters.splice(0).forEach(f=>{try{f()}catch(e){}});
-  };
-  const s=document.createElement('script');
-  s.src='js/articles-body-i18n.js'+(BUILD?'?v='+encodeURIComponent(BUILD):'');
-  s.async=true;
-  s.onload=()=>flush(true);
-  s.onerror=()=>flush(false);
-  document.head.appendChild(s);
+  GuideEdition.load(changed=>{
+    if(changed){
+      searchRebuild();
+      if(['guide','community'].includes(currentHash())&&!document.querySelector('.qa-form')){
+        if($('searchInput').value.trim())runSearch();
+        else renderGrid();
+      }
+    }
+    cb?.();
+  });
 }
 
 /** 当前语言的译文表（按区块 ID 索引）。整篇没有译文时返回 null。 */
@@ -381,7 +364,8 @@ function bodyBlocks(art){
 
 // ── 文章详情 ──
 function showArticle(id,wantHeading,wantSec){
-  const art=ALL_ARTICLES.find(a=>String(a._id)===String(id));
+  let art=ALL_ARTICLES.find(a=>String(a._id)===String(id));
+  if(art&&!art.campus)({art,sec:wantSec,heading:wantHeading}=GuideEdition.resolve(art,wantSec,wantHeading));
   const campus=art?.campus||(Number(art?.category)>12?Campus.school():'ito');
   if(art&&campus!==Campus.school()){Campus.select(campus);bindCampus();searchRebuild();renderGrid()}
   if(!art){navigate('guide');return}
@@ -411,6 +395,7 @@ function showArticle(id,wantHeading,wantSec){
   // 正文（TOC 取自同一份 blocks，与正文语言必然一致）
   const body=$('articleBody');
   body.innerHTML=window.GuideRender.renderBlocks(blocks,null);
+  GuideEdition.original(art,$('articleHeader'));
   GuideMap.articleLinks(art,$('articleHeader'),openMap);
   $('articleHeader').insertAdjacentHTML('beforeend',Campus.supplement(art));
   $('articleHeader').querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{
@@ -702,7 +687,7 @@ function navOrder(){
 }
 function renderArticleNav(art){
   const box=$('articleNav'); if(!box)return;
-  const order=art.campus?Campus.articles():(Campus.school()==='ito'?navOrder():[]);
+  const order=Campus.school()==='ito'?navOrder():Campus.articles();
   const i=order.findIndex(a=>a&&String(a._id)===String(art._id));
   if(i<0){box.hidden=true;box.innerHTML='';return}
   const prev=i>0?order[i-1]:null, next=i<order.length-1?order[i+1]:null;
@@ -837,6 +822,7 @@ function initSearch(){
 function showSearchResults(list,q,via){
   guideView('list');
   Campus.render(q);
+  Community.render(q);
   // 结果必须落在第一屏：页面可能停在新生专区中段，不滚回顶部就等于看不到结果
   try{window.scrollTo(0,0)}catch(e){}
   $('catListHead').textContent=t('searchLabel')+' — '+q+(list.length?' · '+t('searchCount').replace('%n%',list.length):'');

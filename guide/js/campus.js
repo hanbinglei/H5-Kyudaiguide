@@ -11,6 +11,7 @@ const words={
   es:['Ito','Hospital','Ohashi','Chikushi','Por tema','Comedor','Horarios','Tareas','Campus','Última guía en chino','Mapa','Piscina','Ver todo','Policía','Ambulancia / bomberos','Consulta médica en Fukuoka'],
   ko:['이토','병원','오하시','지쿠시','주제별','학식','이용 시간','할 일','캠퍼스','최신 중국어 가이드','지도','수영장','전체','경찰','구급・화재','후쿠오카 응급 상담']
 };
+const tr=s=>window.GuideEdition?.term(s)||s;
 const keys=['ito','hospital','ohashi','chikushi'];
 const lang=()=>GuideI18N.getLang(),w=i=>(words[lang()]||words.en)[i];
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
@@ -28,7 +29,7 @@ function articles(){return data.articles.filter(a=>a.campus===school)}
 function active(base){
   const list=articles();
   if(school!=='ito')return list;
-  return lang()==='zh'?list.concat(base.filter(a=>Number(a.category)>12)):base;
+  return list.concat(base.filter(a=>Number(a.category)>12));
 }
 const link=(url,text)=>/^https?:\/\//.test(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(text)+' ↗</a>':'';
 const button=(action,id,label,selected)=>'<button type="button" data-'+action+'="'+esc(id)+'" aria-pressed="'+!!selected+'">'+esc(label)+'</button>';
@@ -42,17 +43,17 @@ function directory(q=''){
     if(!needle&&group!==i)return '';
     return Object.entries(labels).map(([key,title])=>{
       if(!needle&&filter&&key!==filter)return '';
-      const list=rows.filter(r=>r.key===key&&((!r.sub&&(!needle||matches(title+name)))||
-        (needle&&matches(r.label+' '+r.raw+' '+(r.label.includes('自行车')?'自行车保险':'')))));
+      const list=rows.filter(r=>r.key===key&&((!r.sub&&(!needle||matches(tr(title)+tr(name)+title+name)))||
+        (needle&&matches(tr(r.label)+' '+r.label+' '+r.raw+' '+(r.label.includes('自行车')?'自行车保险':'')))));
       if(!list.length)return '';
-      return '<h4>'+esc(title)+'</h4>'+list.map(r=>'<a class="cp-row" href="#article/'+r.id+(r.sec?'?sec='+r.sec:'')+'"><span>'+esc(r.label)+'</span><small>'+esc(GuideI18N.catName(r.category))+' ›</small></a>').join('');
+      return '<h4>'+esc(tr(title))+'</h4>'+list.map(r=>'<a class="cp-row" href="#article/'+r.id+(r.sec?'?sec='+r.sec:'')+'"><span>'+esc(tr(r.label))+'</span><small>'+esc(GuideI18N.catName(r.category))+' ›</small></a>').join('');
     }).join('');
   }).join('');
 }
 function directoryPanel(){
   const labels=data.groups[group][1];
-  return '<div class="cp-groups">'+data.groups.map(([name],i)=>button('group',i,name,group===i)).join('')+'</div>'+
-    '<div class="cp-filters">'+Object.entries(labels).filter(([key])=>data.rows.some(r=>r.campus===school&&r.key===key)).map(([key,v])=>button('filter',key,v,key===filter)).join('')+'</div>'+directory();
+  return '<div class="cp-groups">'+data.groups.map(([name],i)=>button('group',i,tr(name),group===i)).join('')+'</div>'+
+    '<div class="cp-filters">'+Object.entries(labels).filter(([key])=>data.rows.some(r=>r.campus===school&&r.key===key)).map(([key,v])=>button('filter',key,tr(v),key===filter)).join('')+'</div>'+directory();
 }
 function emergency(q){
   if(!/^(?:110|119|#?7119|0924710099|报警|警察|火警|火灾|消防|救护车|急救|救急|救急車|火事|救命|紧急|应急|緊急|求助|急救咨询|急病咨询|emergency|ambulance|police|fire)(?:电话|号码|連絡先|電話|求助|联系|联系方式|联系人|打几号|打什么电话|是多少)?$/.test(norm(q)))return '';
@@ -92,10 +93,10 @@ function hours(){
 function tasks(){
   return '<p>仅保存在当前浏览器 · '+w(keys.indexOf(school))+'</p>'+data.tasks.map(t=>{
     const a=articles().find(a=>a.category===({certificate:'6',residence:'2',bank:'4',scholarship:'6'})[t.id]);
-    return '<h4>'+esc(t.title)+'</h4><p>'+esc(t.intro||t.summary)+'</p>'+t.steps.map(([id,s])=>{
+    return '<h4>'+esc(tr(t.title))+'</h4><p>'+esc(tr(t.intro||t.summary))+'</p>'+t.steps.map(([id,s])=>{
       const key='kg_task_'+school+'_'+t.id+'_'+id;
-      return '<label><input type="checkbox" data-task="'+key+'" '+(get(key)==='1'?'checked':'')+'>'+esc(s)+'</label>';
-    }).join('')+link(t.url,t.source)+' <a href="#article/'+a._id+'">'+esc(a.title)+' ›</a>';
+      return '<label><input type="checkbox" data-task="'+key+'" '+(get(key)==='1'?'checked':'')+'>'+esc(tr(s))+'</label>';
+    }).join('')+link(t.url,tr(t.source))+' <a href="#article/'+a._id+'">'+esc(tr(a.title))+' ›</a>';
   }).join('');
 }
 function render(search=''){
@@ -105,7 +106,7 @@ function render(search=''){
   const extra=search?emergency(search)+(rows?'<details open><summary>'+w(4)+'</summary>'+rows+'</details>':''):panel?screens[panel]():'';
   el.innerHTML='<div class="cp-tabs" role="group" aria-label="'+w(8)+'">'+keys.map((k,i)=>button('school',k,w(i),k===school)).join('')+'</div>'+
     '<div class="cp-actions">'+[4,5,6,7].map(i=>button('panel',i,w(i),!search&&panel===String(i))).join('')+'</div>'+
-    (extra?'<section class="cp-box" lang="zh">'+(lang()==='zh'?'':'<small>'+w(9)+'</small>')+extra+'</section>':'');
+    (extra?'<section class="cp-box">'+(lang()==='zh'||panel==='4'||panel==='7'||search?'':'<small>'+w(9)+'</small>')+extra+'</section>':'');
 }
 function init(refresh,openMap){
   select(school);
@@ -136,14 +137,10 @@ function showDining(){
 
 }
 function supplement(art){
-  const latest=data.articles.find(a=>a._id==='campus-'+art._id);
-  if(latest)return '<a class="cp-latest" href="#article/'+latest._id+'">'+w(9)+' · 2026-12-26 ›</a>';
-  const translated=art.campus==='ito'&&lang()!=='zh'
-    ?'<a class="cp-latest" href="#article/'+art._id.slice(7)+'">'+esc(GuideI18N.UI[lang()].self)+' · '+esc(GuideI18N.catName(art.category))+' ›</a>':'';
-  const quick=art.quick?.length?'<div class="cp-quick">'+art.quick.map(t=>'<a href="#article/'+art._id+'?sec='+t.sec+'">'+esc(t.label)+'</a>').join('')+'</div>':'';
-  if(!art.checks?.length)return translated+quick;
-  return translated+quick+'<details class="cp-review"><summary>帮忙核对 · '+art.checks.length+'</summary><p>选择问题可回看原节。有出入可点「纠错」补充说明，网页不会自动提交答案。</p>'+
-    art.checks.map((q,i)=>'<div class="cp-row"><a href="#article/'+art._id+'?sec='+q.sec+'">'+esc(q.prompt)+' ›</a><button type="button" data-review="'+i+'">纠错</button></div>').join('')+'</details>';
+  const quick=art.quick?.length?'<div class="cp-quick">'+art.quick.map(t=>'<a href="#article/'+art._id+'?sec='+t.sec+'">'+esc(tr(t.label))+'</a>').join('')+'</div>':'';
+  if(!art.checks?.length)return quick;
+  return quick+'<details class="cp-review"><summary>帮忙核对 · '+art.checks.length+'</summary><p>选择问题可回看原节。有出入可点「纠错」补充说明，网页不会自动提交答案。</p>'+
+    art.checks.map((q,i)=>'<div class="cp-row"><a href="#article/'+art._id+'?sec='+q.sec+'">'+esc(tr(q.prompt))+' ›</a><button type="button" data-review="'+i+'">纠错</button></div>').join('')+'</details>';
 }
 // 旧版深链及翻译保持可用，中文时间线优先指向核对后的章节。
 const targets={
@@ -155,7 +152,7 @@ const targets={
 };
 function newcomer(it){
   const sec=targets[it.sec];
-  if(lang()==='zh'&&sec&&data.rows.some(r=>r.id==='campus-'+it.ref&&r.sec===sec))
+  if(sec&&data.rows.some(r=>r.id==='campus-'+it.ref&&r.sec===sec))
     return '#article/campus-'+it.ref+'?sec='+sec;
   return '#article/'+encodeURIComponent(it.ref)+(it.sec?'?sec='+encodeURIComponent(it.sec):'');
 }

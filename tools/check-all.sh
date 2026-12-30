@@ -51,6 +51,8 @@ run_soft() {   # 名称 · 命令（只报数字）
 
 echo "=== 硬性校验（失败即 CI 红）==="
 run_hard "四校区、服务和跨年巴士" node tools/test_campuses.js
+run_hard "公开专题及社区问答" node tools/build_public_guide.js --check
+run_hard "四语阅读副本" node tools/build_reader_languages.js --check
 run_hard "楼内设施目录与搜索" node tools/test_indoor_facilities.js
 run_hard "JTCs 后期日程与译文" node tools/test_jtcs_2026f.js
 run_hard "巴士季后交通入口" node tools/test_bus_season_ended.js

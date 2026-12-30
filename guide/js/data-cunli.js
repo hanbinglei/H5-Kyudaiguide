@@ -69,7 +69,7 @@ const CUNLI_DATA = {
     {"id":"c15","title":"秋学期開始","zh":"秋学期开始","date":"2026-10-01","end":"","type":"term","star":false,"src":"kyudai"},
     {"id":"c16","title":"秋季入学式","zh":"秋季入学典礼","date":"2026-10-02","end":"","type":"admin","star":false,"src":"kyudai","place":{"id":"617112195","ja":"椎木講堂","zh":"椎木讲堂（大学本部）"}},
     {"id":"c42","title":"スポーツの日","zh":"体育节","date":"2026-10-12","end":"","type":"holiday","star":false,"src":"cao"},
-    {"id":"c17","title":"九大祭・芸工際","zh":"九大祭 · 芸工祭（校园祭）","date":"2026-10-30","end":"2026-11-02","type":"event","star":false,"src":"kyudai"},
+    {"id":"c17","title":"九大祭・芸工祭","zh":"九大祭 · 芸工祭（校园祭）","date":"2026-10-30","end":"2026-11-02","type":"event","star":false,"src":"kyudai"},
     {"id":"c43","title":"文化の日","zh":"文化日","date":"2026-11-03","end":"","type":"holiday","star":false,"src":"cao"},
     {"id":"c44","title":"勤労感謝の日","zh":"勤劳感谢日","date":"2026-11-23","end":"","type":"holiday","star":false,"src":"cao"},
     {"id":"c18","title":"秋学期終了","zh":"秋学期结束","date":"2026-12-06","end":"","type":"term","star":false,"src":"kyudai"},

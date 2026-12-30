@@ -51,3 +51,35 @@ body:not(.map-open) .map-tools{display:none}
 .map-tools button:hover,.map-tools a:hover{text-decoration:underline}
 #mapFailure{padding:8px 12px;color:var(--brand);background:#fff7e6;font-size:14px}
 @media(max-height:500px){body.map-open .topbar{display:none}}
+
+/* 社区公开问答 */
+.qa-panel{margin:-6px 0 16px;border:1px solid #e6d3da;background:#fff;border-radius:14px;color:#3d3135;font-size:14px;overflow-wrap:anywhere}
+.qa-panel summary,.cp-latest summary{cursor:pointer;color:var(--brand);font-weight:600;padding:10px 0;line-height:1.5}
+.qa-panel>summary{padding:12px 14px;background:#fdf8fa;border-radius:14px;font-size:15px}
+.qa-panel small{display:inline-block;color:#805262;font-size:12px;font-weight:500;margin-left:8px}
+.qa-panel>summary small{float:right;line-height:22px}
+.qa-panel[open]>summary{border-radius:14px 14px 0 0}
+.qa-body{padding:4px 14px 10px;line-height:1.65}
+.qa-body p{margin:8px 0}
+.qa-body .qa-asof,.qa-body>p{font-size:13px;color:#735f66}
+.qa-post{background:#f6f8f6;color:#2a5449;padding:0 12px;border-radius:10px}
+.qa-post summary{color:inherit}
+.qa-post img{display:block;max-width:100%;height:auto;margin:auto}
+.qa-query{border:1px solid #dfd4d9;border-radius:9px;padding:10px;font:inherit;font-size:16px;width:100%;box-sizing:border-box}
+.qa-filters,.qa-foot{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:9px 0}
+.qa-body button{border:none;border-radius:9px;background:#f7eff2;color:var(--brand);padding:8px 10px;font:inherit;cursor:pointer}
+.qa-body button[aria-pressed=true]{background:var(--brand);color:white}
+.qa-item{border-top:1px solid #efe8ea}
+.qa-item ol{padding-left:24px}
+.qa-item li{white-space:pre-line;margin:10px 0}
+.qa-foot{justify-content:space-between}
+.qa-foot a{color:var(--brand)}
+.cp-latest{cursor:auto}
+.cp-latest .article-body{white-space:normal}
+#community{scroll-margin-top:112px}
+.qa-body [data-ask],.qa-body [data-answer]{background:var(--brand);color:white;margin:5px 0 10px}
+.qa-body .qa-post{margin:3px 0 12px}
+.qa-form{padding:10px 12px;margin-bottom:12px;border:1px solid #e6d3da;border-radius:10px;font-size:14px}
+.qa-form textarea{display:block;box-sizing:border-box;width:100%;font:inherit;font-size:16px;margin:6px 0;border:1px solid #dfd4d9;border-radius:8px;padding:8px}
+.qa-form button[type=submit]{color:white;background:var(--brand)}
+.qa-form input{accent-color:var(--brand)}

@@ -2,10 +2,18 @@
 
 这里维护原有 18 篇多语指南及专题。四校区中文阅读版另由 [同步脚本](../tools/sync_campuses.js) 从相邻小程序项目生成。普通读者和静态服务器无需小程序源码。
 
+## 公开问答与专题
+
+- [社区问答](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=zh#community) 展示 2026-12-30 核对的 14 个伊都话题、16 条公开回答。其他校区保留独立提问入口。网页通过原有 Google Apps Script 向编辑提交待审文字，用户必须主动同意审核后匿名公开。客户端无法确认后台收件。微信投稿、审核与积分仍在小程序内，两个后台不自动互写。
+- 更新 content/community-public.json 前，核对 articles 中仍公开的热题。新回答需同时满足 type=answer、status=published、consentPublic=true。旧回答只使用小程序 legacy-public-answers 的已公开白名单，按原文校验、撤回状态和所属话题再次筛选。保留显示文字和公开站内索引，禁止导出账号、原始数据库 ID 和私密投稿。下架时同时去掉问答、对应译文和离线缓存，更新版本并重新发布。Git 历史和旧设备缓存不会自动消失。
+- content/mini-specials.json 的《留学反诈》《落地后 30 天》《新伊都国風土記》取自正式库公开正文。guide/js/edition.js 按文章 ID 替换旧专题、补充置顶入口。原有 H5 专题、翻译对照和旧链接仍用于兼容。
+- 依次运行 node tools/build_public_guide.js、node tools/build_reader_languages.js 和 bash tools/check-all.sh --quick。新校区正文和专题共 55 篇。每个语言包保留原有可对齐译文，新增词条从 content/reader-语言.json 取用，content/reader-terms.json 内的人工修订优先级最高，顺序为日、英、韩、西。首次补译使用本地 M2M100 1.2B，含机器翻译，金额、手续和安全信息需核对中文及官方资料。新增原文可先运行 node tools/build_reader_languages.js --extract 查看 docs/reader-input.json。更新相应字典和页面缓存版本后重建。
+- python tools/test_public_guide.py 覆盖四校区、五语、提问、回答、举报和专题。加 --live 验证线上版，测试会拦截所有表单请求，不向正式后台发送测试消息。
+
 ## 四校区阅读版与地图
 
 - 伊都取小程序 docs/content/priority-a-20261214 和 priority-bc-20261214 的 12 篇修订稿。其余校区取 campus-articles 和 campus-december 展开后的 36 篇。再应用 12 月 26 日的目录、节标题与阅读副本修订。日期代表本地整理批次，各条公告有独立期限。
-- 目录按完整原题生成稳定锚点，原版 H5 的 ID 与旧锚点仍可访问。中文伊都分类优先展示新版，其他语言沿用原译文并提供新版中文链接。其他三校区正文为中文。42 个快捷入口沿用小程序标题映射。114 个核对提示中，113 个匹配修订稿和原节标题，深夜领钥匙一题改为核对错过接待时间时的安排。网页沿用自愿纠错表单，不接入微信积分、投票和用户数据。
+- 目录按完整原题生成稳定锚点，原版 H5 的 ID 与旧锚点仍可访问。五种语言均优先使用当前四校区版本。旧版章节链接优先按原题和已核对的对应关系跳转，已移除的章节回到新版篇首。42 个快捷入口沿用小程序标题映射。114 个核对提示中，113 个匹配修订稿和原节标题，深夜领钥匙一题改为核对错过接待时间时的安排。网页沿用自愿纠错表单，不接入微信积分、投票和用户数据。
 - 菜单、泳池和 48 项设施按日本时间读取本地快照。过期日历不推断开放状态。原始时刻表由 H5 维护，昭和特别表另从小程序导出，65 班的终点不算发车站。伊都以外三个校区的建筑及路网为基础覆盖。
 - 从仓库根目录运行 node tools/sync_campuses.js ../Kyudaiguide 后，检查数据差异和公开范围，更新 guide/index.html 及 guide/sw.js 版本。再运行 node tools/build_guide_articles.js 和 python tools/build_offline.py。单文件只包含地图，指南的离线读取通过 Service Worker 实现。
 - 伊都在线地图由 guide/js/map-pane.js 按需加载 KyudaiCampusMap。入口示例为 [日语检索 2304](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=ja#map?q=2304)。楼栋用 #map?focus=166556363。同源部署支持双向语言同步和另页打开当前路线。本地跨域预览通过网址传参，无法读取独立站内的选择。其他校区及伊都备用地图使用 h5-mvp/app.html。

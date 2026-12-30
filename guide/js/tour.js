@@ -268,7 +268,7 @@ function start(force) {
     在他面前先弹一套引导，是把他要看的东西挡住。那种情况下不自动放。 */
 function auto() {
   try {
-    if (seen() || /^#map(?:\?|$)/.test(location.hash)) return;
+    if (seen() || location.hash==='#community' || /^#map(?:\?|$)/.test(location.hash)) return;
     if (/^#(article|category)\//.test(location.hash || '')) { markSeen(); return; }
     setTimeout(function () { if(!document.body.classList.contains('map-open'))start(false); }, 450);   // 等首屏渲染完再打光
   } catch (e) {}

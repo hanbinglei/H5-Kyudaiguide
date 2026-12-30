@@ -6,6 +6,8 @@
 
 [Guide](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [Map](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=en#map) · [Data and checks](content/README.md)
 
+[Community Q&A](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=en#community) shows a dated snapshot of public questions and answers. Web contributions go to the editors for review. WeChat points remain in the mini program. The 48 campus guides and 7 features are available in Chinese, Japanese, English, Korean and Spanish. New translations include machine translation. Check the Chinese original and official notices for important details.
+
 Choose Ito, Hospital, Ohashi or Chikushi. Each campus has 12 Chinese guides, searchable by task or section. The original 18 multilingual articles and their links remain available. The map uses the selected campus’s buildings, facilities and walking network. Detailed 3D, classroom and bus features are specific to Ito.
 
 Dining, library and pool information comes from dated snapshots. Check linked notices for changes. The special Showa timetable covers 30 December 2026 through 3 January 2027 in Japan. Checklist progress stays in the browser.
