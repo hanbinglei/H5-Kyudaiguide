@@ -361,9 +361,6 @@ function getLang(){
 let lang = getLang();
 function setLang(v){ if(!UI[v]) v='zh'; lang=v; try{ localStorage.setItem('kyudai-lang',v); }catch(e){}
   applyDocLang();
-  // 同源地图直接更新文案，避免重载丢失路线。
-  const frame=typeof document!=='undefined'&&document.getElementById?.('mapFrame');
-  if(frame && frame.getAttribute('src')) frame.contentWindow?.setMapLanguage?.(v);
 }
 /* ── 村历条目名的 en / ko ──────────────────────────────────────
    data-cunli.js 是从生成器产出的移植件，只带 ja（title）与 zh，没有 en/ko。

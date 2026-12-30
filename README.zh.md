@@ -4,7 +4,7 @@
 
 ## 四校区更新 · 2026-12-30
 
-[打开指南](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [打开地图](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html) · [内容来源与验证](content/README.md)
+[打开指南](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [打开地图](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=zh#map) · [内容来源与验证](content/README.md)
 
 首页切换伊都、病院、大桥、筑紫后，办事目录、文章、搜索、食堂、设施和地图跟随校区。每个校区 12 篇中文指南，共 278 节、139 个小标题，另有 6 个文首求助入口。伊都 7 篇长文提供 42 个常用事项。清单在当前浏览器内分校区保存。
 
@@ -17,7 +17,9 @@
 
 - 📦 离线单文件（双击即用、可微信/LINE 直接发）— [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html)（约 9.9 MB，零网络请求）
 
-指南的地图标签和离线包共用 `h5-mvp/app.html`。按住右键或 Ctrl 拖动可以旋转和俯仰。搜索教室号可查看已收录的楼层图，并规划到所属楼栋的步行路线。鸟瞰视图放大到 16 级开始显示全校树冠，18 级显示完整密度。树冠按国土地理院正射航片判读，树高和树形为示意。
+伊都在线地图直接加载 [KyudaiCampusMap](https://hanbinglei.github.io/KyudaiCampusMap/?lang=zh)，后续更新随独立站生效。可从指南搜索教室、从食堂卡片定位楼栋，或另页打开已规划的路线。查昭和巴士跨年特别班次请切换到备用地图。其余三个校区、伊都备用地图与离线包仍使用 `h5-mvp/app.html`。
+
+按住右键或 Ctrl 拖动可以旋转和俯仰。搜索教室号可查看已收录的楼层图，并规划到所属楼栋的步行路线。鸟瞰视图放大到 16 级开始显示全校树冠，18 级显示完整密度。树冠按国土地理院正射航片判读，树高和树形为示意。
 
 ---
 

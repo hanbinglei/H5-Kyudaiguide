@@ -23,10 +23,6 @@ function select(id){
   school=id;save('kg_school',id);panel='';group=0;filter='';
   const url=new URL(location.href);
   if(url.searchParams.has('campus')){url.searchParams.set('campus',id);history.replaceState(null,'',url)}
-  const f=$('mapFrame');
-  const src=new URL(f.dataset.src,document.baseURI);src.searchParams.set('campus',id);
-  if(f.src&&new URL(f.src).searchParams.get('campus')!==id)f.removeAttribute('src');
-  f.dataset.src=src.href;
 }
 function articles(){return data.articles.filter(a=>a.campus===school)}
 function active(base){
@@ -176,5 +172,5 @@ function eventName(it,l){
   const names=it.id?.startsWith('ito-gallery-talk-')?['Autumn exhibition gallery talk','가을 전시 해설','Visita guiada a la exposición de otoño']:events[it.id];
   return names?.[['en','ko','es'].indexOf(l)];
 }
-return {init,render,select,active,articles,supplement,showDining,takeTop,newcomer,eventName,school:()=>school,name:()=>w(keys.indexOf(school))};
+return {init,render,select,active,articles,supplement,showDining,takeTop,newcomer,eventName,schools:()=>keys.map((key,i)=>[key,w(i)]),schoolLabel:()=>w(8),school:()=>school,name:()=>w(keys.indexOf(school))};
 })();

@@ -4,7 +4,7 @@
 
 ## 4キャンパス対応 · 2026-12-30
 
-[ガイド](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [地図](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html) · [データと検証](content/README.md)
+[ガイド](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [地図](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=ja#map) · [データと検証](content/README.md)
 
 伊都・病院・大橋・筑紫の各キャンパスで、中国語の生活ガイドを12件ずつ収録しました。目的別の検索、施設の検索と徒歩経路の表示ができます。従来の多言語記事18件とリンクも引き続き利用できます。詳細な3D表示、教室検索、バスの時刻表は伊都が対象です。
 
@@ -24,7 +24,9 @@
 - 📦 オフライン単一ファイル（ダブルクリックで起動、WeChat/LINE でそのまま共有可）—
   [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html)（約 9.9 MB、ネットワークリクエストゼロ）
 
-ガイドの地図タブとオフライン版は `h5-mvp/app.html` を使用します。右ドラッグまたは Ctrl キーを押しながらのドラッグで視点を回転・傾斜できます。教室番号を検索すると、収録済みのフロア図と建物への徒歩経路を確認できます。
+伊都のオンライン地図には [KyudaiCampusMap](https://hanbinglei.github.io/KyudaiCampusMap/?lang=ja) の更新がそのまま反映されます。ガイドから教室を検索したり、食堂の建物を表示したり、経路を別画面で開いたりできます。昭和バスの年末年始特別ダイヤは予備の地図で確認できます。他の3キャンパス、伊都の予備の地図、オフライン版には引き続き `h5-mvp/app.html` を使用します。
+
+右ドラッグまたは Ctrl キーを押しながらのドラッグで視点を回転・傾斜できます。教室番号を検索すると、収録済みのフロア図と建物への徒歩経路を確認できます。
 
 ---
 

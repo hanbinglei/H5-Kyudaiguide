@@ -11,6 +11,8 @@ const CUNLI=window.CUNLI_DATA||{items:[],range:{from:'2026-01-01',to:'2027-12-31
 const U=window.CunliUtils||(typeof CunliUtils!=='undefined'?CunliUtils:null);
 const I18N=window.GuideI18N;
 const t=k=>I18N.t(k);
+const requestedLang=new URLSearchParams(location.search).get('lang');
+if(I18N.LANGS.includes(requestedLang))I18N._s(requestedLang);
 
 // ── 分类 → 文章（迁移后每分类恰有一篇 guide-<slug>；cat13 反诈走置顶位） ──
 const CAT_ART={};
@@ -71,14 +73,12 @@ function onHashChange(){
     if(tab==='guide')restoreScroll(Campus.takeTop()?0:guideScrollY);
   }
 }
-/** 地图 iframe 首次真正需要时才注入 src。地图侧数据约 500KB，
-    默认进来的人是来看指南的，不该替他先下载。 */
-function mountMap(){
-  const f=$("mapFrame");
-  if(f&&!f.src&&f.dataset.src)f.src=f.dataset.src;
+function openMap(target){
+  GuideMap.request(target);
+  navigate('map');
 }
 function setTab(tab){
-  if(tab==='map')mountMap();
+  document.body.classList.toggle('map-open',tab==='map');
   // 底部指示条完全由 CSS 的 .tab.on::after 处理，这里只管切 .on
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
   document.querySelectorAll('.pane').forEach(p=>{
@@ -87,6 +87,7 @@ function setTab(tab){
   });
   if(!currentHash().startsWith('article/')&&!currentHash().startsWith('category/'))
     $('pane-article').style.display='none';
+  if(tab==='map')GuideMap.mount();
 }
 
 // ── 语言 ──
@@ -96,7 +97,11 @@ function initLang(){
   if(!sel||!I18N)return;
   sel.innerHTML=I18N.LANGS.map(k=>`<option value="${k}"${k===I18N.getLang()?' selected':''}>${(I18N.UI[k]||{}).self||k}</option>`).join('');
   sel.addEventListener('change',()=>{
-      I18N.setLang(sel.value);bindCampus();applyI18N();searchRebuild();
+      const url=new URL(location.href);
+      if(url.searchParams.has('lang')){
+        url.searchParams.set('lang',sel.value);history.replaceState(null,'',url);
+      }
+      I18N.setLang(sel.value);GuideMap.setLanguage();bindCampus();applyI18N();searchRebuild();
       // 搜索结果区不随 applyI18N 重绘（它由搜索框的输入事件驱动）。停在结果页时切语言，
       // 标题/条数/摘要会一起停在上一个语言 —— 重跑一次上次的查询即可。
       if(typeof runSearch==='function'&&($('searchInput')||{}).value.trim())runSearch();
@@ -132,7 +137,7 @@ let searchKbd={idx:-1,cards:[],set:function(){}};
 function applyI18N(){
   $('brandSub').textContent='九州大学 · '+Campus.name();
   $('searchInput').placeholder=t('searchPh');
-  $('mapTip').textContent=t('mapTip');
+
   const bt=$('btnToTop'); if(bt)bt.title=t('toTop');   // 悬浮按钮只有图标，靠 title 说明
   // 状态条里的文案（来访人数/天气/打卡）由 pulse.js 自己管，这里叫它重算一遍
   if(window.Pulse)window.Pulse.render();
@@ -189,8 +194,8 @@ function applyI18N(){
   document.title=t('docTitle');
   // ② 底栏的 aria-label —— 读屏软件用的，看不见但影响无障碍
   const tb=document.querySelector('.tabbar'); if(tb)tb.setAttribute('aria-label',t('navAria'));
-  // ③ 地图 iframe 的 title（同样是无障碍用的）
-  const mf=$('mapFrame'); if(mf)mf.setAttribute('title',t('mapTitle'));
+  // ③ 地图工具栏和无障碍标题
+  GuideMap.select();
   // ④ 村历翻月按钮的 aria-label（只有 ‹ › 符号，全靠它说明）
   const bp=$('btnPrev'); if(bp)bp.setAttribute('aria-label',t('prevMonth'));
   const bn=$('btnNext'); if(bn)bn.setAttribute('aria-label',t('nextMonth'));
@@ -406,6 +411,7 @@ function showArticle(id,wantHeading,wantSec){
   // 正文（TOC 取自同一份 blocks，与正文语言必然一致）
   const body=$('articleBody');
   body.innerHTML=window.GuideRender.renderBlocks(blocks,null);
+  GuideMap.articleLinks(art,$('articleHeader'),openMap);
   $('articleHeader').insertAdjacentHTML('beforeend',Campus.supplement(art));
   $('articleHeader').querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{
     const q=art.checks[Number(b.dataset.review)];
@@ -452,10 +458,7 @@ function showArticle(id,wantHeading,wantSec){
       btn.addEventListener('click',()=>{
         const ref=btn.dataset.guide;
         if(ref==='今日食堂菜单'){Campus.showDining();return}
-        if(ref==='病院东门'){
-          const url=new URL($('mapFrame').dataset.src,document.baseURI);
-          url.searchParams.set('q','東門');$('mapFrame').src=url.href;navigate('map');return;
-        }
+        if(ref==='病院东门'){openMap({q:'東門'});return}
         if(ref==='2026 秋 ESP'){navigate('article/guide-newcomer?sec=1f2a3b');return}
         if(ref.startsWith('留学反诈')){navigate('article/guide-antifraud');return}
         const hit=resolveRef(ref||'');
@@ -846,16 +849,7 @@ function showSearchResults(list,q,via){
     const button=document.createElement('button');
     button.type='button'; button.className='sug-b map-search-action';
     button.textContent=t('searchPlaces')+' · '+q;
-    button.onclick=()=>{
-      const frame=$('mapFrame');
-      const existing=frame.contentDocument && frame.contentWindow.searchCampusMap;
-      if(existing && existing(q)){
-        histAdd(q); navigate('map'); return;
-      }
-      const url=new URL(frame.dataset.src, document.baseURI);
-      url.searchParams.set('q',q); frame.src=url.href;
-      histAdd(q); navigate('map');
-    };
+    button.onclick=()=>{histAdd(q);openMap({q})};
     box.prepend(button);
   };
   if(!list.length){              // 零结果不能只说「没有」——给可点的关键词，别让用户空手走
@@ -1110,11 +1104,18 @@ function init(){
     bindCampus();searchRebuild();renderGrid();
     if($('searchInput').value.trim())runSearch();
     else $('searchClear').classList.remove('show');
-  },key=>{
-    const frame=$('mapFrame'),url=new URL(frame.dataset.src,document.baseURI);
-    url.searchParams.set(/^\d+$/.test(key)?'focus':'q',key);
-    frame.src=url.href;navigate('map');
+  },key=>openMap(/^\d+$/.test(key)?{focus:key}:{q:key}));
+  GuideMap.init(id=>{
+    Campus.select(id);
+    if(currentHash().startsWith('map?'))history.replaceState(null,'','#map');
+    bindCampus();searchRebuild();applyI18N();
   });
+  // 首次打开可从分享链接指定地图查询，不在切换语言时重复执行。
+  if(currentHash().split('?')[0]==='map'){
+    const params=new URLSearchParams(currentHash().split('?')[1]||'');
+    const focus=params.get('focus'),q=params.get('q');
+    if(focus||q)GuideMap.request(focus?{focus}:{q});
+  }
   initLang();applyI18N();searchRebuild();initSearch();renderGrid();initCunli();renderHistory();
   initFeedback();                // 反馈入口（文章底部 / 指南页底部）
   // 新生专区的「全部主题」出口：首页靠 body 滚动，自己算偏移比 scrollIntoView 稳

@@ -4,7 +4,7 @@
 
 ## Four-campus update · 2026-12-30
 
-[Guide](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [Map](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html) · [Data and checks](content/README.md)
+[Guide](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [Map](https://hanbinglei.github.io/H5-Kyudaiguide/guide/?campus=ito&lang=en#map) · [Data and checks](content/README.md)
 
 Choose Ito, Hospital, Ohashi or Chikushi. Each campus has 12 Chinese guides, searchable by task or section. The original 18 multilingual articles and their links remain available. The map uses the selected campus’s buildings, facilities and walking network. Detailed 3D, classroom and bus features are specific to Ito.
 
@@ -17,7 +17,9 @@ Dining, library and pool information comes from dated snapshots. Check linked no
 
 - 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (9.9 MB, zero network requests)
 
-The guide map tab and offline build use `h5-mvp/app.html`. Right-drag or Ctrl-drag to rotate and tilt the campus. Search a classroom number to open its floor plan and start a walking route to its building.
+The online Ito map loads [KyudaiCampusMap](https://hanbinglei.github.io/KyudaiCampusMap/?lang=en) directly, so its updates appear in the guide. Search for a classroom, locate a dining hall from its card, or open a planned route in a new tab. Switch to the backup map for the Showa Bus New Year timetable. The other three campuses, the Ito backup and the offline build still use `h5-mvp/app.html`.
+
+ Right-drag or Ctrl-drag to rotate and tilt the campus. Search a classroom number to open its floor plan and start a walking route to its building.
 
 ---
 

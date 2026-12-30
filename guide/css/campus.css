@@ -31,3 +31,23 @@
 .cp-quick a,.cp-review button{background:#fbf1f4;color:#792940;border:0;border-radius:9px;padding:9px;text-align:center;text-decoration:none;font-size:14px}
 .cp-review button{flex:none;cursor:pointer}
 .cp-quick a:hover,.cp-review button:hover{background:#f4dfe5}
+
+/* 地图内已有检索框。保留指南语言及底栏，剩余高度交给地图。 */
+body.map-open #app{height:100vh;height:100dvh;min-height:0;padding-bottom:0}
+body.map-open #main{display:flex;min-height:0;padding:0}
+body.map-open .tabbar{position:static;transform:none;padding-bottom:env(safe-area-inset-bottom)}
+body.map-open .topbar-inner{margin-bottom:0}
+body.map-open #searchWrap,body.map-open #tourOpen,body.map-open #brandSub{display:none}
+body.map-open #langSwitch{margin-left:auto}
+body.map-open #pane-map{display:flex;flex-direction:column;min-width:0;width:100%;border:0;border-radius:0}
+body.map-open #mapFrame{flex:1 1 auto;min-height:0;height:0}
+body:not(.map-open) .map-tools{display:none}
+.map-tools{display:flex;align-items:center;gap:6px;padding:5px 10px;background:#fff;border-bottom:1px solid #ece6e7;font-size:13px;color:var(--brand)}
+.article-map-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:12px;color:var(--brand);font-size:13px}
+.article-map-links button,.map-tools select,.map-tools button,#mapRetry{border:0;border-radius:9px;padding:7px;color:inherit;background:#f9f2f4;font:inherit;cursor:pointer}
+.map-tools select{max-width:36%;font-weight:650}
+.map-tools a{margin-left:auto;padding:6px 0;white-space:nowrap}
+.map-tools button{background:transparent}
+.map-tools button:hover,.map-tools a:hover{text-decoration:underline}
+#mapFailure{padding:8px 12px;color:var(--brand);background:#fff7e6;font-size:14px}
+@media(max-height:500px){body.map-open .topbar{display:none}}

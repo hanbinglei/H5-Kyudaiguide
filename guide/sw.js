@@ -10,10 +10,10 @@
  * 所以非中文读者装过一次之后同样离线可读。
  *
  * 作用域说明：本 SW 注册在 /guide/ 下，作用域也就止于 /guide/。
- * 地图在 ../h5-mvp/（约 500KB 数据）不在作用域内，不会被它缓存 —— 这是有意的：
+ * 独立地图和 ../h5-mvp/ 备用地图不在作用域内，不会被它缓存 —— 这是有意的：
  * 指南是随身要看的，地图是到了校园才用的，没必要为后者占掉学生的存储和流量。
  */
-const VERSION = '20261230a';
+const VERSION = '20261230b';
 const CACHE_PREFIX = 'kyudai-guide:' + self.registration.scope + ':';
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 const CORE = [
@@ -31,7 +31,7 @@ const CORE = [
   './js/i18n.js',
   './js/render.js',
   './js/search.js',   // 搜索索引与排序（app.js 依赖它，必须在 CORE）
-  './js/app.js', './js/data-campuses.js', './js/data-services.js', './js/facility-hours.js', './js/campus.js',
+  './js/map-pane.js', './js/app.js', './js/data-campuses.js', './js/data-services.js', './js/facility-hours.js', './js/campus.js',
   './css/campus.css', './js/cunli-export.js',
   './js/pulse.js',
   './js/feedback.js',
@@ -47,7 +47,7 @@ self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(CACHE_NAME);
     // 逐个 add：任何一条挂掉都不该让整个安装失败（少一张图标不影响能不能读）
-    await Promise.all(CORE.map(u => c.add(u).catch(() => {})));
+    await Promise.all(CORE.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})));
     self.skipWaiting();
   })());
 });

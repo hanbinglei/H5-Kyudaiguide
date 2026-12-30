@@ -27,8 +27,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Kyudai Guide">
 
-<link rel="stylesheet" href="css/campus.css?v=20261230a">
-<link rel="stylesheet" href="css/style.css?v=20261230a">
+<link rel="stylesheet" href="css/campus.css?v=20261230b">
+<link rel="stylesheet" href="css/style.css?v=20261230b">
 </head>
 <body>
 <div id="app">
@@ -51,12 +51,20 @@
   <main id="main" class="main">
     <!-- 地图：主页 -->
     <section id="pane-map" class="pane pane-map" style="display:none">
-      <!-- src 延迟到用户点「地图」tab 才注入：地图数据约 500KB，
-           而默认进来的人是要看指南的，不该先替他下载地图。见 app.js mountMap()
-           ?v=20261230a 必须带上：app.html 会把它透传给 data/*.json（见其中的 DATA_V），
-           不带的话改了数据也换不掉老用户缓存里的那份，而 HTML 却已经是新的。 -->
-      <iframe id="mapFrame" title="校园地图" data-a11y="mapTitle" data-src="../h5-mvp/app.html?v=20261230a" loading="lazy"></iframe>
-      <div class="map-tip" id="mapTip">地图由 Kyudaimap 提供 · 支持搜索与定位</div>
+      <!-- 已安装的上一版离线缓存可能在首次更新时仍运行原 app.js。 -->
+      <span hidden id="mapTip"></span>
+      <div class="map-tools">
+        <select id="mapSchool" aria-label="校区"></select>
+        <button type="button" id="mapVersion" hidden></button>
+        <a id="mapExternal" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <div id="mapFailure" role="status" hidden>
+        <span id="mapFailureText"></span> <button type="button" id="mapRetry"></button>
+      </div>
+      <!-- 同源独立站负责伊都，随指南发布的地图负责其余校区与伊都备用入口。 -->
+      <iframe id="mapFrame" title="校园地图" data-a11y="mapTitle"
+        data-ito-src="https://hanbinglei.github.io/KyudaiCampusMap/" data-src="../h5-mvp/app.html?v=20261230b"
+        allow="geolocation; clipboard-write; web-share"></iframe>
     </section>
 
     <!-- 指南：12 品类 -->
@@ -237,27 +245,28 @@
   </div>
 </div>
 
-<script src="js/data-newcomer-zone.js?v=20261230a"></script>
-<script src="js/data-categories.js?v=20261230a"></script>
-<script src="js/data-faculties.js?v=20261230a"></script>
-<script src="js/data-articles.js?v=20261230a"></script>
-<script src="js/articles-i18n.js?v=20261230a"></script>
+<script src="js/data-newcomer-zone.js?v=20261230b"></script>
+<script src="js/data-categories.js?v=20261230b"></script>
+<script src="js/data-faculties.js?v=20261230b"></script>
+<script src="js/data-articles.js?v=20261230b"></script>
+<script src="js/articles-i18n.js?v=20261230b"></script>
 <!-- articles-body-i18n.js 不在这里加载：它是全站最大的一个文件（gzip 约 165KB），
      而中文读者一个字节都用不上。改由 app.js 的 ensureBodyI18N() 在非中文时按需并行拉。 -->
-<script src="js/data-cunli.js?v=20261230a"></script>
-<script src="js/cunli-utils.js?v=20261230a"></script>
-<script src="js/cunli-export.js?v=20261230a"></script>
-<script src="js/i18n.js?v=20261230a"></script>
-<script src="js/render.js?v=20261230a"></script>
-<script src="js/bus-live.js?v=20261230a"></script>
-<script src="js/search.js?v=20261230a"></script>
-<script src="js/data-campuses.js?v=20261230a"></script>
-<script src="js/data-services.js?v=20261230a"></script>
-<script src="js/facility-hours.js?v=20261230a"></script>
-<script src="js/campus.js?v=20261230a"></script>
-<script src="js/app.js?v=20261230a"></script>
-<script src="js/pulse.js?v=20261230a"></script>
-<script src="js/feedback.js?v=20261230a"></script>
-<script src="js/tour.js?v=20261230a"></script>
+<script src="js/data-cunli.js?v=20261230b"></script>
+<script src="js/cunli-utils.js?v=20261230b"></script>
+<script src="js/cunli-export.js?v=20261230b"></script>
+<script src="js/i18n.js?v=20261230b"></script>
+<script src="js/render.js?v=20261230b"></script>
+<script src="js/bus-live.js?v=20261230b"></script>
+<script src="js/search.js?v=20261230b"></script>
+<script src="js/data-campuses.js?v=20261230b"></script>
+<script src="js/data-services.js?v=20261230b"></script>
+<script src="js/facility-hours.js?v=20261230b"></script>
+<script src="js/campus.js?v=20261230b"></script>
+<script src="js/map-pane.js?v=20261230b"></script>
+<script src="js/app.js?v=20261230b"></script>
+<script src="js/pulse.js?v=20261230b"></script>
+<script src="js/feedback.js?v=20261230b"></script>
+<script src="js/tour.js?v=20261230b"></script>
 </body>
 </html>
