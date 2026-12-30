@@ -104,6 +104,8 @@ const offices = (offSrc.offices || []).map(o => {
     name_ja: o.name_ja,
     name_zh: o.name_zh,
     name_en: o.name_en || '',
+    // 教师查询只引用设有问询入口的窗口，保留校方说明链接。
+    ...(['off-arch-reception','off-jinsya-somu'].includes(o.id) ? {source:o.source} : {}),
     // 别名 = 自身别名 + 它服务的全部学部学府名 + 内部各担当/係名
     aliases: uniq([].concat(o.aliases || [], servedBy[o.id] || [], desks)),
     tel: o.tel || '',

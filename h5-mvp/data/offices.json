@@ -57,7 +57,7 @@
    ],
    "tel": "092-802-5881",
    "hours_ja": "月〜金 10:00–17:00",
-   "note_zh": "★ 有中文咨询。可谈校园生活、与导师/实验室的人际问题、文化适应、心理与身体状态。需事先预约（网络预约表）。官网写「Campus Map No.56 / Center Zone Center Bldg.5」——56 是旧版编号，对应新版 59（本项目的 Center 5号馆）。",
+   "note_zh": "提供中文咨询，须预约。Center 5 是所属地点；实际面谈在健康支援本部或分室，请按预约确认的地点前往。",
    "confidence": "needs_check"
   },
   {
@@ -81,8 +81,8 @@
     "B-202"
    ],
    "tel": "092-802-6480",
-   "hours_ja": "隔週月曜 10:30–16:30 / 木曜 10:30–16:30",
-   "note_zh": "★ 有中文咨询（Gu 老师）。官网写「Campus Map No.81 / East Zone 1」——81 是旧版编号，对应新版 84（本项目的 East 1号馆）。",
+   "hours_ja": "木曜 10:30–16:30 / 月曜は頻度を予約時に確認",
+   "note_zh": "提供中文咨询。周一时段为10:30–16:30，日文页列每周、英文页列隔周，请先预约确认。",
    "confidence": "needs_check"
   },
   {
@@ -186,6 +186,36 @@
    "confidence": "confirmed"
   },
   {
+   "id": "off-arch-reception",
+   "kind": "office",
+   "building": 770575334,
+   "buildingNum": 84,
+   "buildingName_ja": "イースト1号館",
+   "buildingName_zh": "East 1号馆（售店·就职咨询）",
+   "floor": "3",
+   "room": "E-A-328",
+   "name_ja": "建築学科受付",
+   "name_zh": "建筑系接待处",
+   "name_en": "Architecture reception",
+   "aliases": [
+    "建筑学科接待处",
+    "建築学科窓口",
+    "建築系受付",
+    "建筑系办公室",
+    "A-328",
+    "E-A-328",
+    "Department of Architecture reception"
+   ],
+   "tel": "092-802-5183",
+   "hours_ja": "",
+   "note_zh": "建筑系及相关研究生专攻的公共接待处。",
+   "confidence": "confirmed",
+   "source": [
+    "https://www.arch.kyushu-u.ac.jp/other/access/",
+    "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34"
+   ]
+  },
+  {
    "id": "off-jinsya-somu",
    "kind": "office",
    "building": 770575334,
@@ -206,7 +236,10 @@
    "tel": "092-802-6302",
    "hours_ja": "",
    "note_zh": "文科系一般事务（非学生窗口）。学生业务请去同楼 1 楼的学务课。",
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "source": [
+    "https://www.hues.kyushu-u.ac.jp/info/"
+   ]
   },
   {
    "id": "off-sci-kyomu",
@@ -466,8 +499,8 @@
     "Big Sand 2F"
    ],
    "tel": "092-802-5881",
-   "hours_ja": "月 11:00–16:00 / 水 11:00–17:00 / 金 10:00–16:00（日英対応）",
-   "note_zh": "官网写「Campus Map No.58 / Big Sand 2F」——58 是旧版编号，对应新版 61。仅日英，不提供中文。",
+   "hours_ja": "月 11:00開始（終了時刻は要確認） / 水 11:00–17:00 / 金 10:00–16:00",
+   "note_zh": "此项为表列留学生咨询担当的日语、英语面谈。周一结束时间日文页为17:00、英文页为16:00；请向预约窗口确认。",
    "confidence": "needs_check"
   },
   {

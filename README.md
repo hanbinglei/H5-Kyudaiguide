@@ -10,7 +10,9 @@
 **Live** (once GitHub Pages is enabled):
 - 🗺️ Map — `https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html`
 - 📖 Guide — `https://hanbinglei.github.io/H5-Kyudaiguide/guide/`
-- 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (2.7 MB, zero network requests)
+- 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (8.6 MB, zero network requests)
+
+The guide map tab and offline build use `h5-mvp/app.html`. Right-drag or Ctrl-drag to rotate and tilt the campus. Search a classroom number to open its floor plan and start a walking route to its building.
 
 ---
 
@@ -27,7 +29,7 @@
 
 A read-only H5 build of the campus guide — four content tabs plus faculty links. No account, no server:
 
-- **Guide** — **17 in-depth articles** across 12 categories (arrival, residence, housing, banking, SIM,
+- **Guide** — **18 articles** across 12 categories (arrival, residence, housing, banking, SIM,
   scholarships, part-time work, medical, transport, life tips, shopping, emergency), rendered from local
   content blocks. Includes a **newcomer timeline** that strings the scattered procedures into the order
   you actually have to do them.
@@ -45,8 +47,7 @@ A read-only H5 build of the campus guide — four content tabs plus faculty link
 - **Feedback & correction** — a form at the end of each article plus a floating button while reading.
   Submissions go to a Google Apps Script endpoint (writes a Sheet + sends notification mail); the entry
   point is recorded so the maintainer can see which button was used.
-- **Installable & fully offline** — Service Worker precaches everything; add to home screen and it still
-  works with no network.
+- **Installable & fully offline** — The guide caches its core files. For offline map access, save the standalone HTML file.
 - 4 UI languages (zh / ja / en / ko) — and not just UI strings: **all 1447 content units are translated**
   (unit-level completeness, enforced by a checker).
 
@@ -56,16 +57,17 @@ coverage score deciding what even counts as a result. Real-phrasing queries (「
 
 ### 🗺️ Map (`h5-mvp/`)
 
-- **Search** (single box, fuzzy fallback so it never goes blank)
-  - 84 buildings (official numbers + trilingual labels) · 136 classrooms (`2304` / `A-101` / `工学部第5講義室`)
+- **Place search** ranks classrooms, offices and facilities together. It supports multilingual aliases and approximate spelling, and offers clearly labeled places to browse when no reliable match is found.
+  - 84 buildings (official numbers + trilingual labels) · 513 classroom records (`2304` / `A-101` / `工学部第5講義室`)
+  - **Faculty search** accepts names in kanji, kana and published Latin spellings. Select a person to see sources, known floors and rooms, and walking directions to the building. Labels distinguish offices, contact locations, shared lab reception and rooms matched across floor plans. Where an office is unverified, the map shows a profile and, for selected departments, a separate route to the public inquiry desk.
   - **21 offices** (dept → building → floor → room, e.g. "International Student Section · Center Zone Bldg 4, 4F, Rm 401")
   - 11 off-campus schools (found, but only their campus is shown — not routed, so you don't travel for nothing)
-  - 233 facilities: canteens / shops / ATM / toilets / **AED / parking / gates / entrances**
+  - 203 facilities: canteens / shops / ATM / toilets / **AED / parking / gates / entrances**
 - **Intent queries**: type "where is the canteen / 食堂はどこ / where is toilet" → listed by distance and
   pinned on the map (7 languages, accent-insensitive)
-- **🚌 Showa Bus**: map animation of 3 lines (vehicle positions estimated from the timetable, with Obon and
-  past-midnight handling) + tap a stop for today's timetable and next-departure countdown
-- **Walking navigation**: A* route between any two points (OSM network, 4,411 nodes, step-weighted),
+- **Showa Bus** — Tap a stop for upcoming departures, destinations and boarding points. Scheduled departure icons appear at matched poles. Services with an unconfirmed pole remain in the timetable. The bus button plays a route demo.
+- **Classroom directions**: search `2304` or `W2-305`. Walking directions end near the building. For 53 verified classroom records in Center 1 and 2, the room card also highlights the relative position on that floor offline. Selected rooms link to university floor plans online.
+- **Walking navigation**: A* route within the mapped walking network (OSM network, 4,411 nodes, step-weighted),
   with a "for reference only" disclaimer on first use
 - **7 languages**: zh / ja / en / ko / hi / es / fr, instant switch, preference saved locally
 - **Location**: 📍 GPS point auto-used as route start (graceful prompt where the browser restricts it)
@@ -133,8 +135,7 @@ time** — zero live requests, works offline — and handles the two traps of **
 ### ③ Offline single-file build
 
 Inlines Leaflet + the vector basemap + all data into one HTML; `loadData()` is dual-mode (inline first,
-else fetch). Every substitution is guarded by an assertion, so a changed template fails loudly instead of
-silently producing a broken file. Output is 2.7 MB, double-click to run.
+else fetch). The build validates and embeds each dataset requested by the map. Output is 8.6 MB, double-click to run.
 → `tools/build_offline.py`
 
 **A principle throughout**: prefer missing over made-up. Only fill what can be derived deterministically

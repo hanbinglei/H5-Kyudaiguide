@@ -803,6 +803,22 @@ function showSearchResults(list,q,via){
   const box=$('catListArticles');
   // 命中来自哪一层要讲清楚：模糊 / 关联的结果若不说来源，用户会以为搜错了
   const note = via==='fuzzy' ? t('searchFuzzy') : (via==='alias' ? t('searchAlias') : '');
+  const mapAction=()=>{
+    const button=document.createElement('button');
+    button.type='button'; button.className='sug-b map-search-action';
+    button.textContent=t('searchPlaces')+' · '+q;
+    button.onclick=()=>{
+      const frame=$('mapFrame');
+      const existing=frame.contentDocument && frame.contentWindow.searchCampusMap;
+      if(existing && existing(q)){
+        histAdd(q); navigate('map'); return;
+      }
+      const url=new URL(frame.dataset.src, document.baseURI);
+      url.searchParams.set('q',q); frame.src=url.href;
+      histAdd(q); navigate('map');
+    };
+    box.prepend(button);
+  };
   if(!list.length){              // 零结果不能只说「没有」——给可点的关键词，别让用户空手走
     box.innerHTML='<div class="empty">'+esc(t('noResults'))+'</div>'
       +'<div class="sug"><div class="sug-t">'+esc(t('searchHint'))+'</div><div class="sug-k">'
@@ -811,6 +827,7 @@ function showSearchResults(list,q,via){
     box.querySelectorAll('.sug-b').forEach(b=>b.addEventListener('click',()=>{
       $('searchInput').value=b.dataset.q;runSearch();$('searchInput').focus();
     }));
+    mapAction();
     return;
   }
   // 高亮要连「实际命中的词」一起标：模糊命中时正文里并没有查询词本身，
@@ -830,6 +847,7 @@ function showSearchResults(list,q,via){
         +'<div class="meta"><span class="tag">'+esc(I18N.catName(a.category))+'</span></div>'
         +'</article>';
     }).join('');
+  mapAction();
   box.querySelectorAll('.card-lite').forEach(el=>el.addEventListener('click',()=>{
     // 点开了某条结果 = 这次搜索有用，值得记进历史（比每次防抖都记干净得多）
     histAdd(q);

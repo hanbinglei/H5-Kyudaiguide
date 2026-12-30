@@ -40,6 +40,21 @@
       "confidence": "confirmed"
     },
     {
+      "id": "off-arch-reception",
+      "building": 770575334,
+      "buildingNum": 84,
+      "floor": "3",
+      "room": "E-A-328",
+      "name_ja": "建築学科受付",
+      "name_zh": "建筑系接待处",
+      "name_en": "Architecture reception",
+      "aliases": ["建筑学科接待处", "建築学科窓口", "建築系受付", "建筑系办公室", "A-328", "E-A-328", "Department of Architecture reception"],
+      "tel": "092-802-5183",
+      "note_zh": "建筑系及相关研究生专攻的公共接待处。",
+      "source": ["https://www.arch.kyushu-u.ac.jp/other/access/", "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34"],
+      "confidence": "confirmed"
+    },
+    {
       "id": "off-jinsya-somu",
       "building": 770575334,
       "buildingNum": 84,

@@ -47,12 +47,15 @@ function checkBlocks(blocks, aid, trail) {
     if (b.type === 'collapse') checkBlocks(b.blocks || [], aid, `${trail}[${i}].blocks`);
     // bus_live —— 生活支援巴士实时模块：运行日列表 + 每个方向下的站点时刻
     if (b.type === 'bus_live') {
-      const days = b.days || [];
-      if (!days.length) errors.push(`${at}: bus_live 缺运行日 days`);
-      days.forEach((d, di) => {
-        if (!Array.isArray(d) || d.length !== 2 || typeof d[0] !== 'number' || typeof d[1] !== 'number')
-          errors.push(`${at}: bus_live days[${di}] 应为 [月, 日] 数字数组`);
-      });
+      const dates = Array.isArray(b.dates) ? b.dates : [];
+      if (!dates.length) errors.push(`${at}: bus_live 缺完整运行日期 dates`);
+      for (const date of dates) {
+        const parsed = new Date(date + 'T00:00:00Z');
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(parsed.getTime())
+            || parsed.toISOString().slice(0, 10) !== date) {
+          errors.push(`${at}: 无效的运行日期 ${date}`);
+        }
+      }
       const HM = /^([01]?\d|2[0-3]):[0-5]\d$/;
       (b.stops || []).forEach((dir, di) => {
         if (!dir.id) errors.push(`${at}: bus_live stops[${di}] 缺方向 id`);

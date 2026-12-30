@@ -1,17 +1,34 @@
 {
- "source": "昭和バス / NaviTime",
+ "source": "昭和バス / NAVITIME",
  "direction": "回程（九大 → 九大学研都市駅）",
  "origin_stop": {
   "name": "九大総合グラウンド",
   "navitime_node": "00090774"
  },
- "fetched": "2026-08-16",
- "note": "各线路自九大総合グラウンド発、往九大学研都市駅方面的時刻。川原線/前原北原線/西の浦線 在该站不出现，即不进校园，故不收录。",
+ "fetched": "2026-11-10",
+ "note": "派生自 bus-schedule.json 对应方向的九大総合グラウンド发车表。日期按日本服务日。",
  "lines": [
   {
    "id": "gakuen",
    "navitime_link": "00053907",
    "name_ja": "九州大学線〔学園通経由〕",
+   "source": "https://transfer.navitime.biz/showa-bus/pc/diagram/BusDiagram?linkId=00053907&nodeId=00090774&updown=1",
+   "verified": "2026-11-10",
+   "validFrom": "2026-10-01",
+   "excludedDates": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "holidayDates": [
+    "2027-08-13",
+    "2027-08-14",
+    "2027-08-15"
+   ],
    "depart_from_ground": {
     "weekday": {
      "10": [
@@ -212,6 +229,23 @@
    "id": "yokohama-nishi",
    "navitime_link": "00053914",
    "name_ja": "九州大学線〔横浜西経由〕",
+   "source": "https://transfer.navitime.biz/showa-bus/pc/diagram/BusDiagram?linkId=00053914&nodeId=00090774&updown=1",
+   "verified": "2026-11-10",
+   "validFrom": "2026-10-01",
+   "excludedDates": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "holidayDates": [
+    "2027-08-13",
+    "2027-08-14",
+    "2027-08-15"
+   ],
    "depart_from_ground": {
     "weekday": {
      "11": [
@@ -256,6 +290,23 @@
    "id": "shusenji",
    "navitime_link": "00053915",
    "name_ja": "九州大学線〔周船寺経由〕",
+   "source": "https://transfer.navitime.biz/showa-bus/pc/diagram/BusDiagram?linkId=00053915&nodeId=00090774&updown=1",
+   "verified": "2026-11-10",
+   "validFrom": "2026-10-01",
+   "excludedDates": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "holidayDates": [
+    "2027-08-13",
+    "2027-08-14",
+    "2027-08-15"
+   ],
    "depart_from_ground": {
     "weekday": {
      "10": [

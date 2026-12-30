@@ -13,7 +13,9 @@
  * 地图在 ../h5-mvp/（约 500KB 数据）不在作用域内，不会被它缓存 —— 这是有意的：
  * 指南是随身要看的，地图是到了校园才用的，没必要为后者占掉学生的存储和流量。
  */
-const VERSION = '20260927a';
+const VERSION = '20261220b';
+const CACHE_PREFIX = 'kyudai-guide:' + self.registration.scope + ':';
+const CACHE_NAME = CACHE_PREFIX + VERSION;
 const CORE = [
   './',
   './index.html',
@@ -42,7 +44,7 @@ const CORE = [
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
-    const c = await caches.open(VERSION);
+    const c = await caches.open(CACHE_NAME);
     // 逐个 add：任何一条挂掉都不该让整个安装失败（少一张图标不影响能不能读）
     await Promise.all(CORE.map(u => c.add(u).catch(() => {})));
     self.skipWaiting();
@@ -52,7 +54,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)));
+    await Promise.all(keys.filter(k => k.startsWith(CACHE_PREFIX) && k !== CACHE_NAME).map(k => caches.delete(k)));
     await self.clients.claim();
   })());
 });
@@ -67,14 +69,14 @@ self.addEventListener('fetch', e => {
   // 导航请求：网络优先，拿不到再回缓存 —— 保证内容更新能及时生效，断网时仍打得开
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
+      const c = await caches.open(CACHE_NAME);
       try {
         const net = await fetch(req);
-        const c = await caches.open(VERSION);
-        c.put('./index.html', net.clone());
+        if (net.ok) await c.put('./index.html', net.clone());
         return net;
       } catch (_) {
-        return (await caches.match('./index.html', { ignoreSearch: true }))
-            || (await caches.match('./', { ignoreSearch: true }))
+        return (await c.match('./index.html', { ignoreSearch: true }))
+            || (await c.match('./', { ignoreSearch: true }))
             || Response.error();
       }
     })());
@@ -88,10 +90,10 @@ self.addEventListener('fetch', e => {
   // 纯缓存优先会导致内容更新后用户仍看到旧版 JS/数据，直到某次恰好重装 SW。
   // 对一个以「内容正确」为要务的站点，那个滞后窗口不能接受。
   e.respondWith((async () => {
-    const cache = await caches.open(VERSION);
+    const cache = await caches.open(CACHE_NAME);
     const hit = await cache.match(req, { ignoreSearch: true });
-    const fetching = fetch(req).then(net => {
-      if (net && net.ok && net.type === 'basic') cache.put(req, net.clone());
+    const fetching = fetch(req).then(async net => {
+      if (net && net.ok && net.type === 'basic') await cache.put(url.pathname, net.clone());
       return net;
     }).catch(() => null);
     if (hit) { e.waitUntil(fetching); return hit; }

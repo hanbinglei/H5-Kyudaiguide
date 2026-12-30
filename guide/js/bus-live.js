@@ -3,7 +3,7 @@
 // 每 30 秒刷新倒计时；运行日外显示「今日不运行」。
 (function(){
 'use strict';
-const MIN = 60 * 1000;
+
 
 /* 时间 "HH:MM" → 当日分钟数 */
 function toMin(t){ const [h,m]=t.split(':').map(Number); return h*60+m; }
@@ -19,10 +19,6 @@ function nextRun(times, nowMin){
   return best;
 }
 
-function isRunDay(days){
-  const d=new Date();
-  return (days||[]).some(([mo,da])=>d.getMonth()+1===mo && d.getDate()===da);
-}
 
 /* 站名显示：优先用 UI 词典（按 labelKey），核心文案也一样 */
 function txt(key){
@@ -30,17 +26,20 @@ function txt(key){
 }
 
 function renderTable(root, block){
-  const days=block.days||[];
-  const d=new Date();
-  const nowMin=d.getHours()*60+d.getMinutes();
-  const running=isRunDay(days);
+  // 日本全年 UTC+9，日期、运行日和倒计时使用同一个时刻。
+  const jst = new Date(Date.now() + 9 * 3600000);
+  const date = jst.toISOString().slice(0, 10);
+  const nowMin = jst.getUTCHours() * 60 + jst.getUTCMinutes();
+  const dates = block.dates || [];
+  const running = dates.includes(date);
+  const expired = dates.length > 0 && dates.every(day => day < date);
   const dirs=block.stops||[];
   const dirLabel=dir=>txt(dir.labelKey||'');
 
   let html='<div class="bus-live-meta">';
   html += running
     ? `<span class="bus-live-dot on"></span>${esc(txt('busRunning'))}`
-    : `<span class="bus-live-dot"></span>${esc(txt('busNotRunning'))}&nbsp;·&nbsp;${esc(txt('busRunDays'))} ${days.map(([m,da])=>m+'/'+da).join('、')}`;
+    : `<span class="bus-live-dot"></span>${esc(txt(expired ? 'busEnded' : 'busNotRunning'))}&nbsp;·&nbsp;${esc(txt('busRunDays'))} ${dates.join(' · ')}`;
   html += '</div>';
 
   html += '<table class="table bus-live-table"><thead><tr>';
@@ -55,8 +54,6 @@ function renderTable(root, block){
   // 其他方向若出现新站（如回程始发站）也补进行
   dirs.slice(1).forEach(dir=>(dir.times||[]).forEach(st=>{ if(!rowsKey.includes(st.stop)) rowsKey.push(st.stop); }));
 
-  const today=new Date();
-  const isToday=d=>today.getMonth()+1===d[0]&&today.getDate()===d[1];
 
   for(const stop of rowsKey){
     html += `<tr><td class="bus-live-stop">${esc(txt(stop))}</td>`;
@@ -96,15 +93,17 @@ function init(root){
   try{ block=JSON.parse(root.dataset.schedule||'null'); }catch(e){ block=null; }
   if(!block) return;
   renderTable(root, block);
-  setInterval(function(){ renderTable(root, block); }, 30000);
+  const timer = setInterval(() => {
+    if (!root.isConnected) { clearInterval(timer); return; }
+    renderTable(root, block);
+  }, 30000);
 }
 
 /* 等页面语言切换完成后由 app.js 调 refresh：重建全部容器 */
 function refreshAll(){
   document.querySelectorAll('.bus-live').forEach(function(el){
-    el.dataset.busDone='';
-    el.innerHTML='';
-    init(el);
+    if (el.dataset.busDone) renderTable(el, JSON.parse(el.dataset.schedule));
+    else init(el);
   });
 }
 

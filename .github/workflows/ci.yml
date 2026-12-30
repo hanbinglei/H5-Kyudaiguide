@@ -39,6 +39,13 @@ jobs:
           fi
           echo "✓ 产物与内容源一致"
 
+      - name: 验证地图导航及离线包一致性
+        run: |
+          node tools/test_map_routes.js
+          node tools/test_map_search.js
+          python tools/build_offline.py
+          git diff --exit-code --stat -- dist/kyudaimap-offline.html
+
       # 其余全部检查（DOM id / 四语译本结构 / 村历译名 / 阅读预算 /
       # 无障碍标签 / 模块测试 / 四语搜索首位命中 …）
       - name: 全量校验

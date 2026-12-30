@@ -38,6 +38,7 @@ const UI = {
     searchCount:'找到 %n% 篇 · 按相关度排序', searchHint:'请尝试更简短的关键词，例如：',
     pinnedTag:'置顶 · 必读',
     historyTitle:'最近看过', clear:'清空', noHistory:'暂无浏览记录', noHistorySub:'打开指南后将在此显示',
+    searchPlaces:"在地图中查找地点",
     mapTip:'地图由 Kyudaimap 提供 · 支持搜索与定位',
     updated:'最后更新', byAdmin:'管理员编写维护', endMark:'— 全文完 —',
     bodyNotice:'', // zh 是正文语言，无需提示
@@ -60,6 +61,7 @@ const UI = {
     facSrc:'数据来源：九州大学官网 学部・大学院一览（2026-08-24 抓取）',
         // 生活支援巴士（bus_live）
         busStop:'站点', busDirToStation:'往车站', busDirFromStation:'往宿舍',
+        busEnded:'本期服务已结束',
         busRunning:'今日运行中', busNotRunning:'今日不运行', busRunDays:'运行日',
         busLastBusGone:'今日末班已过', busNoData:'无数据',
         busNote:'每 30 秒自动更新 · 时刻以官方海报 PDF 为准',
@@ -98,6 +100,7 @@ const UI = {
     searchCount:'%n% 件（関連度順）', searchHint:'もっと短いキーワードでお試しください。例：',
     pinnedTag:'ピン留め・必読',
     historyTitle:'閲覧履歴', clear:'クリア', noHistory:'履歴なし', noHistorySub:'ガイドを開くとここに表示されます',
+    searchPlaces:"地図で場所を検索",
     mapTip:'地図は Kyudaimap 提供',
     updated:'最終更新', byAdmin:'管理者が作成・管理', endMark:'— 全文終了 —',
     bodyNotice:'本文は中国語です。言語切替はナビゲーションと要約に適用されます。',
@@ -118,6 +121,7 @@ const UI = {
     facSrc:'出典：九州大学 学部・大学院一覧（2026-08-24 取得）',
         // 生活支援バス（bus_live）
         busStop:'停留所', busDirToStation:'駅方面', busDirFromStation:'寮方面',
+        busEnded:'今期の運行は終了しました',
         busRunning:'本日運行中', busNotRunning:'本日運行なし', busRunDays:'運行日',
         busLastBusGone:'本日の最終便は出発済み', busNoData:'データなし',
         busNote:'30 秒ごとに自動更新 · 時刻は公式ポスター PDF に基づく',
@@ -156,6 +160,7 @@ const UI = {
     searchCount:'%n% article(s), by relevance', searchHint:'Try a shorter keyword, for example:',
     pinnedTag:'Pinned · Must-read',
     historyTitle:'Recent', clear:'Clear', noHistory:'No history yet', noHistorySub:'Open a guide and it will appear here',
+    searchPlaces:"Find places on the map",
     mapTip:'Map by Kyudaimap',
     updated:'Updated', byAdmin:'Maintained by admin', endMark:'— End —',
     bodyNotice:'The article body is in Chinese. Language switching applies to navigation and summaries.',
@@ -177,6 +182,7 @@ const UI = {
     facSrc:'Source: Kyushu University faculty index (fetched 2026-08-24)',
         // Shopping shuttle (bus_live)
         busStop:'Stop', busDirToStation:'To Station', busDirFromStation:'To Dorms',
+        busEnded:'This service period has ended',
         busRunning:'Running today', busNotRunning:'Not running today', busRunDays:'Operating days',
         busLastBusGone:'Last bus has left', busNoData:'No data',
         busNote:'Auto-updates every 30s · Times from official poster PDF',
@@ -215,6 +221,7 @@ const UI = {
     searchCount:'%n%건 (관련도순)', searchHint:'더 짧은 키워드로 시도해 보세요. 예:',
     pinnedTag:'고정 · 필독',
     historyTitle:'최근 본 글', clear:'지우기', noHistory:'기록 없음', noHistorySub:'가이드를 열면 여기에 표시됩니다',
+    searchPlaces:"지도에서 장소 찾기",
     mapTip:'지도는 Kyudaimap 제공',
     updated:'최종 업데이트', byAdmin:'관리자가 작성', endMark:'— 끝 —',
     bodyNotice:'본문은 중국어입니다. 언어 전환은 내비게이션과 요약에 적용됩니다.',
@@ -235,6 +242,7 @@ const UI = {
     facSrc:'출처: 규슈대 학부·대학원 목록 (2026-08-24 수집)',
         // 생활지원버스 (bus_live)
         busStop:'정류장', busDirToStation:'역 방면', busDirFromStation:'기숙사 방면',
+        busEnded:'이번 운행 기간이 종료되었습니다',
         busRunning:'오늘 운행 중', busNotRunning:'오늘 운행 없음', busRunDays:'운행일',
         busLastBusGone:'오늘 막차 출발함', busNoData:'데이터 없음',
         busNote:'30초마다 자동 갱신 · 시각은 공식 포스터 PDF 기준',
@@ -273,6 +281,7 @@ const UI = {
     searchCount:'%n% artículo(s), por relevancia', searchHint:'Prueba con una palabra clave más corta, por ejemplo:',
     pinnedTag:'Fijado · Lectura obligada',
     historyTitle:'Reciente', clear:'Borrar', noHistory:'Sin historial todavía', noHistorySub:'Abre una guía y aparecerá aquí',
+    searchPlaces:"Buscar lugares en el mapa",
     mapTip:'Mapa de Kyudaimap',
     updated:'Actualizado', byAdmin:'Mantenido por el administrador', endMark:'— Fin —',
     bodyNotice:'El texto de los artículos está en chino. El cambio de idioma afecta a la navegación y los resúmenes.',
@@ -293,6 +302,7 @@ const UI = {
     facHead:'Sitios de las facultades', facSub:'Sitios oficiales de cada facultad y escuela de posgrado', facUg:'Grado', facGrad:'Posgrado',
     facSrc:'Fuente: índice de facultades de la Universidad de Kyushu (consultado el 2026-08-24)',
         busStop:'Parada', busDirToStation:'Hacia la estación', busDirFromStation:'Hacia los dormitorios',
+        busEnded:'Este período de servicio ha finalizado',
         busRunning:'En servicio hoy', busNotRunning:'Sin servicio hoy', busRunDays:'Días de servicio',
         busLastBusGone:'El último autobús ya ha salido', busNoData:'Sin datos',
         busNote:'Se actualiza cada 30 s · Horarios según el póster oficial en PDF',
@@ -346,9 +356,9 @@ function getLang(){
 let lang = getLang();
 function setLang(v){ if(!UI[v]) v='zh'; lang=v; try{ localStorage.setItem('kyudai-lang',v); }catch(e){}
   applyDocLang();
-  // 地图 iframe 同读 localStorage('kyudai-lang')，重载即同步。
-  // 未挂载（还没点过地图 tab）时 src 为空，此时重设会把 iframe 指向当前页 —— 必须跳过。
-  try{ const f=document.getElementById('mapFrame'); if(f&&f.src){ f.src=f.src; } }catch(e){}
+  // 同源地图直接更新文案，避免重载丢失路线。
+  const frame=document.getElementById('mapFrame');
+  if(frame && frame.getAttribute('src')) frame.contentWindow?.setMapLanguage?.(v);
 }
 /* ── 村历条目名的 en / ko ──────────────────────────────────────
    data-cunli.js 是从生成器产出的移植件，只带 ja（title）与 zh，没有 en/ko。

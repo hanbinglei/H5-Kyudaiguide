@@ -1,0 +1,6873 @@
+[
+  {
+    "id": "cm-10000380",
+    "name": "小野 貴継",
+    "reading": "",
+    "english": "",
+    "department": "システム情報科学研究院",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "754",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "cm-30914",
+    "name": "木村 崇",
+    "reading": "",
+    "english": "",
+    "department": "理学研究院",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "A-703",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ssp.phys.kyushu-u.ac.jp/member.html",
+        "label": "固体電子物性・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "lrmb-fujie",
+    "name": "藤江 遼",
+    "reading": "",
+    "english": "",
+    "department": "農学研究院 代謝・行動制御学",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "469",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/lrmb/access/",
+        "label": "代謝・行動制御学・教員連絡先"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/lrmb/2025/04/14/2025-4-event/",
+        "label": "九州大学・特任助教着任"
+      }
+    ]
+  },
+  {
+    "id": "cm-17043",
+    "name": "谷 文都",
+    "reading": "",
+    "english": "",
+    "department": "先導物質化学研究所",
+    "buildingId": "900234563",
+    "floor": "",
+    "room": "502",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://tajigen.cm.kyushu-u.ac.jp/access.html",
+        "label": "谷・五島研究室・連絡先"
+      }
+    ]
+  },
+  {
+    "id": "cm-29259",
+    "name": "韓 相熙",
+    "reading": "",
+    "english": "",
+    "department": "法学研究院",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-512",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「韓 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "cm-10010670",
+    "name": "飯森 陸",
+    "reading": "",
+    "english": "",
+    "department": "理学研究院",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "A-704",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ssp.phys.kyushu-u.ac.jp/member.html",
+        "label": "固体電子物性・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100021941",
+    "name": "青木 智佐",
+    "reading": "アオキ チサ",
+    "english": "YASUNAGA-AOKI CHISA",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "5",
+    "room": "557",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/tentekibiseibutsu/about.html",
+        "label": "天敵微生物学・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017202",
+    "name": "青木 博史",
+    "reading": "アオキ ヒロフミ",
+    "english": "AOKI HIROFUMI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-515",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017785",
+    "name": "赤坂 幸一",
+    "reading": "アカサカ コウイチ",
+    "english": "AKASAKA KOICHI",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-532",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「赤坂 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020192",
+    "name": "赤松 寛文",
+    "reading": "アカマツ ヒロフミ",
+    "english": "AKAMATSU HIROFUMI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "703",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100021933",
+    "name": "東江 栄",
+    "reading": "アガリエ サカエ",
+    "english": "AGARIE SAKAE",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "421",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/shokusei/access.html",
+        "label": "植物生産生理学研究室・西ウィング共通窓口"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100018272",
+    "name": "秋山 良",
+    "reading": "アキヤマ リョウ",
+    "english": "AKIYAMA RYO",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "10",
+    "room": "A-1017",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/BioChemPhys/index4.html",
+        "label": "量子生物化学・連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020656",
+    "name": "麻生 亮太郎",
+    "reading": "アソウ リョウタロウ",
+    "english": "ASO RYOTARO",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "831",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.hvem.kyushu-u.ac.jp/environ/member.html",
+        "label": "教員氏名・職位"
+      },
+      {
+        "url": "https://www.hvem.kyushu-u.ac.jp/environ/access.html",
+        "label": "村上・麻生・山本研究グループ・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017140",
+    "name": "足立 孝",
+    "reading": "アダチ タカシ",
+    "english": "ADACHI TAKASHI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-310",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020151",
+    "name": "安達 千波矢",
+    "reading": "アダチ チハヤ",
+    "english": "ADACHI CHIHAYA",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "770575329",
+    "floor": "",
+    "room": "224",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100022943",
+    "name": "穴田 貴久",
+    "reading": "アナダ タカヒサ",
+    "english": "ANADA TAKAHISA",
+    "department": "先導物質化学研究所 ソフトマテリアル部門",
+    "buildingId": "900234563",
+    "floor": "5",
+    "room": "507",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_318.php",
+        "label": "応用化学・分子生命工学 穴田貴久 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021357",
+    "name": "AHMED ASHIR",
+    "reading": "アハメッド アシル",
+    "english": "AHMED UDDIN ASHIR",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "648",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ],
+    "aliases": [
+      "アハメッド アシル"
+    ]
+  },
+  {
+    "id": "100017788",
+    "name": "荒 達也",
+    "reading": "アラ タツヤ",
+    "english": "ARA TATSUYA",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-314",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「荒 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021352",
+    "name": "荒川 豊",
+    "reading": "アラカワ ユタカ",
+    "english": "ARAKAWA YUTAKA",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "956",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100017154",
+    "name": "荒木 和憲",
+    "reading": "アラキ カズノリ",
+    "english": "ARAKI KAZUNORI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-314",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020872",
+    "name": "有田 輝",
+    "reading": "アリタ ヒカル",
+    "english": "ARITA HIKARU",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "725",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.hcr.mech.kyushu-u.ac.jp/members",
+        "label": "ヒューマンセンタードロボティクス・研究室共通の連絡先（2026年度教員欄）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100022714",
+    "name": "有馬 祐介",
+    "reading": "アリマ ユウスケ",
+    "english": "ARIMA YUSUKE",
+    "department": "先導物質化学研究所 物質基盤化学部門",
+    "buildingId": "900234563",
+    "floor": "",
+    "room": "406",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.cm.kyushu-u.ac.jp/ktamada/access-contact/",
+        "label": "玉田研究室・教員居室"
+      },
+      {
+        "url": "https://www.cm.kyushu-u.ac.jp/campus/ito-campus/",
+        "label": "先導物質化学研究所・伊都教員"
+      }
+    ]
+  },
+  {
+    "id": "100020860",
+    "name": "安藤 詩音",
+    "reading": "アンドウ シオン",
+    "english": "ANDO SHION",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~esl/contact-access/",
+        "label": "エンジンシステム・研究室窓口（森上教授取次、アクセス地図にウエスト4号館を明記）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100018237",
+    "name": "安中 雅彦",
+    "reading": "アンナカ マサヒコ",
+    "english": "MASAHIKO ANNAKA",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "9",
+    "room": "A-901",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/softmatter/access.html",
+        "label": "分散系物理化学・問い合わせ"
+      }
+    ]
+  },
+  {
+    "id": "100017719",
+    "name": "李 彦虎",
+    "reading": "イ オンホ",
+    "english": "LEE UNHO",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-304",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「李 彦虎 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017400",
+    "name": "飯嶋 秀治",
+    "reading": "イイジマ シュウジ",
+    "english": "SHUJI IIJIMA",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-315",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017577",
+    "name": "五十君 麻里子",
+    "reading": "イギミ マリコ",
+    "english": "IGIMI MARIKO",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-436",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「五十君 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021958",
+    "name": "池上 啓介",
+    "reading": "イケガミ ケイスケ",
+    "english": "IKEGAMI KEISUKE",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "469",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/lrmb/access/",
+        "label": "代謝・行動制御学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020112",
+    "name": "池上 康寛",
+    "reading": "イケガミ ヤスヒロ",
+    "english": "IKEGAMI YASUHIRO",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "7",
+    "room": "718",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab8/member.html",
+        "label": "井嶋研究室・担当教員別の連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100021285",
+    "name": "池田 大輔",
+    "reading": "イケダ ダイスケ",
+    "english": "IKEDA DAISUKE",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "622",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.me.inf.kyushu-u.ac.jp/DSF/members",
+        "label": "先端データサイエンス研究室・構成員と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017416",
+    "name": "池田 浩",
+    "reading": "イケダ ヒロシ",
+    "english": "IKEDA HIROSHI",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-308",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ikedah-lab.com/contact/",
+        "label": "池田浩研究室・所在地"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "3階・A-308 教員室"
+      }
+    ]
+  },
+  {
+    "id": "100020641",
+    "name": "石田 謙司",
+    "reading": "イシダ ケンジ",
+    "english": "ISHIDA KENJI",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "9",
+    "room": "934",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.qpn.ap.kyushu-u.ac.jp/?page_id=91",
+        "label": "石田研究室・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020161",
+    "name": "石原 達己",
+    "reading": "イシハラ タツミ",
+    "english": "ISHIHARA TATSUMI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "306",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020080",
+    "name": "井嶋 博之",
+    "reading": "イジマ ヒロユキ",
+    "english": "IJIMA HIROYUKI",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "7",
+    "room": "763",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab8/member.html",
+        "label": "井嶋研究室・担当教員別の連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017833",
+    "name": "伊豆永 洋一",
+    "reading": "イズナガ ヨウイチ",
+    "english": "IZUNAGA YOICHI",
+    "department": "経済学研究院 経済工学部門",
+    "buildingId": "770575335",
+    "floor": "6",
+    "room": "E-628",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://izunaga.github.io/index.html",
+        "label": "经济学｜伊豆永个人主页 Office 栏列 East Zone 2, Room E-E-628。"
+      },
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/open/19dafd2300139f4e3de74b64bd05f4fd.pdf#page=4",
+        "label": "建物・階の案内図"
+      }
+    ]
+  },
+  {
+    "id": "100017730",
+    "name": "出水 薫",
+    "reading": "イズミ カオル",
+    "english": "IZUMI Kaoru",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-401",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「出水 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100022773",
+    "name": "伊勢 裕彦",
+    "reading": "イセ ヒロヒコ",
+    "english": "ISE HIROHIKO",
+    "department": "先導物質化学研究所 分子集積化学部門",
+    "buildingId": "900234563",
+    "floor": "2",
+    "room": "206",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_317.php",
+        "label": "応用化学・分子生命工学 伊勢裕彦 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100018139",
+    "name": "市川 雄一",
+    "reading": "イチカワ ユウイチ",
+    "english": "ICHIKAWA YUICHI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-824",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ne.phys.kyushu-u.ac.jp/member/",
+        "label": "実験核物理・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100025522",
+    "name": "伊藤 太一",
+    "reading": "イトウ タイチ",
+    "english": "ITOH TAICHI",
+    "department": "基幹教育院 自然科学実験系部門",
+    "buildingId": "329404792",
+    "floor": "",
+    "room": "3309",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~chronobiology/index.html",
+        "label": "基干教育｜时间生物学研究室官网列伊藤为 P.I.，联系地址为3309室。"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017098",
+    "name": "伊藤 拓真",
+    "reading": "イトウ タクマ",
+    "english": "ITO TAKUMA",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-308",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017148",
+    "name": "伊藤 千尋",
+    "reading": "イトウ チヒロ",
+    "english": "ITO CHIHIRO",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-413",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020188",
+    "name": "稲田 幹",
+    "reading": "イナダ ミキ",
+    "english": "INADA MIKI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "307",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020079",
+    "name": "井上 元",
+    "reading": "イノウエ ゲン",
+    "english": "INOUE GEN",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "7",
+    "room": "765",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://altair.chem-eng.kyushu-u.ac.jp/page-1618/",
+        "label": "井上元教授・連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100021341",
+    "name": "井上 弘士",
+    "reading": "イノウエ コウジ",
+    "english": "KOJI INOUE",
+    "department": "役員等",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "747",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100017419",
+    "name": "井上 智史",
+    "reading": "イノウエ サトシ",
+    "english": "INOUE SATOSHI",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-311",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017768",
+    "name": "井上 宜裕",
+    "reading": "イノウエ タカヒロ",
+    "english": "INOUE TAKAHIRO",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-518",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「井上 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020771",
+    "name": "井上 卓見",
+    "reading": "イノウエ タクミ",
+    "english": "INOUE TAKUMI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "425",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://dynamic.mech.kyushu-u.ac.jp/member.html",
+        "label": "機械力学・教員の部屋"
+      }
+    ]
+  },
+  {
+    "id": "100017146",
+    "name": "今井 宏昌",
+    "reading": "イマイ ヒロマサ",
+    "english": "IMAI HIROMASA",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-409",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017579",
+    "name": "入江 秀晃",
+    "reading": "イリエ ヒデアキ",
+    "english": "IRIE HIDEAKI",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-507",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「入江 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100026026",
+    "name": "岩﨑 孝紀",
+    "reading": "イワサキ タカノリ",
+    "english": "IWASAKI TAKANORI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "706",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017152",
+    "name": "岩崎 義則",
+    "reading": "イワサキ ヨシノリ",
+    "english": "IWASAKI YOSHINORI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-417",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100022046",
+    "name": "岩田 幸良",
+    "reading": "イワタ ユキヨシ",
+    "english": "IWATA YUKIYOSHI",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "879",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www-irri.bpes.kyushu-u.ac.jp/member.html",
+        "label": "灌漑利水学・スタッフ"
+      }
+    ]
+  },
+  {
+    "id": "100021359",
+    "name": "IWANA BRIAN KENJI",
+    "reading": "イワナ ブライアン ケンジ",
+    "english": "IWANA KENJI BRIAN",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://human.ait.kyushu-u.ac.jp/",
+        "label": "ヒューマンインタフェース・実データ解析研究室・教員一覧と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100024363",
+    "name": "殷 成久",
+    "reading": "イン セイシユ",
+    "english": "YIN CHENGJIU",
+    "department": "情報基盤研究開発センター",
+    "buildingId": "224604022",
+    "floor": "",
+    "room": "504",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017104",
+    "name": "Weiss David",
+    "reading": "ウァイス ダーウィッド",
+    "english": "WEISS DAVID",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-504",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "aliases": [
+      "ダーヴィッド ヴァイス"
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017704",
+    "name": "VAN UYTSEL Steven Jos",
+    "reading": "ウァン アーツル ステーウェン ジョス",
+    "english": "VAN UYTSEL JOS STEVEN",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-514",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「アーツル 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100018652",
+    "name": "翁 林",
+    "reading": "ウェン リン",
+    "english": "WENG LIN",
+    "department": "数理学研究院 代数幾何部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "C627",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www2.math.kyushu-u.ac.jp/~weng/",
+        "label": "Lin Weng · Office"
+      }
+    ]
+  },
+  {
+    "id": "100017653",
+    "name": "上田 竹志",
+    "reading": "ウエダ タケシ",
+    "english": "UEDA TAKESHI",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-503",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「上田 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021946",
+    "name": "上野 高敏",
+    "reading": "ウエノ タカトシ",
+    "english": "UENO TAKATOSHI",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "5",
+    "room": "554",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/ine/member.html",
+        "label": "天敵昆虫学・教員居室（2026年10月）"
+      }
+    ]
+  },
+  {
+    "id": "100017181",
+    "name": "上山 あゆみ",
+    "reading": "ウエヤマ アユミ",
+    "english": "UEYAMA AYUMI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-304",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017207",
+    "name": "鵜飼 信光",
+    "reading": "ウカイ ノブミツ",
+    "english": "UKAI NOBUMITSU",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-313",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017155",
+    "name": "内田 敦士",
+    "reading": "ウチダ アツシ",
+    "english": "UCHIDA ATSUSHI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-316",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021344",
+    "name": "内田 誠一",
+    "reading": "ウチダ セイイチ",
+    "english": "UCHIDA SEIICHI",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://human.ait.kyushu-u.ac.jp/",
+        "label": "ヒューマンインタフェース・実データ解析研究室・教員一覧と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100025523",
+    "name": "内田 竜也",
+    "reading": "ウチダ タツヤ",
+    "english": "UCHIDA TATSUYA",
+    "department": "基幹教育院 自然科学実験系部門",
+    "buildingId": "329404792",
+    "floor": "",
+    "room": "3407",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.yuhan-qdai.com/",
+        "label": "基干教育｜内田研究室首页 Contact 栏公布3407室。"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100025944",
+    "name": "梅谷 和弘",
+    "reading": "ウメタニ カズヒロ",
+    "english": "UMETANI KAZUHIRO",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "558",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://pelab.ees.kyushu-u.ac.jp/home.html",
+        "label": "パワーエレクトロニクス研究室・教員室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100020876",
+    "name": "梅原 裕太郎",
+    "reading": "ウメハラ ユウタロウ",
+    "english": "UMEHARA YUTARO",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "632",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/therme/member.html",
+        "label": "熱工学研究室・居室"
+      }
+    ]
+  },
+  {
+    "id": "100017586",
+    "name": "遠藤 歩",
+    "reading": "エンドウ アユム",
+    "english": "ENDO AYUMU",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-533",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「遠藤 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100025602",
+    "name": "逢坂 直樹",
+    "reading": "オウサカ ナオキ",
+    "english": "OUSAKA NAOKI",
+    "department": "ネガティブエミッションテクノロジー研究センター ユビキタスCO2研究部門",
+    "buildingId": "221699862",
+    "floor": "3",
+    "room": "323",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_319.php",
+        "label": "応用化学・分子生命工学 逢坂直樹 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100018235",
+    "name": "大石 徹",
+    "reading": "オオイシ トオル",
+    "english": "OISHI TOHRU",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "10",
+    "room": "1026",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Seibutsuyuki/member.html",
+        "label": "生物有機化学・スタッフ"
+      }
+    ]
+  },
+  {
+    "id": "100021364",
+    "name": "大久保 文哉",
+    "reading": "オオクボ フミヤ",
+    "english": "OKUBO FUMIYA",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "860",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100024373",
+    "name": "大島 聡史",
+    "reading": "オオシマ サトシ",
+    "english": "OHSHIMA SATOSHI",
+    "department": "情報基盤研究開発センター 先端計算科学研究部門",
+    "buildingId": "224604022",
+    "floor": "",
+    "room": "502",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017221",
+    "name": "太田 真理",
+    "reading": "オオタ シンリ",
+    "english": "OHTA SHINRI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-407",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ohtalab.org/contact/",
+        "label": "太田研究室・個人研究室"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ]
+  },
+  {
+    "id": "100018255",
+    "name": "大谷 亮",
+    "reading": "オオタニ リヨウ",
+    "english": "OTANI RYO",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B901",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Sakutaibussei/members/",
+        "label": "錯体物性化学・教員居室（2026年4月）"
+      },
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Sakutaibussei/",
+        "label": "錯体物性化学・所在地"
+      }
+    ]
+  },
+  {
+    "id": "100017887",
+    "name": "大坪 稔",
+    "reading": "オオツボ ミノル",
+    "english": "OTSUBO MINORU",
+    "department": "経済学研究院 産業・企業システム部門",
+    "buildingId": "770575335",
+    "floor": "6",
+    "room": "E-637",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/~otsubo/daigakuinsei.html",
+        "label": "经济学｜大坪ゼミ对外联系地址，原文 E637研究室；页面列2026年4月成员情况。"
+      },
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/open/19dafd2300139f4e3de74b64bd05f4fd.pdf#page=4",
+        "label": "建物・階の案内図"
+      }
+    ]
+  },
+  {
+    "id": "100017083",
+    "name": "大西 克智",
+    "reading": "オオニシ ヨシトモ",
+    "english": "ONISHI YOSHITOMO",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-307",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100018233",
+    "name": "大場 正昭",
+    "reading": "オオバ マサアキ",
+    "english": "OHBA MASAAKI",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B907",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Sakutaibussei/members/",
+        "label": "錯体物性化学・教員居室（2026年4月）"
+      },
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Sakutaibussei/",
+        "label": "錯体物性化学・所在地"
+      }
+    ]
+  },
+  {
+    "id": "100017772",
+    "name": "大脇 成昭",
+    "reading": "オオワキ シゲアキ",
+    "english": "OWAKI SHIGEAKI",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-529",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「大脇 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017732",
+    "name": "岡﨑 晴輝",
+    "reading": "オカザキ セイキ",
+    "english": "OKAZAKI SEIKI",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-312",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「岡崎 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017223",
+    "name": "岡田 貴憲",
+    "reading": "オカダ タカノリ",
+    "english": "OKADA TAKANORI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-513",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100018647",
+    "name": "岡田 拓三",
+    "reading": "オカダ タクゾウ",
+    "english": "OKADA TAKUZO",
+    "department": "数理学研究院 代数幾何部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "D-602",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.sci.kyushu-u.ac.jp/about/contact_job.html",
+        "label": "理学部・就職担当教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020815",
+    "name": "OKAFOR EKENECHUKWU CHIJIOKE",
+    "reading": "オカフオー エケネチユク チジオケ",
+    "english": "OKAFOR CHIJIOKE EKENECHUKWU",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~rgd/Members-j.html",
+        "label": "反応性ガス力学・現職教員欄と研究室共通所在地"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100025498",
+    "name": "岡本 剛",
+    "reading": "オカモト ツヨシ",
+    "english": "OKAMOTO TSUYOSHI",
+    "department": "基幹教育院 自然科学理論系部門",
+    "buildingId": "329404792",
+    "floor": "6",
+    "room": "3611",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~okamoto/access.ja.html",
+        "label": "基干教育｜岡本研究室来访指南列6层3611室为岡本教员室，原则上须事先预约。"
+      }
+    ]
+  },
+  {
+    "id": "100017149",
+    "name": "小笠原 弘幸",
+    "reading": "オガサワラ ヒロユキ",
+    "english": "OGASAWARA HIROYUKI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-412",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021463",
+    "name": "興 雄司",
+    "reading": "オキ ユウジ",
+    "english": "OKI YUJI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "646",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100021486",
+    "name": "奥村 賢直",
+    "reading": "オクムラ タカマサ",
+    "english": "OKUMURA TAKAMASA",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "638",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017190",
+    "name": "小黒 康正",
+    "reading": "オグロ ヤスマサ",
+    "english": "OGURO YASUMASA",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-510",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020153",
+    "name": "小江 誠司",
+    "reading": "オゴウ セイジ",
+    "english": "OGO SEIJI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "9",
+    "room": "907",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 小江誠司 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100020172",
+    "name": "小野 利和",
+    "reading": "オノ トシカズ",
+    "english": "ONO TOSHIKAZU",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "8",
+    "room": "810",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_311.php",
+        "label": "応用化学・分子生命工学 小野利和 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017150",
+    "name": "小野 容照",
+    "reading": "オノ ヤステル",
+    "english": "ONO YASUTERU",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-414",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021471",
+    "name": "小野寺 武",
+    "reading": "オノデラ タケシ",
+    "english": "ONODERA TAKESHI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "457",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017142",
+    "name": "遠城 明雄",
+    "reading": "オンジョウ アキオ",
+    "english": "ONJO AKIO",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-312",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100026510",
+    "name": "景山 達斗",
+    "reading": "カゲヤマ タツト",
+    "english": "KAGEYAMA TATSUTO",
+    "department": "高等研究院",
+    "buildingId": "10019151272",
+    "floor": "7",
+    "room": "760",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab8/member.html",
+        "label": "井嶋研究室・担当教員別の連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017663",
+    "name": "笠原 武朗",
+    "reading": "カサハラ タケアキ",
+    "english": "KASAHARA TAKEAKI",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-505",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「笠原 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100022077",
+    "name": "笠原 玉青",
+    "reading": "カサハラ タマオ",
+    "english": "KASAHARA TAMAO",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "6",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forlands/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+        "label": "森林保全学・西ウイング共通連絡先"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forlands/%E7%A0%94%E7%A9%B6%E5%AE%A4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/staff/",
+        "label": "森林保全学・教員一覧"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100018121",
+    "name": "笠原 裕一",
+    "reading": "カサハラ ユウイチ",
+    "english": "KASAHARA YUICHI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-804",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.sci.kyushu-u.ac.jp/about/contact_job.html",
+        "label": "理学部・就職担当教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020147",
+    "name": "加地 範匡",
+    "reading": "カジ ノリタダ",
+    "english": "KAJI NORITADA",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "403",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100022725",
+    "name": "梶野 祐人",
+    "reading": "カジノ ユウト",
+    "english": "KAJINO YUTO",
+    "department": "先導物質化学研究所 物質基盤化学部門",
+    "buildingId": "900234563",
+    "floor": "",
+    "room": "406",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.cm.kyushu-u.ac.jp/ktamada/access-contact/",
+        "label": "玉田研究室・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017089",
+    "name": "片岡 啓",
+    "reading": "カタオカ ケイ",
+    "english": "KATAOKA KEI",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-404",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020171",
+    "name": "加藤 幸一郎",
+    "reading": "カトウ コウイチロウ",
+    "english": "KATO KOICHIRO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "6",
+    "room": "615",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_369.php",
+        "label": "応用化学・分子生命工学 加藤幸一郎 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021465",
+    "name": "金谷 晴一",
+    "reading": "カナヤ ハルイチ",
+    "english": "KANAYA HARUICHI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "4",
+    "room": "456",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100025685",
+    "name": "金子 美樹",
+    "reading": "カネコ ミキ",
+    "english": "KANEKO MIKI",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "846",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100020078",
+    "name": "上平 正道",
+    "reading": "カミヒラ マサミチ",
+    "english": "KAMIHIRA MASAMICHI",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "8",
+    "room": "854",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/access.html",
+        "label": "上平研究室・教員居室"
+      },
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/posts/news22.html",
+        "label": "上平研究室・教員所在地（2024年）"
+      }
+    ]
+  },
+  {
+    "id": "100020162",
+    "name": "神谷 典穂",
+    "reading": "カミヤ ノリホ",
+    "english": "KAMIYA NORIHO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "6",
+    "room": "602",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_315.php",
+        "label": "応用化学・分子生命工学 神谷典穂 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017674",
+    "name": "香山 高広",
+    "reading": "カヤマ タカヒロ",
+    "english": "KAYAMA TAKAHIRO",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-417",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「香山 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100026085",
+    "name": "川合 晃生",
+    "reading": "カワイ コウセイ",
+    "english": "KAWAI KOSEI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "632",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://mech.kyushu-u.ac.jp/~biotherm/",
+        "label": "生体熱工学研究室・Office"
+      }
+    ]
+  },
+  {
+    "id": "100017715",
+    "name": "川﨑 邦宏",
+    "reading": "カワサキ クニヒロ",
+    "english": "KAWASAKI KUNIHIRO",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-432",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「川崎 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017591",
+    "name": "川島 翔",
+    "reading": "カワシマ ショウ",
+    "english": "KAWASHIMA SHO",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-510",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「川島 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017191",
+    "name": "川平 敏文",
+    "reading": "カワヒラ トシフミ",
+    "english": "KAWAHIRA TOSHIFUMI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-516",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020098",
+    "name": "河邉 佳典",
+    "reading": "カワベ ヨシノリ",
+    "english": "YOSHINORI KAWABE",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "8",
+    "room": "855",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/posts/news22.html",
+        "label": "上平研究室・教員所在地（2024年）"
+      },
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/access.html",
+        "label": "上平研究室・アクセス案内"
+      }
+    ]
+  },
+  {
+    "id": "100017093",
+    "name": "CARTER CALEB",
+    "reading": "カーター ケイレブ",
+    "english": "CARTER SWIFT CALEB",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-507",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "aliases": [
+      "ケイレブ カーター"
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020785",
+    "name": "木口 量夫",
+    "reading": "キグチ カズオ",
+    "english": "KIGUCHI KAZUO",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "4",
+    "room": "437",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://system.mech.kyushu-u.ac.jp/jp/access.html",
+        "label": "システム工学・研究室共通の連絡先（秘書取次、教員は同研究室メンバー欄で照合）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100021516",
+    "name": "木須 隆暢",
+    "reading": "キス タカノブ",
+    "english": "KISS TAKANOBU",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "546",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100022768",
+    "name": "木戸秋 悟",
+    "reading": "キドアキ サトル",
+    "english": "KIDOAKI SATORU",
+    "department": "先導物質化学研究所 分子集積化学部門",
+    "buildingId": "900234563",
+    "floor": "2",
+    "room": "204",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_317.php",
+        "label": "応用化学・分子生命工学 木戸秋悟 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021473",
+    "name": "木野 久志",
+    "reading": "キノ ヒサシ",
+    "english": "KINO HISASHI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "5",
+    "room": "551",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://si.ed.kyushu-u.ac.jp/contact.html",
+        "label": "木野研究室・准教授室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100026024",
+    "name": "キム ジョンヒョン",
+    "reading": "キム ジヨンヒヨン",
+    "english": "KIM JEONGHYUN",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "635",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://mech.kyushu-u.ac.jp/~biotherm/",
+        "label": "生体熱工学研究室・Office"
+      }
+    ]
+  },
+  {
+    "id": "100017734",
+    "name": "木村 俊道",
+    "reading": "キムラ トシミチ",
+    "english": "KIMURA TOSHIMICHI",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-513",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「木村 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100018111",
+    "name": "木村 康之",
+    "reading": "キムラ ヤスユキ",
+    "english": "KIMURA YASUYUKI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "A821",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://sm.phys.kyushu-u.ac.jp/index.php?page=members",
+        "label": "複雑系物性・Members"
+      }
+    ]
+  },
+  {
+    "id": "100017499",
+    "name": "吉良 森子",
+    "reading": "キラ モリコ",
+    "english": "KIRA MORIKO",
+    "department": "人間環境学研究院 都市・建築学部門",
+    "buildingId": "770575334",
+    "floor": "2",
+    "room": "A-214",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://becat.kyushu-u.ac.jp/",
+        "label": "BeCAT共通窓口・E-A-214"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=33",
+        "label": "2階・A-214"
+      },
+      {
+        "url": "https://www.arch.kyushu-u.ac.jp/graduate-school/professorsg/",
+        "label": "BeCAT専任教員"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100020782",
+    "name": "工藤 奨",
+    "reading": "クドウ ススム",
+    "english": "KUDO SUSUMU",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "5",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~bfel/members/index.html",
+        "label": "生体機能工学・教員一覧に掲載の研究室共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100022782",
+    "name": "KUBOKI THASANEEYA",
+    "reading": "クボキ タツサニーヤー",
+    "english": "KUBOKI THASANEEYA",
+    "department": "先導物質化学研究所 分子集積化学部門",
+    "buildingId": "900234563",
+    "floor": "2",
+    "room": "206",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_317.php",
+        "label": "応用化学・分子生命工学 久保木タッサニーヤー 部屋番号"
+      }
+    ],
+    "aliases": [
+      "久保木タッサニーヤー"
+    ]
+  },
+  {
+    "id": "100022113",
+    "name": "久保田 滋裕",
+    "reading": "クボタ シゲヒロ",
+    "english": "KUBOTA SHIGEHIRO",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "842",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www-met.bpes.kyushu-u.ac.jp/member/",
+        "label": "農業気象学・教員の部屋"
+      }
+    ]
+  },
+  {
+    "id": "100026022",
+    "name": "窪田 亮",
+    "reading": "クボタ リヨウ",
+    "english": "KUBOTA RYO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "8",
+    "room": "806",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_370.php",
+        "label": "応用化学・分子生命工学 窪田亮 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100022199",
+    "name": "熊添 基文",
+    "reading": "クマゾエ モトフミ",
+    "english": "KUMAZOE MOTOFUMI",
+    "department": "農学研究院 生命機能科学部門",
+    "buildingId": "10012235222",
+    "floor": "6",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/syokuryo/access2.html",
+        "label": "食糧化学・研究室への来訪案内（同研究室メンバー欄で照合、個人の部屋番号は未記載）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017736",
+    "name": "熊野 直樹",
+    "reading": "クマノ ナオキ",
+    "english": "KUMANO NAOKI",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-418",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「熊野 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100022028",
+    "name": "久米 篤",
+    "reading": "クメ アツシ",
+    "english": "KUME ATSUSHI",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "8",
+    "room": "856",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/shinrinken/member-now/",
+        "label": "森林圏環境資源科学研究室・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020801",
+    "name": "藏田 耕作",
+    "reading": "クラタ コウサク",
+    "english": "KURATA KOSAKU",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "634",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://mech.kyushu-u.ac.jp/~biotherm/",
+        "label": "生体熱工学研究室・Office"
+      }
+    ]
+  },
+  {
+    "id": "100017080",
+    "name": "倉田 剛",
+    "reading": "クラタ ツヨシ",
+    "english": "KURATA TSUYOSHI",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-410",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021342",
+    "name": "倉爪 亮",
+    "reading": "クラヅメ リヨウ",
+    "english": "KURAZUME RYO",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "954",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://robotics.ait.kyushu-u.ac.jp/kurazume/",
+        "label": "倉爪亮・連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100026320",
+    "name": "栗原 海",
+    "reading": "クリハラ カイ",
+    "english": "KURIHARA KAI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "409",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://dynamic.mech.kyushu-u.ac.jp/member.html",
+        "label": "機械力学・教員の部屋"
+      }
+    ]
+  },
+  {
+    "id": "100017517",
+    "name": "黒瀨 武史",
+    "reading": "クロセ タケフミ",
+    "english": "KUROSE TAKEFUMI",
+    "department": "人間環境学研究院 都市・建築学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-334",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://ku-portal.kyushu-u.ac.jp/campusweb/slbsskyr.do?value(nendo)=2026&value(tntoKyosyoid)=32874&buttonName=searchKougi&methodname=kyoinSearch",
+        "label": "Campusmate・黒瀬武史"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "3階・A-334"
+      },
+      {
+        "url": "https://www.arch.kyushu-u.ac.jp/graduate-school/professorsg/",
+        "label": "都市設計学・黒瀬武史教授"
+      },
+      {
+        "url": "https://kuroselab.wixsite.com/kuroselab/contact",
+        "label": "建筑｜黒瀬研究室的 Address 栏列 E-A-334；「黒瀬准教授室」标在电话栏，按研究室联系地址收录。"
+      }
+    ],
+    "shared": true,
+    "aliases": [
+      "黒瀬 武史"
+    ]
+  },
+  {
+    "id": "100018333",
+    "name": "下司 信夫",
+    "reading": "ゲシ ノブオ",
+    "english": "GESHI NOBUO",
+    "department": "理学研究院 地球惑星科学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "A-603",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.sci.kyushu-u.ac.jp/about/contact_job.html",
+        "label": "理学部・就職担当教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017776",
+    "name": "小池 泰",
+    "reading": "コイケ ヤスシ",
+    "english": "KOIKE YASUSHI",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-306",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「小池 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020213",
+    "name": "小出 太郎",
+    "reading": "コイデ タロウ",
+    "english": "KOIDE TARO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "9",
+    "room": "913",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 小出太郎 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100024377",
+    "name": "小出 洋",
+    "reading": "コイデ ヒロシ",
+    "english": "KOIDE HIROSHI",
+    "department": "情報基盤研究開発センター 情報システムセキュリティ研究部門",
+    "buildingId": "224604022",
+    "floor": "",
+    "room": "507",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100020793",
+    "name": "河野 正道",
+    "reading": "コウノ マサミチ",
+    "english": "KOHNO MASAMICHI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "9",
+    "room": "918",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/recruit",
+        "label": "機械工学部門・担当教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100021455",
+    "name": "古閑 一憲",
+    "reading": "コガ カズノリ",
+    "english": "KOGA KAZUNORI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "444",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100017156",
+    "name": "国分 航士",
+    "reading": "コクブ コウジ",
+    "english": "KOKUBU KOJI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-405",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017707",
+    "name": "小島 立",
+    "reading": "コジマ リュウ",
+    "english": "KOJIMA RYU",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-517",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「小島 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021464",
+    "name": "近藤 博基",
+    "reading": "コンドウ ヒロキ",
+    "english": "KONDO HIROKI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "4",
+    "room": "449",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      }
+    ]
+  },
+  {
+    "id": "100020209",
+    "name": "合志 憲一",
+    "reading": "ゴウシ ケンイチ",
+    "english": "GOSHI KENICHI",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "9",
+    "room": "942",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.qpn.ap.kyushu-u.ac.jp/?page_id=91",
+        "label": "石田研究室・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100022783",
+    "name": "五島 健太",
+    "reading": "ゴトウ ケンタ",
+    "english": "GOTO KENTA",
+    "department": "先導物質化学研究所 物質基盤化学部門",
+    "buildingId": "900234563",
+    "floor": "",
+    "room": "503-1",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://tajigen.cm.kyushu-u.ac.jp/access.html",
+        "label": "谷・五島研究室・連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020155",
+    "name": "後藤 雅宏",
+    "reading": "ゴトウ マサヒロ",
+    "english": "GOTO MASAHIRO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "5",
+    "room": "506",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_315.php",
+        "label": "応用化学・分子生命工学 後藤雅宏 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021968",
+    "name": "齋藤 和幸",
+    "reading": "サイトウ カズユキ",
+    "english": "SAITOU KAZUYUKI",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "421",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/shokusei/access.html",
+        "label": "植物生産生理学研究室・西ウィング共通窓口"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100025500",
+    "name": "斎藤 新悟",
+    "reading": "サイトウ シンゴ",
+    "english": "SAITO SHINGO",
+    "department": "基幹教育院 自然科学理論系部門",
+    "buildingId": "329404792",
+    "floor": "5",
+    "room": "3503",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~ssaito/jpn/",
+        "label": "基干教育｜斎藤个人页列5层3503号室。"
+      }
+    ]
+  },
+  {
+    "id": "100018444",
+    "name": "齋藤 大介",
+    "reading": "サイトウ ダイスケ",
+    "english": "SAITO DAISUKE",
+    "department": "理学研究院 生物科学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "D-1009",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.biology.kyushu-u.ac.jp/~animaldevelopment/index.php/access/",
+        "label": "動物発生学・問い合わせ（2026年7月）"
+      }
+    ]
+  },
+  {
+    "id": "100026058",
+    "name": "齋藤 真",
+    "reading": "サイトウ マコト",
+    "english": "SAITO MAKOTO",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "729",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://bmf.mech.kyushu-u.ac.jp/access/",
+        "label": "流体医工学・助教・スタッフ共用室（同研究室メンバー欄で職名を照合）"
+      }
+    ]
+  },
+  {
+    "id": "100020093",
+    "name": "堺 裕輔",
+    "reading": "サカイ ユウスケ",
+    "english": "SAKAI YUSUKE",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "7",
+    "room": "762",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab8/member.html",
+        "label": "井嶋研究室・担当教員別の連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100018104",
+    "name": "坂口 聡志",
+    "reading": "サカグチ サトシ",
+    "english": "SAKAGUCHI SATOSHI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-827",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ne.phys.kyushu-u.ac.jp/member/",
+        "label": "実験核物理・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020819",
+    "name": "佐久間 臣耶",
+    "reading": "サクマ シンヤ",
+    "english": "SAKUMA SHINYA",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "751",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://bmf.mech.kyushu-u.ac.jp/access/",
+        "label": "流体医工学・准教授室（同研究室メンバー欄で職名を照合）"
+      }
+    ]
+  },
+  {
+    "id": "100020773",
+    "name": "佐々木 一成",
+    "reading": "ササキ カズナリ",
+    "english": "SASAKI KAZUNARI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "6",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~hup/hup/member.html",
+        "label": "水素利用プロセス・佐々木主幹教授の所在地"
+      }
+    ]
+  },
+  {
+    "id": "100020853",
+    "name": "佐々木 沙織",
+    "reading": "ササキ サオリ",
+    "english": "SASAKI SAORI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "5",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~bfel/members/index.html",
+        "label": "生体機能工学・教員一覧に掲載の研究室共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100020203",
+    "name": "佐々木 陽一",
+    "reading": "ササキ ヨウイチ",
+    "english": "SASAKI YOICHI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "8",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_370.php",
+        "label": "応用化学・分子生命工学 佐々木陽一 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021529",
+    "name": "笹山 瑛由",
+    "reading": "ササヤマ テルヨシ",
+    "english": "SASAYAMA TERUYOSHI",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "166554959",
+    "floor": "",
+    "room": "N202",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/4967/No61.pdf",
+        "label": "施設案内・CE51北棟"
+      }
+    ]
+  },
+  {
+    "id": "100026319",
+    "name": "佐藤 和久",
+    "reading": "サトウ カズヒサ",
+    "english": "SATO KAZUHISA",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "832",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://qpn.kyushu-u.ac.jp/~lab3/member.html",
+        "label": "量子物性学・職員（2026年4月）"
+      }
+    ]
+  },
+  {
+    "id": "100022030",
+    "name": "佐藤 宣子",
+    "reading": "サトウ ノリコ",
+    "english": "SATO NORIKO",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "7",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forpol/?page_id=19",
+        "label": "森林政策学・西ウイング共通連絡先"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forpol/?page_id=17",
+        "label": "森林政策学・教員一覧"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100020191",
+    "name": "財津 慎一",
+    "reading": "ザイツ シンイチ",
+    "english": "SHIN-ICHI ZAITSU",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "402",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100022712",
+    "name": "塩田 淑仁",
+    "reading": "シオタ ヨシヒト",
+    "english": "SHIOTA YOSHIHITO",
+    "department": "先導物質化学研究所 物質基盤化学部門",
+    "buildingId": "900234563",
+    "floor": "",
+    "room": "305",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017516",
+    "name": "重松 象平",
+    "reading": "シゲマツ シヨウヘイ",
+    "english": "SHIGEMATU SHOHEI",
+    "department": "人間環境学研究院 都市・建築学部門",
+    "buildingId": "770575334",
+    "floor": "2",
+    "room": "A-214",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://becat.kyushu-u.ac.jp/",
+        "label": "BeCAT共通窓口・E-A-214"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=33",
+        "label": "2階・A-214"
+      },
+      {
+        "url": "https://www.arch.kyushu-u.ac.jp/graduate-school/professorsg/",
+        "label": "BeCAT専任教員"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017203",
+    "name": "静永 健",
+    "reading": "シズナガ タケシ",
+    "english": "SHIZUNAGA TAKESHI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-303",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020042",
+    "name": "嶌越 恒",
+    "reading": "シマコシ ヒサシ",
+    "english": "SHIMAKOSHI HISASHI",
+    "department": "工学研究院",
+    "buildingId": "167423390",
+    "floor": "8",
+    "room": "803",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_311.php",
+        "label": "応用化学・分子生命工学 嶌越恒 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017613",
+    "name": "嶋田 暁文",
+    "reading": "シマダ アキフミ",
+    "english": "SHIMADA AKIFUMI",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-530",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「嶋田 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021346",
+    "name": "島田 敬士",
+    "reading": "シマダ アツシ",
+    "english": "SHIMADA ATSUSHI",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "8",
+    "room": "861",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      }
+    ]
+  },
+  {
+    "id": "100017136",
+    "name": "清水 和裕",
+    "reading": "シミズ カズヒロ",
+    "english": "SHIMIZU KAZUHIRO",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-416",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100022072",
+    "name": "清水 邦義",
+    "reading": "シミズ クニヨシ",
+    "english": "SHIMIZU KUNIYOSHI",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "8",
+    "room": "857",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/shinrinken/member-now/",
+        "label": "森林圏環境資源科学研究室・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020185",
+    "name": "清水 宗治",
+    "reading": "シミズ ソウジ",
+    "english": "SHIMIZU SOJI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "705",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017183",
+    "name": "下地 理則",
+    "reading": "シモジ ミチノリ",
+    "english": "SHIMOJI MICHINORI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-517",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020770",
+    "name": "下山 幸治",
+    "reading": "シモヤマ コウジ",
+    "english": "SHIMOYAMA KOJI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://fe.mech.kyushu-u.ac.jp/shimoyama/contact/",
+        "label": "下山教授のContactページ・アクセス地図の建物名（West Zone 4）"
+      }
+    ]
+  },
+  {
+    "id": "100020178",
+    "name": "春藤 淳臣",
+    "reading": "シユンドウ アツオミ",
+    "english": "SHUNDO ATSUOMI",
+    "department": "工学研究院",
+    "buildingId": "10019151273",
+    "floor": "",
+    "room": "214",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017078",
+    "name": "SCHWEIZER ANTON",
+    "reading": "シユヴアイツアー アントン",
+    "english": "SCHWEIZER GEORG HEINRICH MAXIMILIAN EMANUEL LUDWIG",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-508",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "aliases": [
+      "アントン シュヴァイツァー"
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020187",
+    "name": "白木 智丈",
+    "reading": "シラキ トモヒロ",
+    "english": "SHIRAKI TOMOHIRO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "6",
+    "room": "614",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_314.php",
+        "label": "応用化学・分子生命工学 白木智丈 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100020113",
+    "name": "白木川 奈菜",
+    "reading": "シラキガワ ナナ",
+    "english": "SHIRAKIGAWA NANA",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "8",
+    "room": "809",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/access.html",
+        "label": "上平研究室・教員居室"
+      },
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/posts/news22.html",
+        "label": "上平研究室・教員所在地（2024年）"
+      }
+    ]
+  },
+  {
+    "id": "100017625",
+    "name": "新屋敷 恵美子",
+    "reading": "シンヤシキ エミコ",
+    "english": "SHINYASHIKI EMIKO",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-408",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「新屋敷 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021370",
+    "name": "末廣 大貴",
+    "reading": "スエヒロ ダイキ",
+    "english": "SUEHIRO DAIKI",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "855",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100017528",
+    "name": "末光 弘和",
+    "reading": "スエミツ ヒロカズ",
+    "english": "SUEMITSU HIROKAZU",
+    "department": "人間環境学研究院 都市・建築学部門",
+    "buildingId": "770575334",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://suemitsulabo2021.wixsite.com/toppage/contact?lang=en",
+        "label": "建筑｜末光研究室来访页明确指定 East 1，见学须先联系。仅到楼栋。"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017629",
+    "name": "鈴木 崇弘",
+    "reading": "スズキ タカヒロ",
+    "english": "SUZUKI TAKAHIRO",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-516",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「鈴木 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100026013",
+    "name": "鈴木 舞",
+    "reading": "スズキ マイ",
+    "english": "SUZUKI MAI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "C-503",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100025382",
+    "name": "ステイコフ アレキサンダー",
+    "reading": "ステイコフ アレキサンダー",
+    "english": "STAYKOV TSEKOV ALEKSANDAR",
+    "department": "カーボンニュートラル・エネルギー国際研究所 エネルギー変換科学ユニット",
+    "buildingId": "221699862",
+    "floor": "",
+    "room": "421",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017495",
+    "name": "住吉 大輔",
+    "reading": "スミヨシ ダイスケ",
+    "english": "SUMIYOSHI DAISUKE",
+    "department": "人間環境学研究院 都市・建築学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "A-440",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/access.html",
+        "label": "住吉教員室へのアクセス"
+      }
+    ]
+  },
+  {
+    "id": "100025537",
+    "name": "巣山 慶太郎",
+    "reading": "スヤマ ケイタロウ",
+    "english": "SUYAMA KEITARO",
+    "department": "基幹教育院 自然科学実験系部門",
+    "buildingId": "329404792",
+    "floor": "4",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~biomolchem/admission.html",
+        "label": "基干教育｜研究室列巣山为共同研究联系人。该室来访指南仅确认共用地点在4层"
+      },
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~biomolchem/information.html",
+        "label": "研究室・アクセス"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017602",
+    "name": "瀬戸 貴子",
+    "reading": "セト タカコ",
+    "english": "SETO TAKAKO",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-305",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「瀬戸 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100024384",
+    "name": "SELYANCHYN ROMAN",
+    "reading": "セリャンチン ロマン",
+    "english": "SELYANCHYN ROMAN",
+    "department": "エネルギー研究教育機構",
+    "buildingId": "221699862",
+    "floor": "3",
+    "room": "324",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_319.php",
+        "label": "応用化学・分子生命工学 セリャンチンロマン 部屋番号"
+      }
+    ],
+    "aliases": [
+      "セリャンチンロマン"
+    ]
+  },
+  {
+    "id": "100022163",
+    "name": "善藤 威史",
+    "reading": "ゼンドウ タケシ",
+    "english": "ZENDO TAKESHI",
+    "department": "農学研究院 生命機能科学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/microbt/access2.html",
+        "label": "微生物工学・研究室連絡先（善藤准教授のメール掲載、本人の部屋番号は未記載）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017790",
+    "name": "園田 彩乃",
+    "reading": "ソノダ アヤノ",
+    "english": "SONODA AYANO",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-323",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「園田 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020197",
+    "name": "SONG JUN TAE",
+    "reading": "ソン ジユンテ",
+    "english": "SONG JUNTAE",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "222842348",
+    "floor": "",
+    "room": "402",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/assistant-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ],
+    "aliases": [
+      "ソン ジュンテ"
+    ]
+  },
+  {
+    "id": "100017227",
+    "name": "SUN LINJING",
+    "reading": "ソン リンジヨウ",
+    "english": "SUN LINJING",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "aliases": [
+      "孫 琳浄",
+      "孙琳净"
+    ]
+  },
+  {
+    "id": "100017675",
+    "name": "高岡 大輔",
+    "reading": "タカオカ ダイスケ",
+    "english": "TAKAOKA DAISUKE",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-409",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「高岡 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017206",
+    "name": "髙木 信宏",
+    "reading": "タカキ ノブヒロ",
+    "english": "TAKAKI NOBUHIRO",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-502",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017401",
+    "name": "高野 和良",
+    "reading": "タカノ カズヨシ",
+    "english": "TAKANO KAZUYOSHI",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-313",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017205",
+    "name": "高野 泰志",
+    "reading": "タカノ ヤスシ",
+    "english": "TAKANO YASUSHI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-415",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017421",
+    "name": "高橋 沙奈美",
+    "reading": "タカハシ サナミ",
+    "english": "TAKAHASHI SANAMI",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-316",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017630",
+    "name": "高橋 雅人",
+    "reading": "タカハシ マサト",
+    "english": "TAKAHASHI MASATO",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-412",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「高橋 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100025369",
+    "name": "髙橋 幸奈",
+    "reading": "タカハシ ユキナ",
+    "english": "TAKAHASHI YUKINA",
+    "department": "カーボンニュートラル・エネルギー国際研究所 物質変換科学ユニット",
+    "buildingId": "221699862",
+    "floor": "3",
+    "room": "316",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 髙橋幸奈 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021469",
+    "name": "多喜川 良",
+    "reading": "タキカワ リヨウ",
+    "english": "TAKIGAWA RYO",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "448",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://nanomicro.ed.kyushu-u.ac.jp/member/",
+        "label": "多喜川研究室・教員と問い合わせ先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017824",
+    "name": "瀧本 太郎",
+    "reading": "タキモト タロウ",
+    "english": "TAKIMOTO TARO",
+    "department": "経済学研究院 経済工学部門",
+    "buildingId": "770575335",
+    "floor": "6",
+    "room": "E-624",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/~takimoto/index2.html",
+        "label": "经济学｜瀧本个人主页「連絡先」列研究室 E-624，可见更新记录至2023年。"
+      },
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/open/19dafd2300139f4e3de74b64bd05f4fd.pdf#page=4",
+        "label": "建物・階の案内図"
+      }
+    ]
+  },
+  {
+    "id": "100017225",
+    "name": "田口 武史",
+    "reading": "タグチ タケフミ",
+    "english": "TAGUCHI TAKEFUMI",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-411",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020833",
+    "name": "武石 直樹",
+    "reading": "タケイシ ナオキ",
+    "english": "TAKEISHI NAOKI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "5",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~bfel/members/index.html",
+        "label": "生体機能工学・教員一覧に掲載の研究室共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100021301",
+    "name": "武石 啓成",
+    "reading": "タケイシ ヨシナリ",
+    "english": "TAKEISHI YOSHINARI",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "622",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.me.inf.kyushu-u.ac.jp/DSF/members",
+        "label": "先端データサイエンス研究室・構成員と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017659",
+    "name": "武内 謙治",
+    "reading": "タケウチ ケンジ",
+    "english": "TAKEUCHI KENJI",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-527",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「武内 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021269",
+    "name": "竹内 純一",
+    "reading": "タケウチ ジユンイチ",
+    "english": "TAKEUCHI JUNNICHI",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "622",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.me.inf.kyushu-u.ac.jp/DSF/members",
+        "label": "先端データサイエンス研究室・構成員と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100026018",
+    "name": "田島 裕康",
+    "reading": "タジマ ヒロヤス",
+    "english": "TAJIMA HIROYASU",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "745",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100022154",
+    "name": "立花 宏文",
+    "reading": "タチバナ ヒロフミ",
+    "english": "TACHIBANA HIROFUMI",
+    "department": "農学研究院 生命機能科学部門",
+    "buildingId": "10012235222",
+    "floor": "6",
+    "room": "668",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/syokuryo/access2.html",
+        "label": "食糧化学・教授室へのアクセス"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/syokuryo/contact.html",
+        "label": "食糧化学・教員紹介"
+      }
+    ]
+  },
+  {
+    "id": "100021478",
+    "name": "竪 直也",
+    "reading": "タテ ナオヤ",
+    "english": "TATE NAOYA",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "654",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100020160",
+    "name": "田中 敬二",
+    "reading": "タナカ ケイジ",
+    "english": "TANAKA KEIJI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "302",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017618",
+    "name": "田中 孝男",
+    "reading": "タナカ タカオ",
+    "english": "TANAKA TAKAO",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-528",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「田中孝 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020222",
+    "name": "田中 直樹",
+    "reading": "タナカ ナオキ",
+    "english": "TANAKA NAOKI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "6",
+    "room": "614",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_314.php",
+        "label": "応用化学・分子生命工学 田中直樹 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100025540",
+    "name": "田中 聖臣",
+    "reading": "タナカ マサオミ",
+    "english": "TANAKA MASAOMI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-828",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ne.phys.kyushu-u.ac.jp/member/",
+        "label": "実験核物理・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100024835",
+    "name": "田中 正樹",
+    "reading": "タナカ マサキ",
+    "english": "TANAKA MASAKI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "770575329",
+    "floor": "",
+    "room": "224",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100022941",
+    "name": "田中 賢",
+    "reading": "タナカ マサル",
+    "english": "TANAKA MASARU",
+    "department": "先導物質化学研究所 ソフトマテリアル部門",
+    "buildingId": "900234563",
+    "floor": "5",
+    "room": "505",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_318.php",
+        "label": "応用化学・分子生命工学 田中賢 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100022102",
+    "name": "谷口 智之",
+    "reading": "タニグチ トモユキ",
+    "english": "TANIGUCHI TOMOYUKI",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "880",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www-irri.bpes.kyushu-u.ac.jp/member.html",
+        "label": "灌漑利水学・スタッフ"
+      }
+    ]
+  },
+  {
+    "id": "100020799",
+    "name": "田原 健二",
+    "reading": "タハラ ケンジ",
+    "english": "TAHARA KENJI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "725",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.hcr.mech.kyushu-u.ac.jp/members",
+        "label": "ヒューマンセンタードロボティクス・研究室共通の連絡先（2026年度教員欄）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017784",
+    "name": "田淵 浩二",
+    "reading": "タブチ コウジ",
+    "english": "KOJI TABUCHI",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-515",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「田淵 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100022709",
+    "name": "玉田 薫",
+    "reading": "タマダ カオル",
+    "english": "TAMADA KAORU",
+    "department": "役員等",
+    "buildingId": "900234563",
+    "floor": "",
+    "room": "405",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.cm.kyushu-u.ac.jp/ktamada/access-contact/",
+        "label": "玉田研究室・教員居室"
+      },
+      {
+        "url": "https://www.cm.kyushu-u.ac.jp/campus/ito-campus/",
+        "label": "先導物質化学研究所・伊都教員"
+      }
+    ]
+  },
+  {
+    "id": "100020207",
+    "name": "千歳 洋平",
+    "reading": "チトセ ヨウヘイ",
+    "english": "CHITOSE YOHEI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "770575329",
+    "floor": "",
+    "room": "224",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/assistant-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100021354",
+    "name": "趙 建軍",
+    "reading": "チョウ ケングン",
+    "english": "ZHAO JIANJUN",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "7",
+    "room": "751",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100022948",
+    "name": "趙 益成",
+    "reading": "チヨ イツソン",
+    "english": "CHO IKSUNG",
+    "department": "先導物質化学研究所 ソフトマテリアル部門",
+    "buildingId": "900234563",
+    "floor": "5",
+    "room": "507",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_318.php",
+        "label": "応用化学・分子生命工学 CHOIksung 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100020892",
+    "name": "辻 康孝",
+    "reading": "ツジ ヤスタカ",
+    "english": "TSUJI YASUTAKA",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "4",
+    "room": "437",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://system.mech.kyushu-u.ac.jp/jp/access.html",
+        "label": "システム工学・研究室共通の連絡先（秘書取次、教員は同研究室メンバー欄で照合）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017141",
+    "name": "辻田 淳一郎",
+    "reading": "ツジタ ジュンイチロウ",
+    "english": "TSUJITA JUNICHIRO",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "C-502",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100026119",
+    "name": "津田 慧",
+    "reading": "ツダ サトシ",
+    "english": "TSUDA SATOSHI",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-437",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「津田 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020834",
+    "name": "津田 伸一",
+    "reading": "ツダ シンイチ",
+    "english": "TSUDA SHINICHI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "8",
+    "room": "853",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~flow/access.html",
+        "label": "流体工学研究室・アクセス"
+      }
+    ]
+  },
+  {
+    "id": "100021935",
+    "name": "津田 みどり",
+    "reading": "ツダ ミドリ",
+    "english": "TUDA MIDORI",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "5",
+    "room": "555",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/ine/member.html",
+        "label": "天敵昆虫学・教員居室（2026年10月）"
+      }
+    ]
+  },
+  {
+    "id": "100026011",
+    "name": "土川 博史",
+    "reading": "ツチカワ ヒロシ",
+    "english": "TSUCHIKAWA HIROSHI",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "10",
+    "room": "1027",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Seibutsuyuki/member.html",
+        "label": "生物有機化学・スタッフ"
+      }
+    ]
+  },
+  {
+    "id": "100021457",
+    "name": "寺島 知秀",
+    "reading": "テラシマ トモヒデ",
+    "english": "TERASHIMA TOMOHIDE",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "5",
+    "room": "553",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://intpos.ed.kyushu-u.ac.jp/access.html",
+        "label": "寺島研究室・教授室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100018138",
+    "name": "寺西 高",
+    "reading": "テラニシ タカシ",
+    "english": "TERANISHI TAKASHI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-826",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ne.phys.kyushu-u.ac.jp/member/",
+        "label": "実験核物理・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017706",
+    "name": "寺本 振透",
+    "reading": "テラモト シントウ",
+    "english": "TERAMOTO SHINTO",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-511",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「寺本 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100018242",
+    "name": "徳永 信",
+    "reading": "トクナガ マコト",
+    "english": "TOKUNAGA MAKOTO",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "A-1022",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.sci.kyushu-u.ac.jp/about/contact_job.html",
+        "label": "理学部・就職担当教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017657",
+    "name": "徳本 穣",
+    "reading": "トクモト ミノル",
+    "english": "TOKUMOTO MINORU",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-402",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「徳本 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020899",
+    "name": "鳥取 直友",
+    "reading": "トットリ ナオトモ",
+    "english": "TOTTORI NAOTOMO",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "729",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://bmf.mech.kyushu-u.ac.jp/access/",
+        "label": "流体医工学・助教・スタッフ共用室（同研究室メンバー欄で職名を照合）"
+      }
+    ]
+  },
+  {
+    "id": "100017665",
+    "name": "豊崎 七絵",
+    "reading": "トヨサキ ナナエ",
+    "english": "TOYOSAKI NANAE",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-509",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「豊崎 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021409",
+    "name": "豊田 祥史",
+    "reading": "トヨタ シヨウジ",
+    "english": "TOYOTA SHOJI",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://human.ait.kyushu-u.ac.jp/",
+        "label": "ヒューマンインタフェース・実データ解析研究室・教員一覧と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100018312",
+    "name": "鳥飼 浩平",
+    "reading": "トリカイ コウヘイ",
+    "english": "TORIKAI KOHEI",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "8",
+    "room": "C806",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/BioanalChem/access/",
+        "label": "生体分析化学・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017948",
+    "name": "中石 知晃",
+    "reading": "ナカイシ トモアキ",
+    "english": "NAKAISHI TOMOAKI",
+    "department": "経済学研究院 国際経済経営部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "E-537",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://nakaishizemi.com/お問い合わせ/",
+        "label": "经济学｜中石研究室访问页列5层 E-E-537；另列4层 E-E-407 为学生研究室。"
+      }
+    ]
+  },
+  {
+    "id": "100017059",
+    "name": "中川 奈津子",
+    "reading": "ナカガワ ナツコ",
+    "english": "NAKAGAWA NATSUKO",
+    "department": "人文科学研究院",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-311",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100025496",
+    "name": "中里 健一郎",
+    "reading": "ナカザト ケンイチロウ",
+    "english": "NAKAZATO KENICHIRO",
+    "department": "基幹教育院 自然科学理論系部門",
+    "buildingId": "329404792",
+    "floor": "",
+    "room": "3208",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~nakazato/index_j.html",
+        "label": "基干教育｜中里个人页「居室」列センター３号館3208室。"
+      }
+    ]
+  },
+  {
+    "id": "100021392",
+    "name": "中嶋 一斗",
+    "reading": "ナカシマ カズト",
+    "english": "Kazuto Nakashima",
+    "department": "システム情報科学研究院",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "725",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.hcr.mech.kyushu-u.ac.jp/members",
+        "label": "ヒューマンセンタードロボティクス・研究室共通の連絡先（2026年度教員欄）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017729",
+    "name": "中島 琢磨",
+    "reading": "ナカシマ タクマ",
+    "english": "NAKASHIMA TAKUMA",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-415",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「中島 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020817",
+    "name": "中島 康貴",
+    "reading": "ナカシマ ヤスタカ",
+    "english": "NAKASHIMA YASUTAKA",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "4",
+    "room": "433",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://ce.mech.kyushu-u.ac.jp/index.html",
+        "label": "制御工学・本人名と部屋番号を併記した問い合わせ先"
+      }
+    ]
+  },
+  {
+    "id": "100017145",
+    "name": "中島 楽章",
+    "reading": "ナカジマ ヨシアキ",
+    "english": "NAKAJIMA YOSHIAKI",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-406",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021274",
+    "name": "中村 栄太",
+    "reading": "ナカムラ エイタ",
+    "english": "NAKAMURA EITA",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "305",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100021523",
+    "name": "中村 大輔",
+    "reading": "ナカムラ ダイスケ",
+    "english": "NAKAMURA DAISUKE",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "5",
+    "room": "555",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://laserlab.ees.kyushu-u.ac.jp/access.html",
+        "label": "中村研究室・准教授室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100017375",
+    "name": "中村 知靖",
+    "reading": "ナカムラ トモヤス",
+    "english": "NAKAMURA TOMOYASU",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-305",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4・心理学教員室"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "2026年度・心理学担当教員"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100022127",
+    "name": "中山 二郎",
+    "reading": "ナカヤマ ジロウ",
+    "english": "NAKAYAMA JIRO",
+    "department": "農学研究院 生命機能科学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "649",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/microbt/access2.html",
+        "label": "微生物工学・教授室"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/microbt/staff2.html",
+        "label": "微生物工学・教員紹介"
+      }
+    ]
+  },
+  {
+    "id": "100020220",
+    "name": "永井 薫子",
+    "reading": "ナガイ ユキコ",
+    "english": "NAGAI YUKIKO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "8",
+    "room": "809",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_311.php",
+        "label": "応用化学・分子生命工学 永井薫子 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017592",
+    "name": "成原 慧",
+    "reading": "ナリハラ サトシ",
+    "english": "NARIHARA SATOSHI",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-414",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「成原 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020216",
+    "name": "新居 輝樹",
+    "reading": "ニイ テルキ",
+    "english": "Teruki NII",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "5",
+    "room": "511",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_316.php",
+        "label": "応用化学・分子生命工学 新居輝樹 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021991",
+    "name": "西 大海",
+    "reading": "ニシ オウミ",
+    "english": "NISHI OMI",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "5",
+    "room": "556",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/tentekibiseibutsu/about.html",
+        "label": "天敵微生物学・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017584",
+    "name": "西 英昭",
+    "reading": "ニシ ヒデアキ",
+    "english": "NISHI HIDEAKI",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-403",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「西 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020841",
+    "name": "西川 鋭",
+    "reading": "ニシカワ サトシ",
+    "english": "NISHIKAWA SATOSHI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "4",
+    "room": "437",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://system.mech.kyushu-u.ac.jp/jp/access.html",
+        "label": "システム工学・研究室共通の連絡先（秘書取次、教員は同研究室メンバー欄で照合）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100021963",
+    "name": "西村 正太郎",
+    "reading": "ニシムラ シヨウタロウ",
+    "english": "NISHIMURA SHOTARO",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "471",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/chiku2/contact.html",
+        "label": "畜産学研究室・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017594",
+    "name": "西村 友海",
+    "reading": "ニシムラ トモウミ",
+    "english": "NISHIMURA TOMOUMI",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-502",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「西村 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100018456",
+    "name": "祢冝 淳太郎",
+    "reading": "ネギ ジユンタロウ",
+    "english": "NEGI JUNTARO",
+    "department": "理学研究院 生物科学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "D-925",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.sci.kyushu-u.ac.jp/about/contact_job.html",
+        "label": "理学部・就職担当教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017666",
+    "name": "野澤 充",
+    "reading": "ノザワ ミツル",
+    "english": "NOZAWA MITSURU",
+    "department": "法学研究院 民刑事法学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-501",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「野澤 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100025520",
+    "name": "野瀬 健",
+    "reading": "ノセ タケル",
+    "english": "NOSE TAKERU",
+    "department": "基幹教育院 自然科学実験系部門",
+    "buildingId": "329404792",
+    "floor": "4",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.artsci.kyushu-u.ac.jp/~biomolchem/information.html",
+        "label": "基干教育｜生体分子化学研究室4层；访问指南指定野瀬负责见学联系，未列个人室号。"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100020879",
+    "name": "橋國 克明",
+    "reading": "ハシクニ カツアキ",
+    "english": "HASHIKUNI KATSUAKI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "632",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~heat/members.html",
+        "label": "熱流体物理・助教のOffice"
+      }
+    ]
+  },
+  {
+    "id": "100017739",
+    "name": "蓮見 二郎",
+    "reading": "ハスミ ジロウ",
+    "english": "HASUMI JIRO",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "D-504",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，5层图「蓮見 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100026130",
+    "name": "ハズハ ブラニスラヴ",
+    "reading": "ハズハ ブラニスラヴ",
+    "english": "HAZUCHA BRANISLAV",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-405",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「ハズハ 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021267",
+    "name": "畑埜 晃平",
+    "reading": "ハタノ コウヘイ",
+    "english": "HATANO KOHEI",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "10",
+    "room": "1045",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      }
+    ]
+  },
+  {
+    "id": "100021275",
+    "name": "土中 哲秀",
+    "reading": "ハナカ テツシユウ",
+    "english": "HANAKA TESSHU",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "647",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100026230",
+    "name": "濱地 智之",
+    "reading": "ハマチ トモユキ",
+    "english": "HAMACHI TOMOYUKI",
+    "department": "先導物質化学研究所 ソフトマテリアル部門",
+    "buildingId": "900234563",
+    "floor": "2",
+    "room": "208",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/assistant-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100018435",
+    "name": "濱村 奈津子",
+    "reading": "ハマムラ ナツコ",
+    "english": "HAMAMURA NATSUKO",
+    "department": "理学研究院 生物科学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.biology.kyushu-u.ac.jp/~microecol/",
+        "label": "環境微生物生態学・問い合わせ"
+      }
+    ]
+  },
+  {
+    "id": "100020836",
+    "name": "濱本 芳徳",
+    "reading": "ハマモト ヨシノリ",
+    "english": "HAMAMOTO YOSHINORI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "631",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/therme/member.html",
+        "label": "熱工学研究室・居室"
+      }
+    ]
+  },
+  {
+    "id": "100020158",
+    "name": "林 克郎",
+    "reading": "ハヤシ カツロウ",
+    "english": "HAYASHI KATSURO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "701",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100025853",
+    "name": "原田 翔太",
+    "reading": "ハラダ シヨウタ",
+    "english": "HARADA SHOTA",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://human.ait.kyushu-u.ac.jp/",
+        "label": "ヒューマンインタフェース・実データ解析研究室・教員一覧と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100021527",
+    "name": "東川 甲平",
+    "reading": "ヒガシカワ コウヘイ",
+    "english": "HIGASHIKAWA KOHEI",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "5",
+    "room": "545",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      },
+      {
+        "url": "https://pse.ees.kyushu-u.ac.jp/contact/",
+        "label": "東川研究室・教員居室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017101",
+    "name": "東口 豊",
+    "reading": "ヒガシグチ ユタカ",
+    "english": "HIGASHIGUCHI YUTAKA",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-305",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020662",
+    "name": "日高 芳樹",
+    "reading": "ヒダカ ヨシキ",
+    "english": "HIDAKA YOSHIKI",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "9",
+    "room": "944",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.qpn.ap.kyushu-u.ac.jp/?page_id=91",
+        "label": "石田研究室・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100025368",
+    "name": "兵頭 潤次",
+    "reading": "ヒョウドウ ジュンジ",
+    "english": "HYODO JUNJI",
+    "department": "カーボンニュートラル・エネルギー国際研究所 物質変換科学ユニット",
+    "buildingId": "221699862",
+    "floor": "",
+    "room": "106",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100022049",
+    "name": "廣田 知良",
+    "reading": "ヒロタ トモヨシ",
+    "english": "HIROTA TOMOYOSHI",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "887",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www-met.bpes.kyushu-u.ac.jp/member/",
+        "label": "農業気象学・教員の部屋"
+      }
+    ],
+    "aliases": [
+      "広田 知良",
+      "广田知良"
+    ]
+  },
+  {
+    "id": "100021343",
+    "name": "備瀬 竜馬",
+    "reading": "ビセ リヨウマ",
+    "english": "BISE RYOMA",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://human.ait.kyushu-u.ac.jp/",
+        "label": "ヒューマンインタフェース・実データ解析研究室・教員一覧と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017701",
+    "name": "フェニック マーク",
+    "reading": "フェニック マーク ドルトン",
+    "english": "FENWICK MARK",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-410",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「フェニック 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100018664",
+    "name": "深作 亮也",
+    "reading": "フカサク リヨウヤ",
+    "english": "FUKASAKU RYOYA",
+    "department": "マス・フォア・インダストリ研究所 数学テクノロジー先端研究部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "C701",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://fukasaku.math.kyushu-u.ac.jp",
+        "label": "深作亮也・本人の研究室"
+      }
+    ]
+  },
+  {
+    "id": "100021375",
+    "name": "福嶋 政期",
+    "reading": "フクシマ シヨウゴ",
+    "english": "FUKUSHIMA SHOGO",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "9",
+    "room": "952",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://hrlab.ait.kyushu-u.ac.jp/access",
+        "label": "福嶋研究室・教員室"
+      }
+    ]
+  },
+  {
+    "id": "100026683",
+    "name": "福留 美樹",
+    "reading": "フクトメ ミキ",
+    "english": "FUKUTOME MIKI",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-830",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ne.phys.kyushu-u.ac.jp/member/",
+        "label": "実験核物理・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017593",
+    "name": "福原 明雄",
+    "reading": "フクハラ アキオ",
+    "english": "FUKUHARA AKIO",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-435",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「福原 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100026025",
+    "name": "福原 学",
+    "reading": "フクハラ ガク",
+    "english": "FUKUHARA GAKU",
+    "department": "先導物質化学研究所 ソフトマテリアル部門",
+    "buildingId": "900234563",
+    "floor": "2",
+    "room": "203-1",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100017940",
+    "name": "藤井 秀道",
+    "reading": "フジイ ヒデミチ",
+    "english": "FUJII HIDEMICHI",
+    "department": "経済学研究院 国際経済経営部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "E-527",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/system/zemi_img/52._zemifile.pdf#page=1",
+        "label": "经济学｜藤井本人署名的旧版ゼミ介绍第1页列出研究室。令和元年度资料亦列同号，当年地址，近期房号未复核。"
+      },
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/open/19dafd2300139f4e3de74b64bd05f4fd.pdf#page=3",
+        "label": "建物・階の案内図"
+      },
+      {
+        "url": "https://sites.google.com/site/hidemichifujii/Home/Student",
+        "label": "藤井秀道・学生向け研究室案内"
+      }
+    ]
+  },
+  {
+    "id": "100017102",
+    "name": "藤井 倫明",
+    "reading": "フジイ ミチアキ",
+    "english": "FUJII MICHIAKI",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "B-408",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      },
+      {
+        "url": "https://energy.arch.kyushu-u.ac.jp/img/access/east1_4f_route.png",
+        "label": "4F室番号図（文学部案内図p.5と区画照合）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100025406",
+    "name": "藤川 茂紀",
+    "reading": "フジカワ シゲノリ",
+    "english": "FUJIKAWA SHIGENORI",
+    "department": "カーボンニュートラル・エネルギー国際研究所 マルチスケール構造科学ユニット",
+    "buildingId": "221699862",
+    "floor": "3",
+    "room": "321",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_319.php",
+        "label": "応用化学・分子生命工学 藤川茂紀 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100020163",
+    "name": "藤ヶ谷 剛彦",
+    "reading": "フジガヤ ツヨヒコ",
+    "english": "FUJIGAYA TSUYOHIKO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "6",
+    "room": "605",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_314.php",
+        "label": "応用化学・分子生命工学 藤ヶ谷剛彦 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017829",
+    "name": "藤田 敏之",
+    "reading": "フジタ トシユキ",
+    "english": "FUJITA TOSHIYUKI",
+    "department": "経済学研究院 経済工学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "E-426",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/~seminar/system/news_img/2_262._newsfile.pdf#page=3",
+        "label": "经济学｜2024年度藤田ゼミ说明资料第3页，藤田本人列研究室 E-E-426。"
+      }
+    ]
+  },
+  {
+    "id": "100022180",
+    "name": "藤村 由紀",
+    "reading": "フジムラ ヨシノリ",
+    "english": "FUJIMURA YOSHINORI",
+    "department": "農学研究院 生命機能科学部門",
+    "buildingId": "10012235222",
+    "floor": "6",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/syokuryo/access2.html",
+        "label": "食糧化学・研究室への来訪案内（同研究室メンバー欄で照合、個人の部屋番号は未記載）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100022080",
+    "name": "藤原 敬大",
+    "reading": "フジワラ タカヒロ",
+    "english": "FUJIWARA TAKAHIRO",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "7",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forpol/?page_id=19",
+        "label": "森林政策学・西ウイング共通連絡先"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forpol/?page_id=17",
+        "label": "森林政策学・教員一覧"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017228",
+    "name": "古川 大悟",
+    "reading": "フルカワ ダイゴ",
+    "english": "FURUKAWA DAIGO",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-514",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021916",
+    "name": "保坂 善真",
+    "reading": "ホサカ ヨシナオ",
+    "english": "HOSAKA YOSHINAO",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "472",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/chiku2/contact.html",
+        "label": "畜産学研究室・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020157",
+    "name": "星野 友",
+    "reading": "ホシノ ユウ",
+    "english": "HOSHINO YU",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "8",
+    "room": "803",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_311.php",
+        "label": "応用化学・分子生命工学 星野友 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017770",
+    "name": "堀野 出",
+    "reading": "ホリノ イヅル",
+    "english": "HORINO IZURU",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-433",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「堀野 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017220",
+    "name": "前田 雅子",
+    "reading": "マエダ マサコ",
+    "english": "MAEDA MASAKO",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-309",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021407",
+    "name": "正井 克俊",
+    "reading": "マサイ カツトシ",
+    "english": "MASAI KATSUTOSHI",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "811",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://human.ait.kyushu-u.ac.jp/",
+        "label": "ヒューマンインタフェース・実データ解析研究室・教員一覧と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017780",
+    "name": "松井 仁",
+    "reading": "マツイ ヒトシ",
+    "english": "MATSUI HITOSHI",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-429",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「松井 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100025383",
+    "name": "松島 敏則",
+    "reading": "マツシマ トシノリ",
+    "english": "MATSUSIMA TOSHINORI",
+    "department": "カーボンニュートラル・エネルギー国際研究所 エネルギー変換科学ユニット",
+    "buildingId": "222842348",
+    "floor": "",
+    "room": "403",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100026079",
+    "name": "松田 大",
+    "reading": "マツダ ダイ",
+    "english": "MATSUDA DAI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~rgd/Members-j.html",
+        "label": "反応性ガス力学・現職教員欄と研究室共通所在地"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100021372",
+    "name": "松永 裕介",
+    "reading": "マツナガ ユウスケ",
+    "english": "MATSUNAGA YUSUKE",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "748",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100020179",
+    "name": "松本 崇弘",
+    "reading": "マツモト タカヒロ",
+    "english": "MATSUMOTO TAKAHIRO",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "9",
+    "room": "906",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 松本崇弘 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100018244",
+    "name": "松森 信明",
+    "reading": "マツモリ ノブアキ",
+    "english": "MATSUMORI NOBUAKI",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "9",
+    "room": "B908",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/BioanalChem/access/",
+        "label": "生体分析化学・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017609",
+    "name": "丸谷 浩介",
+    "reading": "マルタニ コウスケ",
+    "english": "MARUTANI KOSUKE",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-431",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「丸谷 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020077",
+    "name": "三浦 佳子",
+    "reading": "ミウラ ヨシコ",
+    "english": "MIURA YOSHIKO",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "8",
+    "room": "860",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/?page_id=845",
+        "label": "化学工学科・担当教員"
+      },
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab9/",
+        "label": "三浦研究室・教授室"
+      }
+    ]
+  },
+  {
+    "id": "100018116",
+    "name": "水野 大介",
+    "reading": "ミズノ ダイスケ",
+    "english": "MIZUNO DAISUKE",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "A-822",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://bio2.phys.kyushu-u.ac.jp/access.html",
+        "label": "生物物理・Professor office"
+      }
+    ]
+  },
+  {
+    "id": "100022071",
+    "name": "水野 秀明",
+    "reading": "ミズノ ヒデアキ",
+    "english": "MIZUNO HIDEAKI",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "6",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forlands/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+        "label": "森林保全学・西ウイング共通連絡先"
+      },
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/forlands/%E7%A0%94%E7%A9%B6%E5%AE%A4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/staff/",
+        "label": "森林保全学・教員一覧"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100020097",
+    "name": "水本 博",
+    "reading": "ミズモト ヒロシ",
+    "english": "MIZUMOTO HIROSHI",
+    "department": "工学研究院 化学工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "764",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://chem-eng.kyushu-u.ac.jp/lab3/posts/news22.html",
+        "label": "上平研究室・教員所在地（2024年）"
+      }
+    ]
+  },
+  {
+    "id": "100017406",
+    "name": "光藤 宏行",
+    "reading": "ミツドウ ヒロユキ",
+    "english": "MITSUDO HIROYUKI",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-307",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017082",
+    "name": "南澤 良彦",
+    "reading": "ミナミザワ ヨシヒコ",
+    "english": "MINAMIZAWA YOSHIHIKO",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-511",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017610",
+    "name": "南野 森",
+    "reading": "ミナミノ シゲル",
+    "english": "MINAMINO SHIGERU",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-430",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「南野 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021368",
+    "name": "峯 恒憲",
+    "reading": "ミネ ツネノリ",
+    "english": "MINE TSUNENORI",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "8",
+    "room": "852",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.m.ait.kyushu-u.ac.jp/contact.html",
+        "label": "峯研究室・准教授室"
+      }
+    ]
+  },
+  {
+    "id": "100021399",
+    "name": "宮内 翔子",
+    "reading": "ミヤウチ シヨウコ",
+    "english": "MIYAUCHI SHOKO",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "957",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017222",
+    "name": "宮崎 海子",
+    "reading": "ミヤザキ カイコ",
+    "english": "MIYAZAKI KAIKO",
+    "department": "人文科学研究院 文学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-315",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020779",
+    "name": "宮﨑 康次",
+    "reading": "ミヤザキ コウジ",
+    "english": "MIYAZAKI KOJI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "6",
+    "room": "627-1",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/recruit",
+        "label": "機械工学部門・担当教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017816",
+    "name": "宮崎 毅",
+    "reading": "ミヤザキ タケシ",
+    "english": "MIYAZAKI TAKESHI",
+    "department": "経済学研究院 経済工学部門",
+    "buildingId": "770575335",
+    "floor": "5",
+    "room": "E-509",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://sites.google.com/view/takeshi-miyazaki",
+        "label": "经济学｜个人主页 Contact Details：E-E-509；页面标注2023年6月更新。楼层见经济学部 E 棟平面图。"
+      },
+      {
+        "url": "https://www.econ.kyushu-u.ac.jp/open/19dafd2300139f4e3de74b64bd05f4fd.pdf#page=3",
+        "label": "建物・階の案内図"
+      }
+    ]
+  },
+  {
+    "id": "100021511",
+    "name": "宮﨑 寛史",
+    "reading": "ミヤザキ ヒロシ",
+    "english": "MIYAZAKI HIROSHI",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "166554959",
+    "floor": "",
+    "room": "N205",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      },
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/4967/No61.pdf",
+        "label": "施設案内・CE51北棟"
+      }
+    ]
+  },
+  {
+    "id": "100021925",
+    "name": "宮本 圭",
+    "reading": "ミヤモト ケイ",
+    "english": "MIYAMOTO KEI",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "436",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/chiku1/contact/",
+        "label": "動物繁殖生理学・宮本圭教授の連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100021349",
+    "name": "牟田 修",
+    "reading": "ムタ オサム",
+    "english": "MUTA OSAMU",
+    "department": "システム情報科学研究院 情報知能工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "638",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100020633",
+    "name": "村上 恭和",
+    "reading": "ムラカミ ヤスカズ",
+    "english": "MURAKAMI YASUKAZU",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "834",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.hvem.kyushu-u.ac.jp/environ/member.html",
+        "label": "教員氏名・職位"
+      },
+      {
+        "url": "https://www.hvem.kyushu-u.ac.jp/environ/access.html",
+        "label": "村上・麻生・山本研究グループ・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100017438",
+    "name": "元兼 正浩",
+    "reading": "モトカネ マサヒロ",
+    "english": "MOTOKANE MASAHIRO",
+    "department": "人間環境学研究院 教育学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "A-414",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://motokane-lab.com/~motokane/~schoolleaders/index.php?id=822",
+        "label": "教育法制研究室・教授室と共同研究室の区別"
+      },
+      {
+        "url": "https://motokane-lab.com/~motokane/~schoolsupport/index.php?id=23",
+        "label": "元兼正浩教授室・来訪経路"
+      }
+    ]
+  },
+  {
+    "id": "100020790",
+    "name": "森 昌司",
+    "reading": "モリ シヨウジ",
+    "english": "MORI SHOJI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "630",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/therme/member.html",
+        "label": "熱工学研究室・居室"
+      }
+    ]
+  },
+  {
+    "id": "100020183",
+    "name": "森 健",
+    "reading": "モリ タケシ",
+    "english": "MORI TAKESHI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "5",
+    "room": "502",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_316.php",
+        "label": "応用化学・分子生命工学 森健 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100020831",
+    "name": "森 博輝",
+    "reading": "モリ ヒロキ",
+    "english": "MORI HIROKI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "429",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://dynamic.mech.kyushu-u.ac.jp/member.html",
+        "label": "機械力学・教員の部屋"
+      }
+    ]
+  },
+  {
+    "id": "100021145",
+    "name": "森 史",
+    "reading": "モリ フミト",
+    "english": "MORI FUMITO",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "467",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/lrmb/access/",
+        "label": "代謝・行動制御学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020792",
+    "name": "森上 修",
+    "reading": "モリウエ オサム",
+    "english": "MORIUE OSAMU",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~esl/contact-access/",
+        "label": "エンジンシステム・研究室窓口（森上教授取次、アクセス地図にウエスト4号館を明記）"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100020219",
+    "name": "森川 全章",
+    "reading": "モリカワ マサアキ",
+    "english": "MORIKAWA MASA-AKI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "6",
+    "room": "615",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_314.php",
+        "label": "応用化学・分子生命工学 森川全章 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017135",
+    "name": "森平 雅彦",
+    "reading": "モリヒラ マサヒコ",
+    "english": "MORIHIRA MASAHIKO",
+    "department": "人文科学研究院 歴史学部門",
+    "buildingId": "770575334",
+    "floor": "4",
+    "room": "C-402",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=35",
+        "label": "棟別平面図 p.35・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=5",
+        "label": "文学部建物内案内図（2025-05-30）p.5"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020223",
+    "name": "盛満 裕真",
+    "reading": "モリミツ ユウマ",
+    "english": "MORIMITSU YUMA",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "304",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/associate-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100021477",
+    "name": "矢嶋 赳彬",
+    "reading": "ヤジマ タケアキ",
+    "english": "YAJIMA TAKEAKI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "452",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100021924",
+    "name": "安尾 しのぶ",
+    "reading": "ヤスオ シノブ",
+    "english": "YASUO SHINOBU",
+    "department": "農学研究院 資源生物科学部門",
+    "buildingId": "10012235222",
+    "floor": "4",
+    "room": "468",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/lrmb/access/",
+        "label": "代謝・行動制御学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100022062",
+    "name": "安武 大輔",
+    "reading": "ヤスタケ ダイスケ",
+    "english": "YASUTAKE DAISUKE",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "885",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www-met.bpes.kyushu-u.ac.jp/member/",
+        "label": "農業気象学・教員の部屋"
+      }
+    ]
+  },
+  {
+    "id": "100020631",
+    "name": "安田 和弘",
+    "reading": "ヤスダ カズヒロ",
+    "english": "YASUDA KAZUHIRO",
+    "department": "工学研究院 エネルギー量子工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "835",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://qpn.kyushu-u.ac.jp/~lab3/member.html",
+        "label": "量子物性学・職員（2026年4月）"
+      }
+    ]
+  },
+  {
+    "id": "100025270",
+    "name": "安田 琢麿",
+    "reading": "ヤスダ タクマ",
+    "english": "YASUDA TAKUMA",
+    "department": "高等研究院",
+    "buildingId": "166559841",
+    "floor": "",
+    "room": "306",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100020232",
+    "name": "谷田部 剛史",
+    "reading": "ヤタベ タケシ",
+    "english": "YATABE TAKESHI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "9",
+    "room": "912",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 谷田部剛史 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100017714",
+    "name": "八並 廉",
+    "reading": "ヤツナミ レン",
+    "english": "YATSUNAMI REN",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-407",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「八並 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100021520",
+    "name": "薮田 久人",
+    "reading": "ヤブタ ヒサト",
+    "english": "YABUTA HISATO",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "556",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://mrl.ees.kyushu-u.ac.jp/Contact.html",
+        "label": "薮田研究室・問い合わせ"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100021260",
+    "name": "山内 由紀子",
+    "reading": "ヤマウチ ユキコ",
+    "english": "YAMAUCHI YUKIKO",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "740",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017590",
+    "name": "山口 道弘",
+    "reading": "ヤマグチ ミチヒロ",
+    "english": "YAMAGUCHI MICHIHIRO",
+    "department": "法学研究院 基礎法学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-315",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「山口 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017413",
+    "name": "山下 亜紀子",
+    "reading": "ヤマシタ アキコ",
+    "english": "YAMASHITA AKIKO",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-314",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021565",
+    "name": "山下 尚人",
+    "reading": "ヤマシタ ナオト",
+    "english": "YAMASHITA NAOTO",
+    "department": "システム情報科学研究院 I&Eビジョナリー特別部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "639",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017777",
+    "name": "山下 昇",
+    "reading": "ヤマシタ ノボル",
+    "english": "NOBORU YAMASHITA",
+    "department": "法学研究院 実務法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-413",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「山下 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017623",
+    "name": "山田 麻未",
+    "reading": "ヤマダ アサミ",
+    "english": "YAMADA ASAMI",
+    "department": "法学研究院 公法・社会法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-428",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「山田 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100025514",
+    "name": "山田 琢磨",
+    "reading": "ヤマダ タクマ",
+    "english": "YAMADA TAKUMA",
+    "department": "基幹教育院 自然科学実験系部門",
+    "buildingId": "329404792",
+    "floor": "",
+    "room": "3203",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://fpg.aees.kyushu-u.ac.jp/menu/ja/access.html",
+        "label": "基干教育｜山田研究室来访指南单列伊都センター3号館3203；另列筑紫校区。"
+      }
+    ]
+  },
+  {
+    "id": "100020781",
+    "name": "山西 陽子",
+    "reading": "ヤマニシ ヨウコ",
+    "english": "YAMANISHI YOKO",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "",
+    "room": "752",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://bmf.mech.kyushu-u.ac.jp/access/",
+        "label": "流体医工学・教授室（同研究室メンバー欄で職名を照合）"
+      }
+    ]
+  },
+  {
+    "id": "100021526",
+    "name": "山本 薫",
+    "reading": "ヤマモト カオル",
+    "english": "YAMAMOTO KAORU",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "651",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017414",
+    "name": "山本 健太郎",
+    "reading": "ヤマモト ケンタロウ",
+    "english": "YAMAMOTO KENTARO",
+    "department": "人間環境学研究院 人間科学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "A-309",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100020068",
+    "name": "山本 知一",
+    "reading": "ヤマモト トモカズ",
+    "english": "YAMAMOTO TOMOKAZU",
+    "department": "工学研究院",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "814",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.hvem.kyushu-u.ac.jp/environ/member.html",
+        "label": "教員氏名・職位"
+      },
+      {
+        "url": "https://www.hvem.kyushu-u.ac.jp/environ/access.html",
+        "label": "村上・麻生・山本研究グループ・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020780",
+    "name": "山本 元司",
+    "reading": "ヤマモト モトジ",
+    "english": "YAMAMOTO MOTOJI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "4",
+    "room": "432",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://ce.mech.kyushu-u.ac.jp/index.html",
+        "label": "制御工学・本人名と部屋番号を併記した問い合わせ先"
+      }
+    ]
+  },
+  {
+    "id": "100017105",
+    "name": "楊 昱",
+    "reading": "ヤン ユー",
+    "english": "YANG YU",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "3",
+    "room": "B-306",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=34",
+        "label": "棟別平面図 p.34・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=4",
+        "label": "文学部建物内案内図（2025-05-30）p.4"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "aliases": [
+      "ヤン ユー"
+    ],
+    "compared": true
+  },
+  {
+    "id": "100021461",
+    "name": "湯浅 裕美",
+    "reading": "ユアサ ヒロミ",
+    "english": "YUASA HIROMI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "4",
+    "room": "453",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://mag.ed.kyushu-u.ac.jp/6_access.html",
+        "label": "湯浅研究室・教員居室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100025286",
+    "name": "尹 基石",
+    "reading": "ユン キ ソク",
+    "english": "YOON KI SUK",
+    "department": "カーボンニュートラル・エネルギー国際研究所 物質変換科学ユニット",
+    "buildingId": "221699862",
+    "floor": "2",
+    "room": "213",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 尹基石 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100022090",
+    "name": "横山 岳",
+    "reading": "ヨコヤマ ガク",
+    "english": "YOKOYAMA GAKU",
+    "department": "農学研究院 環境農学部門",
+    "buildingId": "10012235222",
+    "floor": "",
+    "room": "886",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www-met.bpes.kyushu-u.ac.jp/member/",
+        "label": "農業気象学・教員の部屋"
+      }
+    ]
+  },
+  {
+    "id": "100021468",
+    "name": "吉岡 宏晃",
+    "reading": "ヨシオカ ヒロアキ",
+    "english": "YOSHIOKA HIROAKI",
+    "department": "システム情報科学研究院 情報エレクトロニクス部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "655",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2025eecs_youkou.pdf#page=24",
+        "label": "電気情報工学科・クラス指導教員（2025年度）p.24"
+      }
+    ]
+  },
+  {
+    "id": "100021508",
+    "name": "吉田 敬",
+    "reading": "ヨシダ タカシ",
+    "english": "YOSHIDA TAKASHI",
+    "department": "システム情報科学研究院 電気システム工学部門",
+    "buildingId": "10019151271",
+    "floor": "6",
+    "room": "652",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/company.html",
+        "label": "進路担当教員・居室"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2026eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2026年度）p.23"
+      },
+      {
+        "url": "https://www.isee.kyushu-u.ac.jp/script/wordpress_internal/wp-content/uploads/2024eecs_youkou.pdf#page=23",
+        "label": "電気情報工学科・クラス指導教員（2024年度）p.23"
+      }
+    ]
+  },
+  {
+    "id": "100017099",
+    "name": "吉原 雅子",
+    "reading": "ヨシハラ マサコ",
+    "english": "YOSHIHARA MASAKO",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-503",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "compared": true
+  },
+  {
+    "id": "100017722",
+    "name": "李 暁蓉",
+    "reading": "リ ギヨウヨウ",
+    "english": "LI XIAORONG",
+    "department": "法学研究院 国際関係法学部門",
+    "buildingId": "770575335",
+    "floor": "4",
+    "room": "D-406",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=75",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第71页，4层图「李 暁蓉 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100017745",
+    "name": "柳 愛林",
+    "reading": "リユ エリン",
+    "english": "RYU AERIM",
+    "department": "法学研究院 政治学部門",
+    "buildingId": "770575335",
+    "floor": "3",
+    "room": "D-307",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.law.kyushu-u.ac.jp/lawschool/images/26binran.pdf#page=74",
+        "label": "法学｜2026年度法科大学院学生便覧，印刷第70页，3层图「柳 教員室」。"
+      }
+    ]
+  },
+  {
+    "id": "100020218",
+    "name": "梁 逸偉",
+    "reading": "リヨウ イツワイ",
+    "english": "LEONG IAT WAI",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "410",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/assistant-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100018282",
+    "name": "LE OUAY BENJAMIN",
+    "reading": "ルウェ バンジャマン",
+    "english": "LE OUAY TIMOTHEE NICOLAS BENJAMIN",
+    "department": "理学研究院 化学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B905",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Sakutaibussei/members/",
+        "label": "錯体物性化学・教員居室（2026年4月）"
+      },
+      {
+        "url": "https://www.scc.kyushu-u.ac.jp/Sakutaibussei/",
+        "label": "錯体物性化学・所在地"
+      }
+    ],
+    "aliases": [
+      "Benjamin Le Ouay"
+    ]
+  },
+  {
+    "id": "100020054",
+    "name": "ROBERTSON ANDREW",
+    "reading": "ロバートソン アンドリュー",
+    "english": "ROBERTSON ANDREW",
+    "department": "工学研究院",
+    "buildingId": "167423390",
+    "floor": "2",
+    "room": "208",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_312.php",
+        "label": "応用化学・分子生命工学 ROBERTSONANDREW 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100018126",
+    "name": "若狭 智嗣",
+    "reading": "ワカサ トモツグ",
+    "english": "WAKASA TOMOTSUGU",
+    "department": "理学研究院 物理学部門",
+    "buildingId": "10012235450",
+    "floor": "",
+    "room": "B-825",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://ne.phys.kyushu-u.ac.jp/member/",
+        "label": "実験核物理・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020190",
+    "name": "若林 里衣",
+    "reading": "ワカバヤシ リエ",
+    "english": "WAKABAYASHI RIE",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "5",
+    "room": "514",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.chem.kyushu-u.ac.jp/~cstm/laboratory/laboratory_315.php",
+        "label": "応用化学・分子生命工学 若林里衣 部屋番号"
+      }
+    ]
+  },
+  {
+    "id": "100021912",
+    "name": "和佐野 直也",
+    "reading": "ワサノ ナオヤ",
+    "english": "WASANO NAOYA",
+    "department": "農学研究院 附属生物的防除研究施設",
+    "buildingId": "10012235222",
+    "floor": "5",
+    "room": "556",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.agr.kyushu-u.ac.jp/lab/tentekibiseibutsu/about.html",
+        "label": "天敵微生物学・教員居室"
+      }
+    ]
+  },
+  {
+    "id": "100020795",
+    "name": "渡邉 聡",
+    "reading": "ワタナベ サトシ",
+    "english": "WATANABE SATOSHI",
+    "department": "工学研究院 機械工学部門",
+    "buildingId": "10019151272",
+    "floor": "8",
+    "room": "852",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.mech.kyushu-u.ac.jp/~flow/access.html",
+        "label": "流体工学研究室・アクセス"
+      }
+    ]
+  },
+  {
+    "id": "100025384",
+    "name": "渡邊 源規",
+    "reading": "ワタナベ モトノリ",
+    "english": "WATANABE MOTONORI",
+    "department": "カーボンニュートラル・エネルギー国際研究所 エネルギー変換科学ユニット",
+    "buildingId": "221699862",
+    "floor": "",
+    "room": "422",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ]
+  },
+  {
+    "id": "100026084",
+    "name": "WANG JIAN",
+    "reading": "ワン ジアン",
+    "english": "WANG JIAN",
+    "department": "工学研究院 応用化学部門",
+    "buildingId": "167423390",
+    "floor": "",
+    "room": "703",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.cstf.kyushu-u.ac.jp/japanese/list/assistant-professor",
+        "label": "応用化学・教員連絡先"
+      }
+    ],
+    "aliases": [
+      "王 健"
+    ]
+  },
+  {
+    "id": "100021273",
+    "name": "VASCONCELLOS VARGAS DANILO",
+    "reading": "ヴァスコンセロス ヴァルガス ダニロ",
+    "english": "VARGAS VASCONCELLOS DANILO",
+    "department": "システム情報科学研究院 情報学部門",
+    "buildingId": "10019151271",
+    "floor": "",
+    "room": "622",
+    "kind": "contact",
+    "sources": [
+      {
+        "url": "https://www.me.inf.kyushu-u.ac.jp/DSF/members",
+        "label": "先端データサイエンス研究室・構成員と共通連絡先"
+      }
+    ],
+    "shared": true
+  },
+  {
+    "id": "100017096",
+    "name": "VAN GOETHEM ELLEN",
+    "reading": "ヴァンフーテム エレン",
+    "english": "VAN GOETHEM ELZA MELINA ALBERT ELLEN",
+    "department": "人文科学研究院 哲学部門",
+    "buildingId": "770575334",
+    "floor": "5",
+    "room": "B-506",
+    "kind": "office",
+    "sources": [
+      {
+        "url": "https://www.kyushu-u.ac.jp/f/55679/33_kyushu-busan_R5_9.pdf#page=36",
+        "label": "棟別平面図 p.36・文学部教員配置図と照合"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/access/04_annaizu-20250530.pdf#page=6",
+        "label": "文学部建物内案内図（2025-05-30）p.6"
+      },
+      {
+        "url": "https://www3.lit.kyushu-u.ac.jp/doc/c-schedule/officehour-R08-20260616.pdf",
+        "label": "文学部・担当教員（2026年度）"
+      }
+    ],
+    "aliases": [
+      "エレン ヴァン＝フーテム"
+    ],
+    "compared": true
+  }
+]
