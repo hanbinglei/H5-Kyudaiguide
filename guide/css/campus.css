@@ -1,0 +1,33 @@
+#campusTools{margin:4px 0 18px;--wine:#802d46;color:#30232b;font-size:14px}
+.cp-tabs,.cp-actions,.cp-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.cp-tabs{border-radius:15px;padding:4px;background:#eee7e9}
+#campusTools button{background:transparent;border:0;border-radius:11px;font:inherit;color:inherit;padding:9px 4px;cursor:pointer;overflow-wrap:anywhere;min-height:40px}
+#campusTools .cp-tabs button{font-weight:650}
+#campusTools .cp-tabs button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #55263c21;color:var(--wine)}
+.cp-actions{margin-top:8px}
+#campusTools .cp-actions button,.cp-box button{background:#fff;border:1px solid #eadcde;color:var(--wine);font-size:13px}
+#campusTools button[aria-pressed=true]{color:white;background:var(--wine)}
+.cp-box,.cp-review,.cp-latest{display:block;background:white;border:1px solid #eadfe1;border-radius:16px;margin:10px 0;padding:14px;line-height:1.6;overflow-wrap:anywhere}
+.cp-box .cp-groups{grid-template-columns:repeat(3,minmax(0,1fr));background:#fcf7f8;border-radius:12px}
+.cp-box .cp-filters{margin-top:10px}
+.cp-box h4{font-size:15px;margin:18px 0 4px;color:#782e43}
+.cp-box p{margin:6px 0}
+.cp-box a,.cp-review a,.cp-latest{color:#76283c;text-decoration:none}
+.cp-box a:hover,.cp-review a:hover,.cp-latest:hover{text-decoration:underline}
+.cp-box .cp-row,.cp-review .cp-row{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#30232b;line-height:1.6;padding:11px 0;border-bottom:1px solid #f0eeee}
+.cp-row small{color:#71616b;flex:none;max-width:35%}
+.cp-box label,.cp-box summary,.cp-review summary{display:block;padding:10px 0;cursor:pointer}
+.cp-box summary,.cp-review summary{display:list-item;font-weight:600}
+.cp-box details{border-top:1px solid #eee}
+.cp-box input{accent-color:var(--wine);margin-right:8px}
+.cp-box input[type=date]{font:inherit;padding:6px;border:1px solid #d6c4ca;border-radius:7px;max-width:60%}
+.cp-emergency a{display:block;padding:6px 10px;background:#fff4ef}
+.cp-emergency b{font-size:18px}
+#campusTools button:hover{box-shadow:0 0 0 1px #802d4666 inset}
+@media(max-width:380px){#campusTools .cp-actions button{font-size:12px;padding:8px 2px}}
+
+#campusTools{scroll-margin-top:108px}
+.cp-quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:12px}
+.cp-quick a,.cp-review button{background:#fbf1f4;color:#792940;border:0;border-radius:9px;padding:9px;text-align:center;text-decoration:none;font-size:14px}
+.cp-review button{flex:none;cursor:pointer}
+.cp-quick a:hover,.cp-review button:hover{background:#f4dfe5}

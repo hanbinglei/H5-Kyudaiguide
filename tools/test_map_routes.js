@@ -67,6 +67,8 @@ test('Big Orange 校内方向发车显示在对应站牌，方向未确认时省
   const context=vm.createContext({facilities,platforms:require('../h5-mvp/data/bus-platforms.json'),busSchedule:require('../h5-mvp/data/bus-schedule.json'),
     busRoutes:require('../h5-mvp/data/bus-routes.json'),busHolidayLast:'2026-12-31',
     MLAT:111320,MLON:92732,busDayType:()=>'weekday',tokyoNow:()=>({iso:'2026-12-02',min:481})});
+  const special=fs.readFileSync(path.join(mapDir,'js/campuses.js'),'utf8');
+  vm.runInContext(special.slice(special.indexOf('const ShowaSpecial=')),context);
   vm.runInContext(departures,context);
   const reindex=()=>vm.runInContext("stationMinute='';busPlatforms=indexBusPlatforms(platforms,facilities,busRoutes.routes)",context);
   reindex();

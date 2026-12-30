@@ -35,7 +35,7 @@ def build():
     template = re.sub(r'<script src="([\w./-]+\.js)"></script>', embed_script, template)
     template = template.replace("url('showa-directions.png')",
                                 "url('" + image_url("showa-directions.png", "png") + "')")
-    names = sorted(set(re.findall(r"""\bloadData\(['"]([\w-]+)['"]\)""", template)))
+    names = sorted(set(re.findall(r"""\b(?:loadData|campusAsset)\(['"]([\w-]+)['"]\)""", template)))
     if "osm-buildings" not in names or template.count("</body>") != 1:
         raise ValueError("地图加载入口或 HTML 模板已更改，请检查构建器")
 

@@ -3,8 +3,10 @@
 //            文章正文为中文原文，非 zh 界面在正文上方显示 bodyNotice。
 (function(){
 const $=id=>document.getElementById(id);
-const CATS=window.CATEGORIES||[];
-const ARTICLES=window.ARTICLES||[];
+let CATS=window.CATEGORIES||[];
+const BASE_ARTICLES=window.ARTICLES||[];
+const ALL_ARTICLES=BASE_ARTICLES.concat(CampusData.articles);
+let ARTICLES=Campus.active(BASE_ARTICLES);
 const CUNLI=window.CUNLI_DATA||{items:[],range:{from:'2026-01-01',to:'2027-12-31'},version:'',sources:{}};
 const U=window.CunliUtils||(typeof CunliUtils!=='undefined'?CunliUtils:null);
 const I18N=window.GuideI18N;
@@ -12,7 +14,15 @@ const t=k=>I18N.t(k);
 
 // ── 分类 → 文章（迁移后每分类恰有一篇 guide-<slug>；cat13 反诈走置顶位） ──
 const CAT_ART={};
-CATS.forEach(c=>{CAT_ART[c.id]=ARTICLES.find(a=>String(a.category)===c.id)||null});
+function bindCampus(){
+  ARTICLES=Campus.active(BASE_ARTICLES);
+  CATS=window.CATEGORIES.filter(c=>ARTICLES.some(a=>String(a.category)===c.id));
+  CATS.forEach(c=>{CAT_ART[c.id]=ARTICLES.find(a=>String(a.category)===c.id)||null});
+}
+bindCampus();
+CUNLI.items=CUNLI.items.concat(CampusData.calendar.items.filter(x=>!CUNLI.items.some(y=>y.id===x.id)));
+CUNLI.sources={...CampusData.calendar.sources,...CUNLI.sources};
+CUNLI.version=CampusData.calendar.version;
 // 必读（置顶）可以有多篇。pinOrder 小的在前 —— 顺序必须是有人做过的决定，
 // 按 updatedAt 排的话，去改一个错别字就会把首页第一张卡换掉。
 // build_guide_articles.js 会卡住「isPinned 却没写 pinOrder」和「pinOrder 撞车」。
@@ -52,13 +62,13 @@ function onHashChange(){
   if(raw.startsWith('category/')){showCategory(decodeURIComponent(raw.slice(9)));setTab('guide');return}
   const tab=raw.split('?')[0].split('/')[0]||'guide';
   setTab(tab);
-  if(tab==='guide')renderGrid();
+  if(tab==='guide'){renderGrid();if($('searchInput').value.trim()&&runSearch)runSearch()}
   if(tab==='cunli')renderCunli();
   if(tab==='faculty')renderFaculties();
   if(tab==='history')renderHistory();
   if(wasArticle){
     const btn=$('btnToTop'); if(btn)btn.hidden=true;
-    if(tab==='guide')restoreScroll(guideScrollY);
+    if(tab==='guide')restoreScroll(Campus.takeTop()?0:guideScrollY);
   }
 }
 /** 地图 iframe 首次真正需要时才注入 src。地图侧数据约 500KB，
@@ -86,7 +96,7 @@ function initLang(){
   if(!sel||!I18N)return;
   sel.innerHTML=I18N.LANGS.map(k=>`<option value="${k}"${k===I18N.getLang()?' selected':''}>${(I18N.UI[k]||{}).self||k}</option>`).join('');
   sel.addEventListener('change',()=>{
-      I18N.setLang(sel.value);applyI18N();searchRebuild();
+      I18N.setLang(sel.value);bindCampus();applyI18N();searchRebuild();
       // 搜索结果区不随 applyI18N 重绘（它由搜索框的输入事件驱动）。停在结果页时切语言，
       // 标题/条数/摘要会一起停在上一个语言 —— 重跑一次上次的查询即可。
       if(typeof runSearch==='function'&&($('searchInput')||{}).value.trim())runSearch();
@@ -120,7 +130,7 @@ let refreshToTop=null, refreshTocSpy=null;
    app.js 的 IIFE 是严格模式，showSearchResults 里裸赋值会抛 ReferenceError。 */
 let searchKbd={idx:-1,cards:[],set:function(){}};
 function applyI18N(){
-  $('brandSub').textContent=t('brandSub');
+  $('brandSub').textContent='九州大学 · '+Campus.name();
   $('searchInput').placeholder=t('searchPh');
   $('mapTip').textContent=t('mapTip');
   const bt=$('btnToTop'); if(bt)bt.title=t('toTop');   // 悬浮按钮只有图标，靠 title 说明
@@ -198,7 +208,7 @@ function applyI18N(){
    数据在 data-newcomer-zone.js；ID 是否真实存在由 tools/check_newcomer_zone.js 把关 ——
    链接指不到小节，等于给新生的第一屏就是坏的。 */
 function renderNewcomerZone(){
-  const wrap=$('nzWrap'),box=$('nzStages'),Z=window.NEWCOMER_ZONE;
+  const wrap=$('nzWrap'),box=$('nzStages'),resourceBox=$('nzResources'),Z=window.NEWCOMER_ZONE;
   if(!wrap||!box||!Z||!Z.stages||!Z.stages.length){if(wrap)wrap.style.display='none';return 0}
   const lang=I18N.getLang();
   const pick=o=>o?(o[lang]||o.zh||''):'';
@@ -206,7 +216,7 @@ function renderNewcomerZone(){
   box.innerHTML=Z.stages.map(st=>{
     const items=(st.items||[]).filter(it=>it&&it.ref).map(it=>{
       n++;
-      const href='#article/'+encodeURIComponent(it.ref)+(it.sec?'?sec='+encodeURIComponent(it.sec):'');
+      const href=Campus.newcomer(it);
       return `<a class="nz-item" href="${href}"><span class="nz-dot"></span><span class="nz-text">${esc(pick(it.text))}</span><span class="nz-go">›</span></a>`;
     }).join('');
     return `<div class="nz-stage"><div class="nz-head"><span class="nz-icon">${esc(st.icon||'')}</span><span>${esc(pick(st.label))}</span></div><div class="nz-items">${items}</div></div>`;
@@ -214,6 +224,14 @@ function renderNewcomerZone(){
   const ti=$('nzTitle'),su=$('nzSub');
   if(ti)ti.textContent=t('nzTitle');
   if(su)su.textContent=t('nzSub');
+  const rti=$('nzResourcesTitle'),rsu=$('nzResourcesSub');
+  if(rti)rti.textContent=t('nzResourcesTitle');
+  if(rsu)rsu.textContent=t('nzResourcesSub');
+  if(resourceBox)resourceBox.innerHTML=(Z.resources||[]).map(it=>{
+    if(!it||!it.ref)return '';
+    const href=Campus.newcomer(it);
+    return `<a class="nz-resource" href="${href}"><span class="nz-resource-title">${esc(pick(it.title))}</span><span class="nz-resource-desc">${esc(pick(it.desc))}</span></a>`;
+  }).join('');
   wrap.style.display='';
   return n;
 }
@@ -222,6 +240,7 @@ function renderNewcomerZone(){
 function renderGrid(){
   applyI18N();
   renderNewcomerZone();
+  Campus.render();
   // guideHead 里的 %n% 换成实际格数 —— 写死数字一定会过期（曾经写「12 场景」而实际有 15 个）
   const gh=$('guideHead');
   if(gh) gh.textContent=t('guideHead').replace('%n%',CATS.length);
@@ -251,10 +270,11 @@ function renderGrid(){
    置顶卡不在这里恢复：它的 display 是 grid（不是 block），由 renderGrid() 自己设。 */
 function guideView(v){
   const set=(id,show)=>{const e=$(id);if(e)e.style.display=show?'':'none'};
-  set('nzWrap', v==='grid');
+  set('nzWrap', v==='grid'&&Campus.school()==='ito');
   // 状态条只在宫格首页出现 —— 搜索结果页和分类列表页要收起，否则今日来访/天气/打卡
   // 四条标签会压在结果上面，把用户真正要看的东西往下推。
-  set('pulse', v==='grid');
+  set('pulse', v==='grid'&&Campus.school()==='ito');
+  set('supportCard',v==='grid');
   set('catGridWrap', v==='grid');
   set('catListWrap', v==='list');
   if(v!=='grid')set('pinnedCards',false);
@@ -339,6 +359,9 @@ function mergeBlocks(blocks,map){
     const nested=(b.type==='collapse'&&Array.isArray(b.blocks))?mergeBlocks(b.blocks,map):null;
     if(!tr&&!nested)return b;
     const out=Object.assign({},b,tr||{});
+    // 区间是当前语言原字符串的下标。译文未提供自身强调时，不能继承中文偏移。
+    // 缺译块仍显示中文，保留中文强调；译文显式提供 emphasis（包括空对象）则直接使用。
+    if(tr&&!Object.prototype.hasOwnProperty.call(tr,'emphasis'))delete out.emphasis;
     if(nested)out.blocks=nested;
     return out;
   });
@@ -353,8 +376,10 @@ function bodyBlocks(art){
 
 // ── 文章详情 ──
 function showArticle(id,wantHeading,wantSec){
-  const art=ARTICLES.find(a=>String(a._id)===String(id));
-  if(!art){$('pane-article').style.display='none';renderGrid();return}
+  const art=ALL_ARTICLES.find(a=>String(a._id)===String(id));
+  const campus=art?.campus||(Number(art?.category)>12?Campus.school():'ito');
+  if(art&&campus!==Campus.school()){Campus.select(campus);bindCampus();searchRebuild();renderGrid()}
+  if(!art){navigate('guide');return}
   // 记下进入文章前的宫格滚动位置（文章窗已经开着 = 文内互引跳转，不覆盖）
   const paNow=$('pane-article');
   if(paNow&&getComputedStyle(paNow).display==='none') guideScrollY=window.scrollY||0;
@@ -381,6 +406,11 @@ function showArticle(id,wantHeading,wantSec){
   // 正文（TOC 取自同一份 blocks，与正文语言必然一致）
   const body=$('articleBody');
   body.innerHTML=window.GuideRender.renderBlocks(blocks,null);
+  $('articleHeader').insertAdjacentHTML('beforeend',Campus.supplement(art));
+  $('articleHeader').querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{
+    const q=art.checks[Number(b.dataset.review)];
+    window.Feedback?.open('article',art.title+' · '+q.prompt,'campus-review');
+  });
   // 文末汇总正文引用过的外部链接（从渲染后的 DOM 抓，锚文本已是当前语言）。
   // 必须紧跟 innerHTML 之后：再晚就来不及，这里的结果会留在这一屏。
   window.GuideRender.renderSources(body);
@@ -420,7 +450,15 @@ function showArticle(id,wantHeading,wantSec){
   }
   body.querySelectorAll('.ref').forEach(btn=>{
       btn.addEventListener('click',()=>{
-        const hit=resolveRef(btn.dataset.guide||'');
+        const ref=btn.dataset.guide;
+        if(ref==='今日食堂菜单'){Campus.showDining();return}
+        if(ref==='病院东门'){
+          const url=new URL($('mapFrame').dataset.src,document.baseURI);
+          url.searchParams.set('q','東門');$('mapFrame').src=url.href;navigate('map');return;
+        }
+        if(ref==='2026 秋 ESP'){navigate('article/guide-newcomer?sec=1f2a3b');return}
+        if(ref.startsWith('留学反诈')){navigate('article/guide-antifraud');return}
+        const hit=resolveRef(ref||'');
         if(hit)navigate('article/'+encodeURIComponent(hit._id));
       });
     });
@@ -458,7 +496,7 @@ function showArticle(id,wantHeading,wantSec){
           const jump=()=>{
             let target=null,idx=-1;
             if(wantSec){
-              target=body.querySelector('[data-blk="'+wantSec+'"]');   // h2/h3 都认
+              target=Array.from(body.querySelectorAll('[data-blk]')).find(el=>el.dataset.blk===wantSec);   // h2/h3 都认
             }else{
               idx=headings.indexOf(wantHeading);
               if(idx<0) idx=headings.findIndex(h=>h&&(h.includes(wantHeading)||wantHeading.includes(h)));
@@ -661,7 +699,7 @@ function navOrder(){
 }
 function renderArticleNav(art){
   const box=$('articleNav'); if(!box)return;
-  const order=navOrder();
+  const order=art.campus?Campus.articles():(Campus.school()==='ito'?navOrder():[]);
   const i=order.findIndex(a=>a&&String(a._id)===String(art._id));
   if(i<0){box.hidden=true;box.innerHTML='';return}
   const prev=i>0?order[i-1]:null, next=i<order.length-1?order[i+1]:null;
@@ -795,6 +833,7 @@ function initSearch(){
 }
 function showSearchResults(list,q,via){
   guideView('list');
+  Campus.render(q);
   // 结果必须落在第一屏：页面可能停在新生专区中段，不滚回顶部就等于看不到结果
   try{window.scrollTo(0,0)}catch(e){}
   $('catListHead').textContent=t('searchLabel')+' — '+q+(list.length?' · '+t('searchCount').replace('%n%',list.length):'');
@@ -884,7 +923,7 @@ function nameOf(it){
   const ja=it.title||'';
   if(lang==='zh')return{name:zh,sub:ja&&ja!==zh?ja:''};
   if(lang==='ja')return{name:ja||zh,sub:''};
-  const loc=I18N.cunliName(ja,lang);          // en / ko 译名表，见 i18n.js
+  const loc=Campus.eventName(it,lang)||I18N.cunliName(ja,lang);          // en / ko 译名表，见 i18n.js
   return loc?{name:loc,sub:ja}:{name:ja||zh,sub:''};
 }
 function initCunli(){
@@ -1000,7 +1039,7 @@ function renderCunliSel(){
 }
 function openDetail(id){
   const it=(window._cu_items||[]).find(x=>String(x.id)===String(id));if(!it)return;
-  const n=nameOf(it),srcMap=CUNLI.sources||{},src=srcMap[it.src]||null;
+  const n=nameOf(it),srcMap=CUNLI.sources||{},src=it.link?{name:srcMap[it.src]?.name||it.title,url:it.link}:srcMap[it.src]||null;
   const wd=it.date?t('wdFull')[U.dow(it.date)]:'';
   // 说明文字与地点也要跟语言走 —— 原来直接输出 it.note / it.place.zh，
   // 切到英文/韩文时标题变了、说明还是中文。
@@ -1057,7 +1096,7 @@ function renderHistory(){
   const loc=t('locale');
   wrap.innerHTML=list.map(it=>{
     // 标题按当前语言实时取（历史里可能存着旧语言的标题）
-    const art=ARTICLES.find(a=>String(a._id)===String(it.id));
+    const art=ALL_ARTICLES.find(a=>String(a._id)===String(it.id));
     const title=art?I18N.articleField(art,'title'):it.title;
     const cat=art?I18N.catName(art.category):(it.categoryName||'');
     return `<article class="card-lite" data-hid="${esc(it.id)}"><div class="t">${esc(title)}</div><div class="meta"><span class="tag">${esc(cat)}</span><span style="font-size:12px;color:#999">${new Date(it.ts).toLocaleString(loc,{hour12:false})}</span></article>`;
@@ -1067,6 +1106,15 @@ function renderHistory(){
 
 // ── init ──
 function init(){
+  Campus.init(()=>{
+    bindCampus();searchRebuild();renderGrid();
+    if($('searchInput').value.trim())runSearch();
+    else $('searchClear').classList.remove('show');
+  },key=>{
+    const frame=$('mapFrame'),url=new URL(frame.dataset.src,document.baseURI);
+    url.searchParams.set(/^\d+$/.test(key)?'focus':'q',key);
+    frame.src=url.href;navigate('map');
+  });
   initLang();applyI18N();searchRebuild();initSearch();renderGrid();initCunli();renderHistory();
   initFeedback();                // 反馈入口（文章底部 / 指南页底部）
   // 新生专区的「全部主题」出口：首页靠 body 滚动，自己算偏移比 scrollIntoView 稳

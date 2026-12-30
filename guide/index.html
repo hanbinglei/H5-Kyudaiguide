@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#7B2D3E">
-<title>Kyudai Guide · 九大伊都 留学生指南</title>
-<meta name="description" content="Guide, campus map, academic calendar and faculty links for international students at Kyushu University Ito Campus. 中文 / 日本語 / English / 한국어. Works offline.">
+<title>Kyudai Guide · 九大四校区 留学生指南</title>
+<meta name="description" content="Guide, campus map, academic calendar and faculty links for international students at four Kyushu University campuses. 中文 / 日本語 / English / 한국어. Works offline.">
 
 <!-- 分享卡片：学生之间主要靠 LINE / 微信群转发，没有这几行贴出去就只是一条裸链接 -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kyudai Guide">
-<meta property="og:title" content="Kyudai Guide · 九大伊都 留学生指南">
-<meta property="og:description" content="九大伊都校区留学生生活指南：入境·在留·租房·银行·手机·就医·打工·交通 + 校园地图 + 学年历。多语言切换，可离线使用。">
+<meta property="og:title" content="Kyudai Guide · 九大四校区 留学生指南">
+<meta property="og:description" content="九大四校区留学生生活指南：入境·在留·租房·银行·手机·就医·打工·交通 + 校园地图 + 学年历。多语言切换，可离线使用。">
 <meta property="og:image" content="https://hanbinglei.github.io/H5-Kyudaiguide/guide/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,14 +27,15 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Kyudai Guide">
 
-<link rel="stylesheet" href="css/style.css?v=20261202a">
+<link rel="stylesheet" href="css/campus.css?v=20261230a">
+<link rel="stylesheet" href="css/style.css?v=20261230a">
 </head>
 <body>
 <div id="app">
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">Kyudai Guide</div>
-      <div class="brand-sub" id="brandSub">九大伊都 · 留学指南 H5 版</div>
+      <div class="brand-sub" id="brandSub">九大四校区 · 留学指南 H5 版</div>
       <select id="langSwitch" class="lang-switch" aria-label="Language"></select>
       <!-- 引导跳过之后还能自己叫回来：手滑点了跳过的人，否则就再也见不到它了 -->
       <button id="tourOpen" class="tour-open" type="button">?</button>
@@ -52,9 +53,9 @@
     <section id="pane-map" class="pane pane-map" style="display:none">
       <!-- src 延迟到用户点「地图」tab 才注入：地图数据约 500KB，
            而默认进来的人是要看指南的，不该先替他下载地图。见 app.js mountMap()
-           ?v=20261220b 必须带上：app.html 会把它透传给 data/*.json（见其中的 DATA_V），
+           ?v=20261230a 必须带上：app.html 会把它透传给 data/*.json（见其中的 DATA_V），
            不带的话改了数据也换不掉老用户缓存里的那份，而 HTML 却已经是新的。 -->
-      <iframe id="mapFrame" title="校园地图" data-a11y="mapTitle" data-src="../h5-mvp/app.html?v=20261220b" loading="lazy"></iframe>
+      <iframe id="mapFrame" title="校园地图" data-a11y="mapTitle" data-src="../h5-mvp/app.html?v=20261230a" loading="lazy"></iframe>
       <div class="map-tip" id="mapTip">地图由 Kyudaimap 提供 · 支持搜索与定位</div>
     </section>
 
@@ -62,7 +63,10 @@
     <section id="pane-guide" class="pane">
       <!-- 状态条：今日来访 / 下一件大事 / 福冈天气 / 阅读打卡。
            四条都是纯增强 —— 任一条拿不到数据就整条隐藏，不留空壳。 -->
+      <div id="campusTools"></div>
       <div id="pulse" class="pulse" hidden></div>
+      <!-- 支持邀请前移，但不遮挡内容，也不要求点Star才能阅读。 -->
+      <div class="support-card" id="supportCard" hidden></div>
       <!-- 宫格视图 -->
       <!-- 🆕 新生专区：服务"刚到日本"的人 —— 不复制正文，只把散在各篇的关键步骤
            按时间顺序串起来，每条用 ?sec=<区块ID> 深链到对应小节。
@@ -76,6 +80,11 @@
           <div class="section-sub" id="nzSub"></div>
         </div>
         <div id="nzStages"></div>
+        <div class="section-head nz-resource-head">
+          <div class="section-title" id="nzResourcesTitle"></div>
+          <div class="section-sub" id="nzResourcesSub"></div>
+        </div>
+        <div id="nzResources" class="nz-resources"></div>
         <!-- 必读卡，可以不止一张。先后由 content 里的 pinOrder 决定（小的在前），
              不按 updatedAt —— 那等于「谁最后被编辑谁排第一」，改个错别字就会
              把首页第一张卡换掉。校验见 tools/build_guide_articles.js -->
@@ -96,7 +105,6 @@
         <div id="catListArticles" class="list"></div>
       </div>
       <div id="guideEmpty" class="empty" style="display:none"></div>
-      <div class="support-card" id="supportCard" hidden></div>
       <!-- 综合反馈入口：没有具体文章时用这个 -->
       <button class="fb-entry fb-entry-wide" id="btnFeedback" type="button"></button>
       <!-- 非官方声明。读者看到「像官方」的站点会犹豫要不要转发，
@@ -177,13 +185,13 @@
             <div id="articleBody" class="article-body"></div>
             <div class="article-foot">
               <div class="article-end" id="articleEnd">— 全文完 —</div>
-              <!-- 纠错入口：读者发现错误时路径最短的地方。文案由 feedback.js 按语言填 -->
-              <button class="fb-entry" id="btnReportArticle" type="button"></button>
               <!-- 好评入口：读者**刚好读完全文**的时刻，路径最短。
                    宫格页底部那张支持卡片在折叠线以下（实测距视口顶 1203px、
                    视口 1024px），连作者本人都没看到过 —— 所以在阅读动线上补一个。 -->
               <a class="fb-entry star-entry" id="btnStar" href="https://github.com/hanbinglei/H5-Kyudaiguide"
                  target="_blank" rel="noopener"></a>
+              <!-- 纠错入口仍保留；支持按钮优先展示，不改变反馈流程。 -->
+              <button class="fb-entry" id="btnReportArticle" type="button"></button>
               <!-- 读完只能返回宫格太断了：按宫格顺序给上一篇/下一篇 -->
               <nav id="articleNav" class="article-nav" hidden></nav>
             </div>
@@ -229,23 +237,27 @@
   </div>
 </div>
 
-<script src="js/data-newcomer-zone.js?v=20261202a"></script>
-<script src="js/data-categories.js?v=20261202a"></script>
-<script src="js/data-faculties.js?v=20261202a"></script>
-<script src="js/data-articles.js?v=20261202a"></script>
-<script src="js/articles-i18n.js?v=20261202a"></script>
+<script src="js/data-newcomer-zone.js?v=20261230a"></script>
+<script src="js/data-categories.js?v=20261230a"></script>
+<script src="js/data-faculties.js?v=20261230a"></script>
+<script src="js/data-articles.js?v=20261230a"></script>
+<script src="js/articles-i18n.js?v=20261230a"></script>
 <!-- articles-body-i18n.js 不在这里加载：它是全站最大的一个文件（gzip 约 165KB），
      而中文读者一个字节都用不上。改由 app.js 的 ensureBodyI18N() 在非中文时按需并行拉。 -->
-<script src="js/data-cunli.js?v=20261202a"></script>
-<script src="js/cunli-utils.js?v=20261202a"></script>
-<script src="js/cunli-export.js?v=20261202a"></script>
-<script src="js/i18n.js?v=20261202a"></script>
-<script src="js/render.js?v=20261202a"></script>
-<script src="js/bus-live.js?v=20261202a"></script>
-<script src="js/search.js?v=20261202a"></script>
-<script src="js/app.js?v=20261202a"></script>
-<script src="js/pulse.js?v=20261202a"></script>
-<script src="js/feedback.js?v=20261202a"></script>
-<script src="js/tour.js?v=20261202a"></script>
+<script src="js/data-cunli.js?v=20261230a"></script>
+<script src="js/cunli-utils.js?v=20261230a"></script>
+<script src="js/cunli-export.js?v=20261230a"></script>
+<script src="js/i18n.js?v=20261230a"></script>
+<script src="js/render.js?v=20261230a"></script>
+<script src="js/bus-live.js?v=20261230a"></script>
+<script src="js/search.js?v=20261230a"></script>
+<script src="js/data-campuses.js?v=20261230a"></script>
+<script src="js/data-services.js?v=20261230a"></script>
+<script src="js/facility-hours.js?v=20261230a"></script>
+<script src="js/campus.js?v=20261230a"></script>
+<script src="js/app.js?v=20261230a"></script>
+<script src="js/pulse.js?v=20261230a"></script>
+<script src="js/feedback.js?v=20261230a"></script>
+<script src="js/tour.js?v=20261230a"></script>
 </body>
 </html>

@@ -1,6 +1,14 @@
 # 怎么改内容
 
-这个目录是**指南内容的唯一真源**。网站上显示的每一句话都来自这里。
+这里维护原有 18 篇多语指南及专题。四校区中文阅读版另由 [同步脚本](../tools/sync_campuses.js) 从相邻小程序项目生成。普通读者和静态服务器无需小程序源码。
+
+## 四校区阅读版与地图
+
+- 伊都取小程序 docs/content/priority-a-20261214 和 priority-bc-20261214 的 12 篇修订稿。其余校区取 campus-articles 和 campus-december 展开后的 36 篇。再应用 12 月 26 日的目录、节标题与阅读副本修订。日期代表本地整理批次，各条公告有独立期限。
+- 目录按完整原题生成稳定锚点，原版 H5 的 ID 与旧锚点仍可访问。中文伊都分类优先展示新版，其他语言沿用原译文并提供新版中文链接。其他三校区正文为中文。42 个快捷入口沿用小程序标题映射。114 个核对提示中，113 个匹配修订稿和原节标题，深夜领钥匙一题改为核对错过接待时间时的安排。网页沿用自愿纠错表单，不接入微信积分、投票和用户数据。
+- 菜单、泳池和 48 项设施按日本时间读取本地快照。过期日历不推断开放状态。原始时刻表由 H5 维护，昭和特别表另从小程序导出，65 班的终点不算发车站。伊都以外三个校区的建筑及路网为基础覆盖。
+- 从仓库根目录运行 node tools/sync_campuses.js ../Kyudaiguide 后，检查数据差异和公开范围，更新 guide/index.html 及 guide/sw.js 版本。再运行 node tools/build_guide_articles.js 和 python tools/build_offline.py。单文件只包含地图，指南的离线读取通过 Service Worker 实现。
+- 无需相邻工程即可运行 node tools/test_campuses.js、node tools/test_map_routes.js、node tools/test_map_search.js 和 bash tools/check-all.sh --quick。已安装 Playwright 与 Chromium 时可运行 python tools/test_campuses_browser.py。本地浏览器回归不会提交反馈。
 
 不需要装任何开发环境 —— 直接在 GitHub 网页上改就行。
 
@@ -18,7 +26,7 @@
 |---|---|
 | `guide-entry.json` | 入境准备 |
 | `guide-residence.json` | 在留手续 |
-| `guide-housing.json` | 租房 |
+| `guide-housing.json` | 宿舍·租房 |
 | `guide-bank.json` | 银行·汇款 |
 | `guide-phone.json` | 手机·网络 |
 | `guide-academic.json` | 学业·奖学金 |

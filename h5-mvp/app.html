@@ -467,6 +467,9 @@ window.addEventListener('error',showMapScriptError,true);
 <script src="terrain.js"></script>
 <script src="campus-atlas.js"></script>
 <script src="map-camera.js"></script>
+<script src="../guide/js/data-services.js"></script>
+<script src="../guide/js/facility-hours.js"></script>
+<script src="js/campuses.js"></script>
 <script>
 'use strict';
 
@@ -476,22 +479,31 @@ window.addEventListener('error',showMapScriptError,true);
    不放的话它们会被永远压在屏幕最下沿，等于看得见摸不着。
    ⚠️ 边界不是随便放的：再往南是 産の宮（33.5646），那一带既没有底图道路数据、
    也不是校园，放进来只会露出一片空白。150m 的余量刚好托住 SETTLE 这一片。 */
-const CAMPUS_BOUNDS = L.latLngBounds([33.5795, 130.192], [33.618, 130.242]);
+CampusMaps.picker();
+const CAMPUS_BOUNDS = CampusMaps.ito ? L.latLngBounds([33.5795, 130.192], [33.618, 130.242]) :
+  L.latLngBounds(...({hospital:[[33.6047,130.4105],[33.6145,130.4202]],ohashi:[[33.5587,130.4279],[33.5632,130.4323]],
+    chikushi:[[33.5173,130.4723],[33.5263,130.4809]]})[CampusMaps.id]);
 const map = new CampusAtlas.MapView('map', {
   crs:CampusAtlas.crs, zoomAnimation:false, markerZoomAnimation:false,
-  center: [33.600, 130.218], zoom: 16, minZoom: 15, maxZoom: 19,
+  center: CAMPUS_BOUNDS.getCenter(), zoom: 16, minZoom: 15, maxZoom: 19,
   maxBounds: CAMPUS_BOUNDS, maxBoundsViscosity: 1.0,
   zoomControl: false, attributionControl: true,
   zoomSnap: 1,          // 整数缩放档：避免小数缩放用 CSS scale() 模拟导致矢量底图在真机上发虚模糊
   preferCanvas: false,  // web-view（含小程序）中 Canvas 支持不稳定，改用 SVG 渲染确保兼容
 });
-ItoTerrain.addTo(map,CampusAtlas);
+if(CampusMaps.ito)ItoTerrain.addTo(map,CampusAtlas);
+else {
+  CampusAtlas.camera.active=false;
+  document.getElementById('map').classList.remove('atlas-active');
+  document.getElementById('atlas-mode').setAttribute('aria-pressed','false');
+  for(const id of ['atlas-mode','atlas-turn','atlas-bus-demo'])document.getElementById(id).style.display='none';
+}
 // 校界遮罩与步行路线都贴地，须在建筑画布所在的 overlayPane（400）之下。
 for(const [name,z] of [['parkingAreas',340],['campusBoundary',365],['walkingRoute',380]]){
   const pane=map.createPane(name);pane.style.zIndex=z;pane.style.pointerEvents='none';
 }
 L.control.attribution({ prefix: false, position: 'bottomleft' })
-  .addAttribution('© OpenStreetMap contributors · <a href="https://www.geospatial.jp/ckan/dataset/plateau-40130-fukuoka-shi-2024" target="_blank" rel="noopener">PLATEAU 福岡市</a> · <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地形・航片：国土地理院</a>').addTo(map);
+  .addAttribution(!CampusMaps.ito?'© OpenStreetMap contributors':'© OpenStreetMap contributors · <a href="https://www.geospatial.jp/ckan/dataset/plateau-40130-fukuoka-shi-2024" target="_blank" rel="noopener">PLATEAU 福岡市</a> · <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地形・航片：国土地理院</a>').addTo(map);
 // 离线底图：矢量道路/水体/绿地（在线版 tileLayer 已被本块替换）
 function renderBasemap(data) {
   // 底图放进独立下层 pane，避免覆盖建筑 Canvas（建筑渲染器在顶层解析时已插入 overlayPane）
@@ -1078,27 +1090,38 @@ function locateFromUrl() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+const localCampus=CampusMaps.ito?null:({
+  hospital:()=>loadData('hospital'),chikushi:()=>loadData('chikushi'),ohashi:()=>loadData('ohashi')
+})[CampusMaps.id]().then(CampusMaps.convert);
+function campusAsset(name){
+  return localCampus?localCampus.then(d=>{
+    if(!Object.hasOwn(d,name))throw Error('无该校区资料 '+name);
+    return d[name];
+  }):loadData(name);
+}
 Promise.all([
-  loadData('osm-buildings'),
-  loadData('annotations-claude').catch(() => ({})),
-  loadData('poi-points').catch(() => []),
-  loadData('route-graph').catch(() => null),
-  loadData('classrooms').catch(() => []),
-  loadData('facilities').catch(() => []),
-  loadData('campus-boundary').catch(() => null),
-  loadData('basemap').catch(() => null),
+  campusAsset('osm-buildings'),
+  campusAsset('annotations-claude').catch(() => ({})),
+  campusAsset('poi-points').catch(() => []),
+  campusAsset('route-graph').catch(() => null),
+  campusAsset('classrooms').catch(() => []),
+  campusAsset('facilities').catch(() => []),
+  campusAsset('campus-boundary').catch(() => null),
+  campusAsset('basemap').catch(() => null),
   // 取不到就降级成空（地图其余功能不受影响），不要因为一个新数据源挂掉整张图
-  loadData('offices').catch(() => ({ offices: [], elsewhere: [] })),
+  campusAsset('offices').catch(() => ({ offices: [], elsewhere: [] })),
   // 昭和バス三件套。同样是「取不到就当没有」：巴士功能整体消失，地图照常能用。
-  loadData('bus-schedule').catch(() => null),
-  loadData('bus-routes').catch(() => null),
-  loadData('jp-holidays').catch(() => null),
-  loadData('parking-areas').catch(() => []),
-  loadData('classroom-plans').catch(() => ({})),
-  loadData('faculty-offices').catch(() => []),
-  loadData('faculty-unlocated').catch(() => []),
-  loadData('bus-platforms').catch(() => null),
-]).then(([geo, ann, poi, g, rooms, fac, boundary, basemap, off, bsch, brt, bhol, lots, plans, faculty, unlocated, platforms]) => {
+  campusAsset('bus-schedule').catch(() => null),
+  campusAsset('bus-routes').catch(() => null),
+  campusAsset('jp-holidays').catch(() => null),
+  campusAsset('parking-areas').catch(() => []),
+  campusAsset('classroom-plans').catch(() => ({})),
+  campusAsset('faculty-offices').catch(() => []),
+  campusAsset('faculty-unlocated').catch(() => []),
+  campusAsset('bus-platforms').catch(() => null),
+  campusAsset('showa-newyear').catch(() => null),
+]).then(([geo, ann, poi, g, rooms, fac, boundary, basemap, off, bsch, brt, bhol, lots, plans, faculty, unlocated, platforms, special]) => {
+  ShowaSpecial.init(special);
   facultyOffices = Array.isArray(faculty) ? faculty : [];
   facultyUnlocated = Array.isArray(unlocated) ? unlocated : [];
   offices = (off && off.offices) || [];
@@ -1118,7 +1141,8 @@ Promise.all([
   if (boundary) {
     campusBoundary = boundary.features[0]; renderBoundary(); fitCampusView();
     // 初次打开让教学区的建筑清晰可辨；全校控件随时可回到完整边界。
-    map.setView([33.59725,130.2212],17,{animate:false});
+    if(CampusMaps.ito)map.setView([33.59725,130.2212],17,{animate:false});
+    else if(map.getZoom()<16)map.setZoom(16,{animate:false});
     autoFitActive=false;
   }
   markOffCampus();
@@ -1811,6 +1835,7 @@ function openFeaturePopup(latlng, title, osmId, lonlat, facility) {
     ${secondName ? `<div class="popup-sub">${ann.num ? '#' + ann.num + ' · ' : ''}${secondName} <span style="background:${catColor}22;color:${catColor};padding:0 5px;border-radius:3px;font-size:10px">${catName}</span></div>` : ''}
     ${roomHtml}
     ${aedHtml}
+    ${CampusMaps.service(osmId,facility,ann)}
     ${indoorHtml}
     ${surveyHtml}
     ${String(osmId)===HE10.id && !facility ? '<button type="button" onclick="enterHE10()">旋转查看 HE10</button>' : ''}
@@ -2574,13 +2599,16 @@ function showaDepartures() {
   if(!busHolidayLast || t.iso>busHolidayLast) return stationCars;
   for(const line of busSchedule.lines) {
     if(line.operator!=='昭和バス'||line.trips||!line.stopTimetables) continue;
-    if((line.validFrom&&t.iso<line.validFrom)||(line.validTo&&t.iso>line.validTo)||(line.excludedDates||[]).includes(t.iso)) continue;
+    const special=ShowaSpecial.rows(line,'',t.iso)!==null;
+    if(!special&&((line.validFrom&&t.iso<line.validFrom)||(line.validTo&&t.iso>line.validTo)||(line.excludedDates||[]).includes(t.iso))) continue;
     const day=(line.holidayDates||[]).includes(t.iso)?'holiday':busDayType(t);
     const route=busRoutes.routes[line.id];
     for(const st of route?.stops||[]) {
       const times=line.stopTimetables[st.name]?.[day];
       const hour=Math.floor(minute/60);
-      if(!Number.isFinite(st.lat)||!Number.isFinite(st.lon)||!(times?.[String(hour).padStart(2,'0')]||times?.[hour]||[]).includes(minute%60)) continue;
+      if(!Number.isFinite(st.lat)||!Number.isFinite(st.lon)||!(special?
+        ShowaSpecial.rows(line,st.name,t.iso).some(x=>x.at===minute):
+        (times?.[String(hour).padStart(2,'0')]||times?.[hour]||[]).includes(minute%60))) continue;
       // 线路几何的共用节点无法区分道路两侧，只有明确匹配到本站牌才显示发车图标。
       const pole=busPlatforms.get(line.id+'@'+st.name);
       if(!pole)continue;
@@ -2701,7 +2729,8 @@ function stationBoard(routes, lines, name, t, frames, destination) {
   for (const line of lines) {
     const route = routes[line.id];
     const tables = line.stopTimetables || {};
-    if (!route || (!tables[name] && !route.stops.some(s => s.name === name))) continue;
+    const special=ShowaSpecial.rows(line,name,t.iso);
+    if (!route || (!special?.length && !tables[name] && !route.stops.some(s => s.name === name))) continue;
     const dir = route.toward === 'town' ? 'town' : 'campus';
     board[dir === 'town' ? 'hasTown' : 'hasCampus'] = true;
     const dest = (line.stopDirections || {})[name] || destination(line, routes);
@@ -2714,8 +2743,10 @@ function stationBoard(routes, lines, name, t, frames, destination) {
         : 'https://transfer.navitime.biz/showa-bus/pc/') : line.timetableUrl;
       if (url) board.sources.push({label, url});
     }
-    if (dest && !board[dir + 'Dest'].includes(dest)) board[dir + 'Dest'].push(dest);
+    if(special)ShowaSpecial.apply(board,dir,line,special,t);
+    if (!special && dest && !board[dir + 'Dest'].includes(dest)) board[dir + 'Dest'].push(dest);
     for (const frame of frames) {
+      if(special&&frame.shift===0)continue;
       const valid = (!line.validFrom || frame.iso >= line.validFrom) &&
         (!line.validTo || frame.iso <= line.validTo) &&
         !(line.excludedDates || []).includes(frame.iso);
@@ -2828,7 +2859,7 @@ function renderBusStopBoard(f, name, head, btns) {
     if (!list.length && missing.length) {
       inner = '';
     } else if (!list.length) {
-      inner = `<div style="font-size:11px;color:#999">${busEsc(TB(board.listed[dirKey] ? 'none' : 'noData'))}</div>`;
+      inner = `<div style="font-size:11px;color:#999">${busEsc(TB(board.listed[dirKey] || board.special ? 'none' : 'noData'))}</div>`;
     } else {
       // tokyoNow 带小数分钟，倒计时取整。用 floor 而不是 round：
       // 宁可少报一分钟让人早点动身，也不要多报一分钟让人错过车。
@@ -2851,7 +2882,7 @@ function renderBusStopBoard(f, name, head, btns) {
       inner =
         `<div style="margin:2px 0"><b>${busHHMM(n.at)}</b>` +
         `${cd ? ` <span style="color:${color}">（${cd}）</span>` : ''}</div>` +
-        `<div style="font-size:11px;color:#666">${busEsc(busLineName(n.line))}</div>` +
+        `<div style="font-size:11px;color:#666">${busEsc(busLineName(n.line))} ${n.code?busEsc(n.code+' → '+n.dest):''}</div>` +
         (restStr ? `<div style="font-size:11px;color:#888;margin-top:2px">${restStr}</div>` : '');
     }
     if (missing.length) inner += '<div>' + missing.map(l => busEsc(busLineName(l))).join(' / ')
@@ -2884,6 +2915,7 @@ function renderBusStopBoard(f, name, head, btns) {
   }).join('');
   return head +
     `<div class="popup-sub">${busEsc(dayName)}</div>` +
+    (r.special?'<div style="color:#9a3611">12/30–1/3 · 昭和 特別ダイヤ / Special service<br>学園通 運休 · 1C / 1H 校内通過なし</div>':'') +
     obonTip + (sections || busEsc(TB('noData'))) +
     r.sources.map(source => '<div><a target="_blank" rel="noopener" href="' + busEsc(source.url) + '">' +
       busEsc(source.label) + ' · 公式時刻表 ↗</a></div>').join('') + stale + btns;

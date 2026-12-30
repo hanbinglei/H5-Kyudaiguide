@@ -5,6 +5,7 @@
 //
 // 为什么用区块 ID 而不是标题文本：标题会随界面语言变（日/英/韩译本），
 // ID 不会；也不用维护 4 份标题对照表。
+// 常用资料独立于日程阶段，避免把未定日期事项误呈现为活动安排。
 // 校验：tools/check_newcomer_zone.js（ID 必须真实存在，否则链接点不动）
 //
 // 只放 5×3=15 条，按可读性预算 —— 这不是目录，是"接下来做什么"的短清单。
@@ -58,5 +59,20 @@ window.NEWCOMER_ZONE = {
           "text": { "zh": "防骗核心原则", "ja": "詐欺対策の基本原則", "en": "Core anti-fraud rules", "ko": "사기 방지 기본 원칙", "es": "Principios básicos contra el fraude"} }
       ]
     }
+  ],
+  "resources": [
+    {"ref":"guide-newcomer","sec":"jca101","title":{"zh":"JTCs 日语课｜2026 后期报名","ja":"JTCs 日本語補講｜2026 年度後期","en":"JTCs Japanese courses | Fall 2026","ko":"JTCs 일본어 수업｜2026년 후기","es":"JTCs japonés | Otoño de 2026"},"desc":{"zh":"10/16—10/21 登记与分班测试；10/26—10/27 另行选班。非学分，查看精确时刻与课程安排。","ja":"10/16—10/21 は新規登録・テスト、10/26—10/27 はクラス登録。単位不認定。時刻と授業日程を確認。","en":"Registration and placement test: 10/16—10/21. Separate class selection: 10/26—10/27. Non-credit; check exact times and the course schedule.","ko":"10/16—10/21 등록·분반 테스트, 10/26—10/27 별도 반 선택. 학점 미인정. 정확한 시각과 수업 일정을 확인하세요.","es":"Registro y prueba de nivel: 10/16—10/21. Selección de clase aparte: 10/26—10/27. Sin créditos; consulta las horas exactas y el calendario."}},
+    { "ref": "guide-academic", "sec": "1240ad",
+      "title": { "zh": "证明书申请与打印", "ja": "証明書の申請・印刷", "en": "Certificates: apply and print", "ko": "증명서 신청·출력", "es": "Solicitar e imprimir certificados" },
+      "desc": { "zh": "先查本人学籍能开什么，再选发券机、便利店或窗口；含费用、四校区位置和健康证明例外。", "ja": "学籍と対象証明書を確認して受取方法を選択。料金・4キャンパスの発行機・健康証明書の例外を掲載。", "en": "Check eligibility before choosing a campus machine, convenience store or office. Includes fees, four-campus locations and health-certificate exceptions.", "ko": "학적과 발급 자격을 확인한 뒤 발급기·편의점·창구를 선택하세요. 비용, 4개 캠퍼스 위치와 건강증명서 예외를 안내합니다.", "es": "Comprueba tu situación académica antes de elegir máquina, tienda o ventanilla. Incluye tarifas, ubicaciones en cuatro campus y excepciones médicas." } },
+    { "ref": "guide-housing", "sec": "d27e01",
+      "title": { "zh": "宿舍设备与入住采购", "ja": "寮の設備と入居時の準備", "en": "Dorm facilities and move-in supplies", "ko": "기숙사 시설 및 입주 준비", "es": "Instalaciones y artículos para la mudanza" },
+      "desc": { "zh": "核对 D1/D2、D3、協奏館与 SETTLE；入住提醒与生活巴士信息分开。", "ja": "D1/D2、D3、協奏館、SETTLE を確認。入居案内と生活支援バスの日程は別情報です。", "en": "Compare D1/D2, D3, Kyoso-kan and SETTLE. Move-in notes are separate from the shopping-bus schedule.", "ko": "D1/D2, D3, 교소칸, SETTLE을 비교하세요. 입주 안내와 생활지원 버스 일정은 별도 정보입니다.", "es": "Compara D1/D2, D3, Kyoso-kan y SETTLE. Las notas de entrada no son el horario del autobús de compras." } },
+    { "ref": "guide-medical", "sec": "40a340",
+      "title": { "zh": "学生保险与医疗", "ja": "学生保険と医療", "en": "Student insurance and healthcare", "ko": "학생 보험 및 의료", "es": "Seguro estudiantil y atención médica" },
+      "desc": { "zh": "区分学研災、责任险、留学生综合保险、ESP 与国保的适用范围。", "ja": "学研災、賠償責任保険、留学生総合保険、ESP、国保の適用範囲を区別します。", "en": "Understand the scope of Gakkensai, liability cover, inbound student insurance, ESP and NHI.", "ko": "학연재해보험, 배상책임보험, 유학생 종합보험, ESP와 국민건강보험의 적용 범위를 구분합니다.", "es": "Distingue el alcance de Gakkensai, la responsabilidad civil, el seguro para estudiantes internacionales, ESP y el seguro nacional." } },
+    { "ref": "guide-academic", "sec": "m7card0",
+      "title": { "zh": "学生证：领取、遗失与补办", "ja": "学生証：受取・紛失・再発行", "en": "Student cards: pickup, loss and replacement", "ko": "학생증: 수령·분실·재발급", "es": "Carné estudiantil: recogida, pérdida y reposición" },
+      "desc": { "zh": "含停用、损坏、补办费用与所属窗口；初次领取仍按本人所属的入学通知。", "ja": "利用停止・故障・再発行料金と所属窓口。初回受取は所属の入学案内で確認。", "en": "Card suspension, faults, replacement fees and your department’s office. Check your own admission notice for initial pickup.", "ko": "이용 정지·고장·재발급 비용과 소속 창구를 안내합니다. 최초 수령은 소속 입학 안내를 확인하세요.", "es": "Suspensión, averías, tarifas de reposición y oficina de tu unidad. Consulta el aviso de admisión para la primera recogida." } }
   ]
 };

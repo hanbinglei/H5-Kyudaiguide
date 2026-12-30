@@ -206,7 +206,7 @@
   function trackRead() {
     const m = /^#article\/(.+)$/.exec(location.hash || '');
     if (!m) return false;
-    const id = decodeURIComponent(m[1]);
+    const id = decodeURIComponent(m[1].split('?')[0]).replace(/^campus-guide-/, 'guide-');
     const list = readList();
     if (list.indexOf(id) >= 0) return false;
     list.push(id);

@@ -23,7 +23,7 @@ var I18N = window.GuideI18N;
 var STEPS = [
   { k: 'welcome' },
   { k: 'search', el: '#searchWrap' },
-  { k: 'pinned', el: '#pinnedCards', tab: 'guide' },
+  { k: 'campus', el: '#campusTools', tab: 'guide' },
   { k: 'cats',   el: '#catGrid',     tab: 'guide' },
   { k: 'tabs',   el: '.tabbar' },
   { k: 'lang',   el: '#langSwitch' }

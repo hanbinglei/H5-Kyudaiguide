@@ -3,7 +3,7 @@
 // 每 30 秒刷新倒计时；运行日外显示「今日不运行」。
 (function(){
 'use strict';
-
+const MIN = 60 * 1000;
 
 /* 时间 "HH:MM" → 当日分钟数 */
 function toMin(t){ const [h,m]=t.split(':').map(Number); return h*60+m; }
@@ -19,6 +19,18 @@ function nextRun(times, nowMin){
   return best;
 }
 
+/* 日本时刻只用于季节窗口与候车计算，不随读者手机所在时区改变。 */
+function tokyoDate(now=Date.now()){ return new Date(now+9*60*MIN); }
+function isRunDay(days, year){
+  const d=tokyoDate();
+  return (!year || d.getUTCFullYear()===year) && (days||[]).some(([mo,da])=>d.getUTCMonth()+1===mo && d.getUTCDate()===da);
+}
+/* 只依据该批次的明确年份和最后运行日；旧数据不推断成下一年的运行安排。 */
+function seasonEnded(block, now=Date.now()){
+  if(!block.year || !block.days || !block.days.length) return false;
+  const end=Math.max(...block.days.map(([m,d])=>Date.UTC(block.year,m-1,d+1)-9*60*MIN));
+  return now>=end;
+}
 
 /* 站名显示：优先用 UI 词典（按 labelKey），核心文案也一样 */
 function txt(key){
@@ -26,20 +38,21 @@ function txt(key){
 }
 
 function renderTable(root, block){
-  // 日本全年 UTC+9，日期、运行日和倒计时使用同一个时刻。
-  const jst = new Date(Date.now() + 9 * 3600000);
-  const date = jst.toISOString().slice(0, 10);
-  const nowMin = jst.getUTCHours() * 60 + jst.getUTCMinutes();
-  const dates = block.dates || [];
-  const running = dates.includes(date);
-  const expired = dates.length > 0 && dates.every(day => day < date);
+  if(seasonEnded(block)){
+    root.innerHTML=`<a class="bus-ended-link" href="#article/guide-transport"><strong>${esc(txt('busSeasonEnded'))}</strong><span>${esc(txt('busTravelGuide'))} <span aria-hidden="true">›</span></span></a>`;
+    return;
+  }
+  const days=block.days||[];
+  const d=tokyoDate();
+  const nowMin=d.getUTCHours()*60+d.getUTCMinutes();
+  const running=isRunDay(days,block.year);
   const dirs=block.stops||[];
   const dirLabel=dir=>txt(dir.labelKey||'');
 
   let html='<div class="bus-live-meta">';
   html += running
     ? `<span class="bus-live-dot on"></span>${esc(txt('busRunning'))}`
-    : `<span class="bus-live-dot"></span>${esc(txt(expired ? 'busEnded' : 'busNotRunning'))}&nbsp;·&nbsp;${esc(txt('busRunDays'))} ${dates.join(' · ')}`;
+    : `<span class="bus-live-dot"></span>${esc(txt('busNotRunning'))}&nbsp;·&nbsp;${esc(txt('busRunDays'))} ${days.map(([m,da])=>m+'/'+da).join('、')}`;
   html += '</div>';
 
   html += '<table class="table bus-live-table"><thead><tr>';
@@ -54,6 +67,8 @@ function renderTable(root, block){
   // 其他方向若出现新站（如回程始发站）也补进行
   dirs.slice(1).forEach(dir=>(dir.times||[]).forEach(st=>{ if(!rowsKey.includes(st.stop)) rowsKey.push(st.stop); }));
 
+  const today=new Date();
+  const isToday=d=>today.getMonth()+1===d[0]&&today.getDate()===d[1];
 
   for(const stop of rowsKey){
     html += `<tr><td class="bus-live-stop">${esc(txt(stop))}</td>`;
@@ -93,19 +108,24 @@ function init(root){
   try{ block=JSON.parse(root.dataset.schedule||'null'); }catch(e){ block=null; }
   if(!block) return;
   renderTable(root, block);
-  const timer = setInterval(() => {
-    if (!root.isConnected) { clearInterval(timer); return; }
+  if(root._busTimer) clearInterval(root._busTimer);
+  // 季后没有倒计时；切换语言或离开文章时不残留重复刷新器。
+  if(seasonEnded(block)) return;
+  root._busTimer=setInterval(function(){
+    if(!root.isConnected){clearInterval(root._busTimer);root._busTimer=null;return;}
     renderTable(root, block);
+    if(seasonEnded(block)){clearInterval(root._busTimer);root._busTimer=null;}
   }, 30000);
 }
 
 /* 等页面语言切换完成后由 app.js 调 refresh：重建全部容器 */
 function refreshAll(){
   document.querySelectorAll('.bus-live').forEach(function(el){
-    if (el.dataset.busDone) renderTable(el, JSON.parse(el.dataset.schedule));
-    else init(el);
+    el.dataset.busDone='';
+    el.innerHTML='';
+    init(el);
   });
 }
 
-window.GuideBusLive={ init, refreshAll, renderTable };
+window.GuideBusLive={ init, refreshAll, renderTable, seasonEnded };
 })();

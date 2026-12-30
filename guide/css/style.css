@@ -68,7 +68,9 @@ button{font:inherit}
 /* 整个卡片滚动；头部吸顶、TOC 吸在头部下方，正文与「全文完」正常滚动 */
 .sheet-card .toc{position:sticky;top:45px;z-index:3}
 body.modal-open{overflow:hidden}
-.article-header{padding:16px 16px 8px}
+/* 标题、摘要也要允许长单词换行：只给正文换行会在大字号手机上撑宽整张卡片。
+   保留字号和完整文字，不用隐藏溢出或裁剪标题来掩盖问题。 */
+.article-header{padding:16px 16px 8px;min-width:0;overflow-wrap:break-word;overflow-wrap:anywhere}
 .article-header h1{font-size:19px;line-height:1.35;color:#1a1a2e}
 .article-header .meta{font-size:12px;color:var(--muted2);margin-top:6px}
 .toc{display:flex;gap:6px;overflow-x:auto;padding:8px 14px;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:44px;z-index:2;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -106,6 +108,14 @@ body.modal-open{overflow:hidden}
      white-space:nowrap}  /* 「见【交通】›」被折行拆开就读不出它是一个整体 */
 .ref-go{font-weight:700;opacity:.5}
 .bold{font-weight:700;color:#1a1a1a}
+/* 强调不引入不可换行容器；链接内的字形与正文使用同一组规则。 */
+.inline-italic{font-style:italic}
+.inline-underline{text-decoration:underline;text-underline-offset:.12em}
+.step-body,.ar-list-text{min-width:0;overflow-wrap:anywhere}
+.article-body .ref{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.article-body .tel{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.article-body .table{table-layout:fixed}
+.article-body .table th,.article-body .table td{overflow-wrap:anywhere}
 .ar-list{margin:10px 0;display:grid;gap:6px}
 .ar-list-item{display:flex;gap:8px;align-items:flex-start}
 .ar-list-num{flex-shrink:0;color:var(--accent);font-weight:700;min-width:24px}
@@ -487,8 +497,9 @@ details[open]>summary{color:var(--brand)}
 .bus-live-dot{width:9px;height:9px;border-radius:50%;background:#bbb;display:inline-block;flex-shrink:0}
 .bus-live-dot.on{background:#2e9e5b;box-shadow:0 0 0 3px rgba(46,158,91,.18)}
 .bus-live-table{margin:0}
-.bus-live-table th{white-space:nowrap}
-.bus-live-cell{white-space:nowrap;text-align:left}
+/* 方向名称在西语等语言较长；运行日的时刻与倒计时也须在大字号下换行。 */
+.bus-live-table th{white-space:normal;overflow-wrap:anywhere}
+.bus-live-cell{white-space:normal;text-align:left}
 .bus-live-time{font-weight:700;color:var(--brand)}
 .bus-live-diff{color:#777;font-size:12px;margin-left:6px}
 .bus-live-diff.urgent{color:#c0392b;font-weight:700}
@@ -496,6 +507,13 @@ details[open]>summary{color:var(--brand)}
 .bus-live-stop{font-weight:600}
 .bus-live-note{font-size:12px;color:#888;margin-top:8px}
 .bus-live-loading{color:#999;font-size:13px;padding:8px}
+/* 季后替代候车表：同一位置整卡跳转，文字可换行，保留键盘焦点反馈。 */
+.bus-ended-link{display:block;padding:8px 4px;color:var(--brand);text-decoration:none;overflow-wrap:anywhere}
+.bus-ended-link strong{display:block;font-size:15px;line-height:1.6;color:#344149}
+.bus-ended-link>span{display:block;font-size:13px;line-height:1.7;margin-top:6px}
+.bus-ended-link:hover{background:#f7f4f1;border-radius:8px}
+.bus-ended-link:active{background:#eee7e5}
+.bus-ended-link:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:8px}
 
 /* ── 电脑端 / 非触屏体验（2026-09-02）─────────────────────────────
    触屏可以随手划，桌面端没有那个自由度：滚轮、滚动条、键盘是它的手指。
@@ -547,6 +565,12 @@ mark{background:rgba(123,45,62,.10);color:inherit;border-radius:3px;padding:0 2p
 .nz-text{flex:1;min-width:0}
 .nz-go{color:var(--muted2);font-size:15px;flex:0 0 auto}
 .nz-item:active .nz-text{color:var(--brand)}
+.nz-resource-head{margin-top:14px}
+.nz-resources{display:grid;grid-template-columns:1fr;gap:8px}
+.nz-resource{display:flex;flex-direction:column;gap:4px;padding:11px 13px;border:1px solid var(--line);
+  border-radius:12px;background:var(--card);color:var(--text);text-decoration:none}
+.nz-resource-title{font-size:14px;font-weight:750;color:var(--brand)}
+.nz-resource-desc{font-size:12px;line-height:1.45;color:var(--muted)}
 
 
 /* ══════════════════════════════════════════════════════════════
@@ -596,6 +620,7 @@ mark{background:rgba(123,45,62,.10);color:inherit;border-radius:3px;padding:0 2p
    改为一阶段一列，横向并列后可一眼看完来日前 / 落地 3 天 / 30 天内。 */
 @media(min-width:768px){
   #nzStages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+  #nzResources{grid-template-columns:repeat(3,minmax(0,1fr))}
   .nz-stage{margin-bottom:0}
   .nz-item{padding:10px 0}
 }
@@ -840,30 +865,34 @@ body.fb-open{overflow:hidden}
 .fb-fab:active{transform:scale(.94)}
 @media(min-width:1024px){.fb-fab{left:calc(50% - 640px + 16px);bottom:28px}}
 
-/* ── 「支持这个项目」卡片（指南页底部）─────────────────────────
-   一页只出现一次，不像文章页那样每篇都推，避免变成乞讨。 */
-.support-card{margin:22px 0 6px;padding:15px 16px;border:1px solid var(--line);
-  border-radius:12px;background:linear-gradient(180deg,#fffaf9,#fff)}
+/* 支持邀请前移到指南入口；强调主动作，但不固定遮挡、不弹窗、不锁阅读。 */
+.support-card{margin:8px 0 20px;padding:16px;border:1px solid #dfbbc5;
+  border-left:4px solid var(--brand);border-radius:14px;
+  background:linear-gradient(120deg,#fff5f7,#fffdf7);box-shadow:0 4px 14px rgba(123,45,62,.06)}
 .support-card[hidden]{display:none}
-.sup-t{font-size:14px;font-weight:700;color:#2b2b2b;margin-bottom:5px}
-.sup-note{font-size:12.5px;color:#777;line-height:1.6;margin:0 0 13px}
+.sup-t{font-size:16px;font-weight:750;color:#542330;line-height:1.5;margin-bottom:6px}
+.sup-note{font-size:13px;color:#655960;line-height:1.65;margin:0 0 13px;overflow-wrap:anywhere}
 .sup-acts{display:flex;flex-wrap:wrap;gap:8px}
 .sup-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;
   border-radius:9px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;
   font-family:inherit;border:1px solid var(--line);background:#fff;color:#4a4a4a;
-  transition:border-color .15s,color .15s}
+  white-space:normal;overflow-wrap:anywhere;text-align:center;line-height:1.5;
+  transition:border-color .15s,color .15s,background-color .15s}
 .sup-btn:hover{border-color:var(--brand);color:var(--brand)}
-.sup-star{border-color:#f0dfae;background:#fffdf5;color:#8a6a15}
-.sup-star:hover{border-color:#d9b95c;color:#8a6a15}
+.sup-star{border-color:var(--brand);background:var(--brand);color:#fff;box-shadow:0 3px 8px rgba(123,45,62,.16)}
+.sup-star:hover{border-color:#542330;background:#542330;color:#fff}
+.sup-star:active,.star-entry:active{box-shadow:inset 0 2px 4px rgba(0,0,0,.18)}
+.sup-btn:focus-visible,.star-entry:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 .sup-ic{font-size:14px;line-height:1}
 @media(max-width:479px){.sup-acts{gap:6px}.sup-btn{flex:1;justify-content:center;font-size:12.5px}}
 
 /* ── 文章底部的 ★ 好评入口 ───────────────────────────────────
    为什么加：宫格页那支持卡片在折叠线以下（距视口顶 1203px / 视口 1024px），
    实测连作者本人都没看到。阅读动线的终点才是路径最短的位置。 */
-.star-entry{margin-top:10px;display:inline-flex;text-decoration:none;
-  border-color:#f0dfae;background:#fffdf5;color:#8a6a15}
-.star-entry:hover{border-color:#d9b95c;color:#8a6a15}
+.star-entry{margin:14px 0 10px;display:inline-flex;text-decoration:none;padding:14px 16px;
+  border-color:var(--brand);background:var(--brand);color:#fff;font-size:14px;font-weight:700;
+  line-height:1.6;white-space:normal;overflow-wrap:anywhere;text-align:center}
+.star-entry:hover{border-color:#542330;background:#542330;color:#fff}
 .article-foot .star-entry{display:flex;justify-content:center;width:100%}
 
 /* ── 文章内插图（机场指南等图文类文章）────────────────────

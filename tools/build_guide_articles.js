@@ -49,6 +49,10 @@ function checkBlocks(blocks, aid, trail) {
     if (b.type === 'bus_live') {
       const dates = Array.isArray(b.dates) ? b.dates : [];
       if (!dates.length) errors.push(`${at}: bus_live 缺完整运行日期 dates`);
+      const expected = (Array.isArray(b.days) ? b.days : []).map(pair => Array.isArray(pair)
+        ? [b.year, ...pair.map(n => String(n).padStart(2, '0'))].join('-') : '');
+      if (!Number.isInteger(b.year) || JSON.stringify(expected) !== JSON.stringify(dates))
+        errors.push(at + ': bus_live 的 year、days 与完整运行日期 dates 不一致');
       for (const date of dates) {
         const parsed = new Date(date + 'T00:00:00Z');
         if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(parsed.getTime())

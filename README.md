@@ -1,18 +1,36 @@
-# H5-Kyudaiguide — Kyushu University Ito Campus guide & interactive map
+# H5-Kyudaiguide — Kyushu University four-campus guide & interactive map
 
 **English** · [日本語](README.ja.md) · [简体中文](README.zh.md)
 
-> A multilingual, offline-capable **campus guide + interactive map** for Kyushu University's Ito Campus —
+## Four-campus update · 2026-12-30
+
+[Guide](https://hanbinglei.github.io/H5-Kyudaiguide/guide/) · [Map](https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html) · [Data and checks](content/README.md)
+
+Choose Ito, Hospital, Ohashi or Chikushi. Each campus has 12 Chinese guides, searchable by task or section. The original 18 multilingual articles and their links remain available. The map uses the selected campus’s buildings, facilities and walking network. Detailed 3D, classroom and bus features are specific to Ito.
+
+Dining, library and pool information comes from dated snapshots. Check linked notices for changes. The special Showa timetable covers 30 December 2026 through 3 January 2027 in Japan. Checklist progress stays in the browser.
+
+> A multilingual, offline-capable **campus guide + interactive map** for four Kyushu University campuses —
 > and an open **pipeline** you can port to any campus that publishes an official map PDF.
 > For international students and freshmen: find classrooms, offices and facilities, check buses,
 > get walking routes, read living guides — no app, works offline.
 
-**Live** (once GitHub Pages is enabled):
-- 🗺️ Map — `https://hanbinglei.github.io/H5-Kyudaiguide/h5-mvp/app.html`
-- 📖 Guide — `https://hanbinglei.github.io/H5-Kyudaiguide/guide/`
-- 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (8.6 MB, zero network requests)
+- 📦 Offline single file (double-click to run, shareable over WeChat/LINE) — [`dist/kyudaimap-offline.html`](dist/kyudaimap-offline.html) (9.9 MB, zero network requests)
 
 The guide map tab and offline build use `h5-mvp/app.html`. Right-drag or Ctrl-drag to rotate and tilt the campus. Search a classroom number to open its floor plan and start a walking route to its building.
+
+---
+
+## Recent updates — 2026-10-07
+
+- Expanded existing guides with university-sourced procedures: certificates and eligibility, student-card replacement, SSO-KID / Wi-Fi, printing, library borrowing, university software, moving, dormitory repairs and first-time sports use.
+- Updated the newcomer section and calendar with the JTCs autumn registration / online-test period (October 16–21). The expired daily-life support bus now directs readers to the transport guide.
+- Added searchable indoor facilities, including the gym and pool, with source links and confirmed usage conditions. Map markers locate buildings, not indoor entrances; dated opening hours should be checked against current facility notices.
+- Improved long-article structure and mobile readability. The latest review corrected recovery-email requirements, student-card access-permission steps, sports-use hours and the placement of campus activities within the life guide.
+
+This is an independently maintained student project, **not an official university service**. University sources are linked in the guide; campus- or student-status-specific rules are not universal. The H5 map focuses on **Ito Campus**; the WeChat Mini Program is maintained separately, including its multi-campus content. These updates do not mean that H5 offers maps for all four campuses.
+
+Found a mistake? Use the guide's feedback button or [open an issue](https://github.com/hanbinglei/H5-Kyudaiguide/issues). If it helps you, a GitHub Star makes the project easier for other students to find. [Full commit history](https://github.com/hanbinglei/H5-Kyudaiguide/commits/main/).
 
 ---
 
@@ -29,8 +47,8 @@ The guide map tab and offline build use `h5-mvp/app.html`. Right-drag or Ctrl-dr
 
 A read-only H5 build of the campus guide — four content tabs plus faculty links. No account, no server:
 
-- **Guide** — **18 articles** across 12 categories (arrival, residence, housing, banking, SIM,
-  scholarships, part-time work, medical, transport, life tips, shopping, emergency), rendered from local
+- **Original multilingual collection** — **18 articles** across 12 categories (arrival, residence, dormitories & housing, banking, phone & internet,
+  academics & scholarships, part-time work, medical, transport, life tips, shopping, emergency), rendered from local
   content blocks. Includes a **newcomer timeline** that strings the scattered procedures into the order
   you actually have to do them.
 - **Calendar (村暦)** — academic-year & holiday calendar (Cabinet Office public holidays + KU academic calendar).
@@ -47,9 +65,8 @@ A read-only H5 build of the campus guide — four content tabs plus faculty link
 - **Feedback & correction** — a form at the end of each article plus a floating button while reading.
   Submissions go to a Google Apps Script endpoint (writes a Sheet + sends notification mail); the entry
   point is recorded so the maintainer can see which button was used.
-- **Installable & fully offline** — The guide caches its core files. For offline map access, save the standalone HTML file.
-- 4 UI languages (zh / ja / en / ko) — and not just UI strings: **all 1447 content units are translated**
-  (unit-level completeness, enforced by a checker).
+- **Installable & offline-capable** — cached guide content can be read offline after a successful online load; external websites, live weather and feedback submission still require a connection.
+- **5 languages for the original articles** (zh / ja / en / ko / es), including article bodies; translation completeness and block structure are checked automatically. The standalone map supports 7 languages.
 
 **Search** is four layers — literal → alias → fuzzy → **CJK bigram fallback** — with an IDF-weighted
 coverage score deciding what even counts as a result. Real-phrasing queries (「怎么开银行账户」,
@@ -57,12 +74,13 @@ coverage score deciding what even counts as a result. Real-phrasing queries (「
 
 ### 🗺️ Map (`h5-mvp/`)
 
-- **Place search** ranks classrooms, offices and facilities together. It supports multilingual aliases and approximate spelling, and offers clearly labeled places to browse when no reliable match is found.
-  - 84 buildings (official numbers + trilingual labels) · 513 classroom records (`2304` / `A-101` / `工学部第5講義室`)
-  - **Faculty search** accepts names in kanji, kana and published Latin spellings. Select a person to see sources, known floors and rooms, and walking directions to the building. Labels distinguish offices, contact locations, shared lab reception and rooms matched across floor plans. Where an office is unverified, the map shows a profile and, for selected departments, a separate route to the public inquiry desk.
+Indoor-facility search now covers 41 verified directory entries (35 new, 6 enriched existing records), including training rooms, the pool, SALC, QREC BasE, and library study/printing areas. Building popups expose an expandable facility list. Markers locate the parent building, not indoor entrances or routes. Update `h5-mvp/data/indoor-facilities.json`, then run `node tools/build_indoor_facilities.js` and `node tools/test_indoor_facilities.js`; the OSM generator also invokes this merge step.
+
+- **Search** (single box, fuzzy fallback so it never goes blank)
+  - 84 buildings (official numbers + trilingual labels) · 136 classrooms (`2304` / `A-101` / `工学部第5講義室`)
   - **21 offices** (dept → building → floor → room, e.g. "International Student Section · Center Zone Bldg 4, 4F, Rm 401")
   - 11 off-campus schools (found, but only their campus is shown — not routed, so you don't travel for nothing)
-  - 203 facilities: canteens / shops / ATM / toilets / **AED / parking / gates / entrances**
+  - 238 facilities: canteens / shops / ATM / toilets / **AED / parking / gates / entrances**, including 41 official indoor-directory entries
 - **Intent queries**: type "where is the canteen / 食堂はどこ / where is toilet" → listed by distance and
   pinned on the map (7 languages, accent-insensitive)
 - **Showa Bus** — Tap a stop for upcoming departures, destinations and boarding points. Scheduled departure icons appear at matched poles. Services with an unconfirmed pole remain in the timetable. The bus button plays a route demo.
@@ -135,7 +153,7 @@ time** — zero live requests, works offline — and handles the two traps of **
 ### ③ Offline single-file build
 
 Inlines Leaflet + the vector basemap + all data into one HTML; `loadData()` is dual-mode (inline first,
-else fetch). The build validates and embeds each dataset requested by the map. Output is 8.6 MB, double-click to run.
+else fetch). The build validates and embeds each dataset requested by the map. Output is 9.9 MB, double-click to run.
 → `tools/build_offline.py`
 
 **A principle throughout**: prefer missing over made-up. Only fill what can be derived deterministically
@@ -209,11 +227,8 @@ place them in the repo root (keep the filenames) to re-run the pipeline:
   threshold.
 - **English vocabulary gaps**: a query saying "sick" will not find a section that says "unwell".
   A synonym layer is still to come.
-- **Verified in Chrome only** (desktop plus emulated mobile widths). iOS Safari is untested — and that is
-  the browser most readers here actually use.
-- **No real users yet** besides the author. Everything above is self-testing; the failure modes that only
-  show up with real readers (wording that confuses, sections nobody finishes) are structurally invisible
-  to these checkers.
+- **Browser checks are not physical-device acceptance.** The latest campus-services review was tested in desktop Edge at 320 / 375 / 430 px in all five guide languages. This is not verification on an iPhone or iOS Safari.
+- **User feedback remains important.** Automated checks cannot establish whether a procedure is clear to readers or whether on-site arrangements have changed.
 - **Drifts over time**: timetables change, buildings change. Data carries a `fetched` date and scripts are
   re-runnable — re-run periodically, don't treat it as static truth.
 - Buses are **outbound only** (station → KU); return trips pending (`build_bus_schedule.py` with `updown=1`).
